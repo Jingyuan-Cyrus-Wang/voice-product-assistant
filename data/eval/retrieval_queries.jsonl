@@ -1,0 +1,44 @@
+{"id": "ki-01", "type": "known_item", "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer", "expected_ids": ["B0C2625KQX"]}
+{"id": "ki-02", "type": "known_item", "query": "Avene thermal spring water face mist for sensitive skin", "expected_ids": ["B08983DD38"]}
+{"id": "ki-03", "type": "known_item", "query": "extra hold shining hair gel from SoftSheen Carson", "expected_ids": ["B0BX9R79FP"]}
+{"id": "ki-04", "type": "known_item", "query": "pure acetone remover for gel nail polish", "expected_ids": ["B09XBVZ6BY"]}
+{"id": "ki-05", "type": "known_item", "query": "conditioner that neutralizes brassy tones in bleached hair", "expected_ids": ["B0B7V6DVWD"]}
+{"id": "ki-06", "type": "known_item", "query": "painless hair removal cream for men", "expected_ids": ["B005HO6NXM"]}
+{"id": "ki-07", "type": "known_item", "query": "grapefruit body wash with salicylic acid for body acne", "expected_ids": ["B0BQ6566TP"]}
+{"id": "ki-08", "type": "known_item", "query": "JBL Charge 4 waterproof speaker", "expected_ids": ["B07TRQ9JSH"]}
+{"id": "ki-09", "type": "known_item", "query": "powered 4-port USB 3.0 hub with a smart charging port", "expected_ids": ["B083XTKV8V"]}
+{"id": "ki-10", "type": "known_item", "query": "low profile tilting TV wall mount for 23 to 60 inch screens", "expected_ids": ["B0B5153M52"]}
+{"id": "ki-11", "type": "known_item", "query": "KVR16LS11/4", "expected_ids": ["B01DMNQ9YC"]}
+{"id": "ki-12", "type": "known_item", "query": "3 foot cat 6 ethernet patch cables, pack of five", "expected_ids": ["B07RN5QRFK"]}
+{"id": "ki-13", "type": "known_item", "query": "Logitech G930 wireless gaming headset with 7.1 surround", "expected_ids": ["B00O5HVUF8"]}
+{"id": "ki-14", "type": "known_item", "query": "Roku soundbar with wireless subwoofer and built-in 4K streaming", "expected_ids": ["B0BWSJV2XN"]}
+{"id": "cat-01", "type": "category", "query": "noise cancelling over-ear headphones", "relevant_terms": ["headphones"]}
+{"id": "cat-02", "type": "category", "query": "wireless earbuds for running", "relevant_terms": ["earbud headphones", "headphones & earbuds"]}
+{"id": "cat-03", "type": "category", "query": "portable bluetooth speaker for the beach", "constraints": {"budget_usd": 50}, "relevant_terms": ["speakers"]}
+{"id": "cat-04", "type": "category", "query": "quiet wireless computer mouse for the office", "relevant_terms": ["mice"]}
+{"id": "cat-05", "type": "category", "query": "microSD card with lots of storage for a Nintendo Switch", "relevant_terms": ["micro sd cards", "sd cards"]}
+{"id": "cat-06", "type": "category", "query": "fast external SSD for backing up photos", "relevant_terms": ["external solid state drives", "external hard drives"]}
+{"id": "cat-07", "type": "category", "query": "smartwatch for fitness tracking", "relevant_terms": ["smartwatches"]}
+{"id": "cat-08", "type": "category", "query": "wifi router for a large house", "relevant_terms": ["routers"]}
+{"id": "cat-09", "type": "category", "query": "HDMI cable for a 4K TV", "relevant_terms": ["hdmi cables"]}
+{"id": "cat-10", "type": "category", "query": "shampoo for dandruff and itchy scalp", "relevant_terms": ["shampoos", "shampoo & conditioner"]}
+{"id": "cat-11", "type": "category", "query": "moisturizer for dry sensitive skin", "constraints": {"budget_usd": 20}, "relevant_terms": ["moisturizers", "lotions", "creams"]}
+{"id": "cat-12", "type": "category", "query": "vitamin C serum for brightening dark spots", "relevant_terms": ["serums"]}
+{"id": "cat-13", "type": "category", "query": "waterproof eyeliner that does not smudge", "relevant_terms": ["eyeliner"]}
+{"id": "cat-14", "type": "category", "query": "hair dryer that reduces frizz", "relevant_terms": ["hair dryers"]}
+{"id": "cat-15", "type": "category", "query": "SPF 50 sunscreen for the face", "relevant_terms": ["sunscreens"]}
+{"id": "cat-16", "type": "category", "query": "long-lasting red lipstick", "relevant_terms": ["lipstick"]}
+{"id": "cat-17", "type": "category", "query": "beard trimmer for men", "relevant_terms": ["trimmers", "electric shavers"]}
+{"id": "con-01", "type": "category", "query": "bluetooth speaker", "constraints": {"brand": "JBL"}, "relevant_terms": ["speakers"]}
+{"id": "con-02", "type": "category", "query": "face moisturizer", "constraints": {"brand": "CeraVe"}, "relevant_terms": ["moisturizers", "lotions", "creams"]}
+{"id": "con-03", "type": "category", "query": "skincare in recyclable or refillable packaging", "constraints": {"eco_friendly": true}, "relevant_terms": ["skin care"]}
+{"id": "con-04", "type": "category", "query": "wireless earbuds", "constraints": {"budget_usd": 15}, "relevant_terms": ["earbud headphones", "headphones & earbuds"]}
+{"id": "con-05", "type": "category", "query": "headphones", "constraints": {"category": "headphones", "budget_usd": 100}, "relevant_terms": ["headphones"]}
+{"id": "neg-01", "type": "negative", "query": "gas-powered lawn mower"}
+{"id": "neg-02", "type": "negative", "query": "dry dog food for puppies"}
+{"id": "neg-03", "type": "negative", "query": "all-season car tires"}
+{"id": "neg-04", "type": "negative", "query": "stainless steel kitchen knife set"}
+{"id": "neg-05", "type": "negative", "query": "men's running shoes size 10"}
+{"id": "neg-06", "type": "negative", "query": "what's the weather tomorrow"}
+{"id": "con-06", "type": "category", "query": "wireless earbuds with noise cancelling", "constraints": {"category": "headphones", "product_type": "earbud headphones", "connectivity": "wireless", "budget_usd": 100}, "relevant_terms": ["earbud headphones"]}
+{"id": "con-07", "type": "category", "query": "wired earbuds with a microphone", "constraints": {"category": "headphones", "product_type": "earbud headphones", "connectivity": "wired"}, "relevant_terms": ["earbud headphones"]}

@@ -1,5 +1,6 @@
 """Fictional search fixtures and the adapter contract for future MCP tools."""
 
+import re
 from collections.abc import Callable
 from copy import deepcopy
 from typing import Literal, NotRequired, TypedDict
@@ -12,6 +13,7 @@ class Constraints(BaseModel):
     brand: str | None = None
     category: str | None = None
     product_type: str | None = None
+    connectivity: Literal["wireless", "wired"] | None = None
     eco_friendly: bool = False
 
 
@@ -32,11 +34,74 @@ class Product(TypedDict):
     source_url: NotRequired[str | None]
     source: NotRequired[str | None]
     product_type: NotRequired[str | None]
+    category_path: NotRequired[list[str] | None]  # Broad to narrow, e.g. Electronics > Headphones.
     eco_evidence: NotRequired[str | None]
+    features: NotRequired[list[str] | None]
     search_tool: NotRequired[SearchToolName]
 
 
 SearchTool = Callable[[str, Constraints], list[Product]]
+
+
+def _label_words(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", text.casefold())
+    return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words}
+
+
+def label_matches(term: str, labels: list[str]) -> bool:
+    """True when every word of `term` appears in one label, ignoring plural endings.
+
+    "headphones" matches the label "Over-Ear Headphones", and "skin care" matches "Skin Care".
+    """
+    wanted = _label_words(term)
+    return bool(wanted) and any(wanted <= _label_words(label) for label in labels if label)
+
+
+def _norm_brand(brand: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", brand.casefold())
+
+
+def brand_matches(requested: str, brand: str | None) -> bool:
+    """Exact brand or sub-brand: "philips" matches "Philips Norelco"."""
+    wanted, actual = _norm_brand(requested), _norm_brand(brand or "")
+    return bool(wanted and actual) and (wanted == actual or wanted in actual or actual in wanted)
+
+
+def _category_labels(product: Product) -> list[str]:
+    path = product.get("category_path") or []
+    return [product["category"], product.get("product_type") or "", *path]
+
+
+def product_type_matches(term: str, product: Product) -> bool:
+    """Match a product type against the product's own type, not its whole category path.
+
+    Ancestor labels name siblings too: every Amazon headphone sits under
+    "Headphones, Earbuds & Accessories", so "earbud headphones" must match the
+    product type or the leaf ("Earbud Headphones"), not that shared parent.
+    A listing without a type or path falls back to its title.
+    """
+    path = product.get("category_path") or []
+    own = [product.get("product_type") or "", path[-1] if path else ""]
+    if any(own):
+        return label_matches(term, own)
+    return label_matches(term, [product.get("title") or product.get("name") or ""])
+
+
+_WIRELESS = re.compile(r"\b(?:wireless|bluetooth|true wireless|tws|airpods)\b")
+_NOT_WIRELESS = re.compile(r"\bno wireless\b|\bnon[- ]wireless\b")
+_WIRED = re.compile(r"\bwired\b|\b3\.5 ?mm\b|connectivity technology:\s*wired")
+
+
+def _evidence_text(product: Product) -> str:
+    features = product.get("features") or []
+    parts = [product.get("title") or product.get("name") or "", *features]
+    return _NOT_WIRELESS.sub(" ", " ".join(parts).casefold())
+
+
+def connectivity_matches(wanted: str, product: Product) -> bool:
+    """Wireless or wired, from the title and features. Products that offer both pass both."""
+    pattern = _WIRELESS if wanted == "wireless" else _WIRED
+    return bool(pattern.search(_evidence_text(product)))
 
 
 def matches(product: Product, constraints: Constraints) -> bool:
@@ -45,17 +110,16 @@ def matches(product: Product, constraints: Constraints) -> bool:
         return False
     if constraints.budget_usd is not None and price > constraints.budget_usd:
         return False
-    if constraints.brand and (product.get("brand") or "").casefold() != constraints.brand.casefold():
+    if constraints.brand and not brand_matches(constraints.brand, product.get("brand")):
         return False
-    if constraints.product_type and (
-        (product.get("product_type") or "").casefold() != constraints.product_type.casefold()
-    ):
+    labels = _category_labels(product)
+    if constraints.product_type and not product_type_matches(constraints.product_type, product):
+        return False
+    if constraints.connectivity and not connectivity_matches(constraints.connectivity, product):
         return False
     if constraints.eco_friendly and not (product.get("eco_evidence") or "").strip():
         return False
-    return not constraints.category or (
-        product["category"].casefold() == constraints.category.casefold()
-    )
+    return not constraints.category or label_matches(constraints.category, labels)
 
 
 def _fixture(tool: str, sku: str, name: str, brand: str, category: str, price: float) -> Product:
