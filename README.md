@@ -78,6 +78,38 @@ result = graph.invoke({"user_query": "Find speakers under $100"})
 
 You can supply one adapter at a time. Any omitted tool uses its built-in mock. The UI can display the resulting `answer` and `citations`, and pass `answer` to the team's TTS function.
 
+## Private product catalog (`rag.search`)
+
+The catalog is built from the [Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023) dataset, Beauty & Personal Care and Electronics categories. Build it in three steps from the project directory:
+
+```bash
+python -m rag.preprocess        # ~30 min: streams the dataset, writes data/processed/products.jsonl
+python -m rag.index             # ~3 min, ~$0.05: embeds with OpenAI, writes data/index/
+python -m rag.eval_retrieval    # writes data/eval/retrieval_report.md
+```
+
+**Preprocessing** (`rag/preprocess.py`) scans every metadata row and keeps the 2,500 most-reviewed priced products per category. Unpriced listings and service listings such as warranties are dropped. Each product gets up to 3 review snippets (verified purchases with the most helpful votes, from the first 5M review rows), a brand, the full category path, a package size and price per unit (fl oz, oz, or count, from product details or the title), ingredients when listed, and seller-stated eco evidence when the listing names a specific attribute such as refillable or recyclable packaging. Prices are dataset snapshot values, labeled in `price_source`, so use `web.search` for current prices.
+
+**Indexing** (`rag/index.py`) embeds title + features + review snippets with `text-embedding-3-small` and stores vectors in Chroma with brand, price, price per unit, rating, category, and eco flags as metadata.
+
+**Retrieval** (`rag/retriever.py`) is hybrid:
+1. Dense vector search in Chroma with budget, brand, and eco filters applied in the store.
+2. BM25 keyword search over title, brand, category path, and features with the same filters, which catches exact model numbers.
+3. Reciprocal rank fusion of both lists.
+4. Category scope matched against every level of the Amazon category path, so `headphones` finds `Electronics > … > Over-Ear Headphones`.
+5. Products below `RAG_MIN_SIMILARITY` (default 0.40) and near-duplicate listings are dropped, so off-topic requests return nothing instead of weak matches.
+
+```python
+from agent import build_graph
+from rag.retriever import rag_search
+
+graph = build_graph({"rag.search": rag_search})
+```
+
+Each result includes `similarity`, `retrieval` (mode and fused score), `top_category`, `category_path`, `price_per_unit`, and `review_snippets` alongside the standard product fields. When the router requests a narrower category than the dataset category, the result's `category` is set to the requested label so that the critic's exact-match check accepts it.
+
+**Evaluation** (`rag/eval_retrieval.py`) runs 42 queries in `data/eval/retrieval_queries.jsonl`: 14 known-item queries (Hit@1, Hit@5, MRR), 22 category and constraint queries (Precision@5, constraint compliance), and 6 out-of-catalog queries that should return nothing. It compares dense, sparse, and hybrid modes and sweeps the similarity threshold.
+
 ## Run tests
 
 ```bash
