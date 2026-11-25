@@ -1,0 +1,83 @@
+{
+  "note": "Catalog IDs are real products from data/processed/products.jsonl. Web listings are synthetic, hand-written to imitate retailer results (retailer-*.example URLs and prices are fictional). 'expected' is the catalog ID each web listing refers to, or null when that product is not in the catalog set.",
+  "scenarios": [
+    {
+      "id": "jbl-speakers",
+      "catalog_ids": ["B099V8GPR4", "B09MMWM2Y8", "B07TRQ9JSH", "B096GT8CJH"],
+      "web": [
+        {"title": "JBL Flip 5 Portable Waterproof Speaker - Gray", "brand": "JBL", "price_usd": 79.99, "source_url": "https://retailer-a.example/jbl-flip-5", "expected": "B09MMWM2Y8"},
+        {"title": "JBL Charge 5 Portable Bluetooth Speaker", "brand": "JBL", "price_usd": 139.99, "source_url": "https://retailer-b.example/jbl-charge-5", "expected": null},
+        {"title": "JBL Charge 4 Portable Bluetooth Speaker, Camo", "brand": "JBL", "price_usd": 89.99, "source_url": "https://retailer-c.example/jbl-charge-4", "expected": "B07TRQ9JSH"},
+        {"title": "JBL Clip 4 Ultra-Portable Waterproof Speaker", "brand": "JBL", "price_usd": 49.99, "source_url": "https://retailer-a.example/jbl-clip-4", "expected": null},
+        {"title": "JBL Flip 4 Bluetooth Speaker", "brand": "JBL", "price_usd": 69.0, "source_url": "https://www.amazon.com/dp/B099V8GPR4", "expected": "B099V8GPR4"}
+      ]
+    },
+    {
+      "id": "philips-shavers",
+      "catalog_ids": ["B081R14KRR", "B0C2625KQX", "B01859QHJU"],
+      "web": [
+        {"title": "Philips Norelco Shaver 3800 Wet & Dry Electric Shaver", "brand": "Philips", "price_usd": 69.99, "source_url": "https://retailer-a.example/norelco-3800", "expected": "B0C2625KQX"},
+        {"title": "Philips Norelco Shaver 2500 Rechargeable Electric Shaver", "brand": "Philips", "price_usd": 49.99, "source_url": "https://retailer-b.example/norelco-2500", "expected": null},
+        {"title": "Philips S1560/81 Shaver 2100 Wet Electric Shaver", "brand": "Philips", "price_usd": 39.99, "source_url": "https://retailer-c.example/s1560", "expected": "B01859QHJU"},
+        {"title": "Remington F5 Power Series Foil Shaver", "brand": "Remington", "price_usd": 59.99, "source_url": "https://retailer-a.example/remington-f5", "expected": null}
+      ]
+    },
+    {
+      "id": "sony-headphones",
+      "catalog_ids": ["B00PKTU83U", "B07CZTCCB6"],
+      "web": [
+        {"title": "Sony MDR-ZX110AP Wired Headphones with Microphone", "brand": "Sony", "price_usd": 14.99, "source_url": "https://retailer-a.example/mdr-zx110ap", "expected": "B00PKTU83U"},
+        {"title": "Sony MDR-ZX110 Stereo Headphones (White)", "brand": "Sony", "price_usd": 12.99, "source_url": "https://retailer-b.example/mdr-zx110", "expected": "B07CZTCCB6"},
+        {"title": "Sony WH-1000XM5 Wireless Noise Canceling Headphones", "brand": "Sony", "price_usd": 329.99, "source_url": "https://retailer-c.example/wh1000xm5", "expected": null}
+      ]
+    },
+    {
+      "id": "cerave-skincare",
+      "catalog_ids": ["B08KVK68F7", "B0BG9Q18ZZ", "B0B4C56R68", "B0B7Q58ZHF"],
+      "web": [
+        {"title": "CeraVe Moisturizing Cream, 16 oz Body and Face Moisturizer", "brand": "CeraVe", "price_usd": 19.49, "source_url": "https://retailer-a.example/cerave-cream", "expected": "B08KVK68F7"},
+        {"title": "CeraVe Foaming Facial Cleanser for Normal to Oily Skin, 12 oz", "brand": "CeraVe", "price_usd": 15.99, "source_url": "https://retailer-b.example/cerave-foaming", "expected": "B0B4C56R68"},
+        {"title": "CeraVe PM Facial Moisturizing Lotion, 3 oz", "brand": "CeraVe", "price_usd": 16.99, "source_url": "https://retailer-c.example/cerave-pm", "expected": null},
+        {"title": "La Roche-Posay Toleriane Hydrating Gentle Cleanser", "brand": "La Roche-Posay", "price_usd": 16.99, "source_url": "https://retailer-a.example/toleriane", "expected": null}
+      ]
+    },
+    {
+      "id": "earbuds",
+      "catalog_ids": ["B08XPWDSWW", "B08XNCHTCY", "B08TMJFSV3", "B07PXGQC1Q"],
+      "web": [
+        {"title": "TOZO T6 True Wireless Earbuds", "brand": "TOZO", "price_usd": 24.99, "source_url": "https://retailer-a.example/tozo-t6", "expected": "B08XNCHTCY"},
+        {"title": "Anker Soundcore Life P2 True Wireless Earbuds", "brand": "Anker", "price_usd": 29.99, "source_url": "https://retailer-b.example/life-p2", "expected": "B08TMJFSV3"},
+        {"title": "Apple AirPods Pro (2nd Generation) with USB-C Case", "brand": "Apple", "price_usd": 189.99, "source_url": "https://retailer-c.example/airpods-pro-2", "expected": null},
+        {"title": "Apple AirPods (2nd Generation) with Charging Case", "brand": "Apple", "price_usd": 89.0, "source_url": "https://retailer-a.example/airpods-2", "expected": "B07PXGQC1Q"},
+        {"title": "TOZO T12 Wireless Earbuds", "brand": "TOZO", "price_usd": 29.99, "source_url": "https://retailer-b.example/tozo-t12", "expected": null}
+      ]
+    },
+    {
+      "id": "amazon-devices",
+      "catalog_ids": ["B01K8B8YA8", "B0BF73CTQF", "B08F9ZCTCL", "B0C3NMZ2C7"],
+      "web": [
+        {"title": "Amazon Echo Dot (5th Gen) Smart Speaker with Alexa", "brand": "Amazon", "price_usd": 27.99, "source_url": "https://retailer-a.example/echo-dot-5", "expected": "B0BF73CTQF"},
+        {"title": "Amazon Fire TV Stick 4K Streaming Device", "brand": "Amazon", "price_usd": 29.99, "source_url": "https://retailer-b.example/fire-tv-4k", "expected": "B0C3NMZ2C7"},
+        {"title": "Amazon Fire TV Stick Lite with Alexa Voice Remote Lite", "brand": "Amazon", "price_usd": 19.99, "source_url": "https://retailer-c.example/fire-tv-lite", "expected": "B08F9ZCTCL"},
+        {"title": "Amazon Echo Pop Compact Smart Speaker", "brand": "Amazon", "price_usd": 39.99, "source_url": "https://retailer-a.example/echo-pop", "expected": null}
+      ]
+    },
+    {
+      "id": "sandisk-cards",
+      "catalog_ids": ["B00EKPHOY6", "B09V1FT19S"],
+      "web": [
+        {"title": "SanDisk Ultra 32GB microSDHC Card with Adapter", "brand": "SanDisk", "price_usd": 7.99, "source_url": "https://retailer-a.example/sandisk-ultra-32", "expected": "B00EKPHOY6"},
+        {"title": "SanDisk Extreme 256GB microSDXC UHS-I Card", "brand": "SanDisk", "price_usd": 24.99, "source_url": "https://retailer-b.example/sandisk-extreme-256", "expected": "B09V1FT19S"},
+        {"title": "SanDisk Ultra 128GB microSDXC Card with Adapter", "brand": "SanDisk", "price_usd": 13.99, "source_url": "https://retailer-c.example/sandisk-ultra-128", "expected": null}
+      ]
+    },
+    {
+      "id": "olaplex",
+      "catalog_ids": ["B01LDFHH1K", "B0B4BG3HPM"],
+      "web": [
+        {"title": "Olaplex No. 3 Hair Perfector, 3.3 oz", "brand": "Olaplex", "price_usd": 28.0, "source_url": "https://retailer-a.example/olaplex-3", "expected": "B01LDFHH1K"},
+        {"title": "Olaplex No. 4 Bond Maintenance Shampoo", "brand": "Olaplex", "price_usd": 30.0, "source_url": "https://retailer-b.example/olaplex-4", "expected": null}
+      ]
+    }
+  ]
+}

@@ -110,6 +110,30 @@ Each result includes `similarity`, `retrieval` (mode and fused score), `top_cate
 
 **Evaluation** (`rag/eval_retrieval.py`) runs 42 queries in `data/eval/retrieval_queries.jsonl`: 14 known-item queries (Hit@1, Hit@5, MRR), 22 category and constraint queries (Precision@5, constraint compliance), and 6 out-of-catalog queries that should return nothing. It compares dense, sparse, and hybrid modes and sweeps the similarity threshold.
 
+### Catalog ↔ web reconciliation (`rag/reconcile.py`)
+
+`reconcile(catalog, web, budget_usd)` pairs each catalog product with at most one web result and returns one comparison row per product. Signals, strongest first:
+
+| Method | Rule | Confidence |
+| --- | --- | --- |
+| `asin` | The web result's Amazon URL contains the catalog ASIN | 1.0 |
+| `model_number` | Titles share an identifier such as `MDR-ZX110AP`, `Charge 4`, `5th Gen`, or `No. 3` | 0.9 |
+| `brand_title` | Compatible brands and ≥50% title-word overlap | 0.5–0.8 |
+
+Listings are never merged when brands differ (sub-brands such as Philips / Philips Norelco are compatible), when both titles have model identifiers that do not overlap (`Charge 4` vs `Charge 5`), or when variant words or storage sizes differ (`AirPods` vs `AirPods Pro`, `32GB` vs `128GB`).
+
+Each row carries both prices with their sources (`price.catalog_usd` from the 2023 snapshot, `price.live_usd` from the web URL), the difference, and `effective_price_usd`, which prefers the live price. Flags: `price_gap` (difference above 25%), `over_budget_at_live_price` (catalog price fits the budget, live price does not), `catalog_price_only`, `web_only`, and `fuzzy_match` (brand + title only).
+
+To use it in the graph, call it after tool execution on the combined product list:
+
+```python
+from rag.reconcile import reconcile_graph_products
+
+comparisons = reconcile_graph_products(state["products"], constraints.budget_usd)
+```
+
+`python -m rag.eval_reconcile` scores matching on 8 scenarios with 30 web listings in `data/eval/reconcile_scenarios.json`. Catalog products are real; the web listings are synthetic until the MCP web tool returns real results. The first run scored 28/30. Removing `4k` from the variant words fixed a missed SanDisk match, because "4K" in a long title is usually a spec rather than a model variant, so the current 29/30 reflects one round of tuning on this set. The remaining error matches "Echo Pop" to "Echo Dot (2nd Gen)", because the product-name words "Pop" and "Dot" are not compared.
+
 ## Run tests
 
 ```bash
