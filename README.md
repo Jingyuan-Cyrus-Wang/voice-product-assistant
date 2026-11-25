@@ -77,7 +77,7 @@ graph = build_graph({"rag.search": catalog_adapter, "web.search": web_adapter})
 result = graph.invoke({"user_query": "Find speakers under $100"})
 ```
 
-You can supply one adapter at a time. Any omitted tool uses its built-in mock. `run_agent` and `demo.py` pick adapters from `RAG_BACKEND`: `auto` (default) uses the private catalog for `rag.search` when `data/index/` exists and `OPENAI_API_KEY` is set, `catalog` always uses it, and `mock` always uses the fictional catalog. `web.search` stays on its mock until the MCP web tool is connected. The UI can display the resulting `answer` and `citations`, and pass `answer` to the team's TTS function.
+You can supply one adapter at a time. Any omitted tool uses its built-in mock. `run_agent` and `demo.py` pick adapters from `RAG_BACKEND`: `auto` (default) uses the private catalog for `rag.search` when `data/index/` exists and `OPENAI_API_KEY` is set, `catalog` always uses it, and `mock` always uses the fictional catalog. `web.search` stays on its mock until the MCP web tool is connected. The UI can display the resulting `answer` and `citations`. Text-to-speech is not built yet; when it is, it should read `answer`.
 
 ## Private product catalog (`rag.search`)
 
@@ -89,7 +89,7 @@ python -m rag.index             # ~3 min, ~$0.05: embeds with OpenAI, writes dat
 python -m rag.eval_retrieval    # writes data/eval/retrieval_report.md
 ```
 
-**Skip the build with a shared copy.** `data/processed/` and `data/index/` are gitignored (~155 MB together). Instead of rebuilding, ask the RAG owner for `catalog-data.zip` and unzip it in the project directory so that `data/processed/products.jsonl` and `data/index/` exist. Search still needs `OPENAI_API_KEY`, because each query is embedded. Without the data, set `RAG_BACKEND=mock` to use the fictional catalog.
+**Skip the build with a shared copy.** `data/processed/` and `data/index/` are gitignored (~155 MB together). Instead of rebuilding, download `catalog-data.zip` from the team's Applied GenAI Google Drive folder and unzip it in the project directory so that `data/processed/products.jsonl` and `data/index/` exist. Search still needs `OPENAI_API_KEY`, because each query is embedded. Without the data, set `RAG_BACKEND=mock` to use the fictional catalog.
 
 **Preprocessing** (`rag/preprocess.py`) scans every metadata row and keeps the 2,500 most-reviewed priced products per category. Unpriced listings and service listings such as warranties are dropped. Each product gets up to 3 review snippets (verified purchases with the most helpful votes, from the first 5M review rows), a brand, the full category path, a package size and price per unit (fl oz, oz, or count, from product details or the title), ingredients when listed, and seller-stated eco evidence when the listing names a specific attribute such as refillable or recyclable packaging. Prices are dataset snapshot values, labeled in `price_source`, so use `web.search` for current prices.
 
