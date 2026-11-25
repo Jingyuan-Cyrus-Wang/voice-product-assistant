@@ -89,6 +89,8 @@ python -m rag.index             # ~3 min, ~$0.05: embeds with OpenAI, writes dat
 python -m rag.eval_retrieval    # writes data/eval/retrieval_report.md
 ```
 
+**Skip the build with a shared copy.** `data/processed/` and `data/index/` are gitignored (~155 MB together). Instead of rebuilding, ask the RAG owner for `catalog-data.zip` and unzip it in the project directory so that `data/processed/products.jsonl` and `data/index/` exist. Search still needs `OPENAI_API_KEY`, because each query is embedded. Without the data, set `RAG_BACKEND=mock` to use the fictional catalog.
+
 **Preprocessing** (`rag/preprocess.py`) scans every metadata row and keeps the 2,500 most-reviewed priced products per category. Unpriced listings and service listings such as warranties are dropped. Each product gets up to 3 review snippets (verified purchases with the most helpful votes, from the first 5M review rows), a brand, the full category path, a package size and price per unit (fl oz, oz, or count, from product details or the title), ingredients when listed, and seller-stated eco evidence when the listing names a specific attribute such as refillable or recyclable packaging. Prices are dataset snapshot values, labeled in `price_source`, so use `web.search` for current prices.
 
 **Indexing** (`rag/index.py`) embeds title + features + review snippets with `text-embedding-3-small` and stores vectors in Chroma with brand, price, price per unit, rating, category, and eco flags as metadata.
@@ -110,6 +112,16 @@ graph = build_graph({"rag.search": rag_search})
 Each result includes `similarity`, `retrieval` (mode and fused score), `category_path`, `price_per_unit`, and `review_snippets` alongside the standard product fields. Brand filters accept sub-brands, so `philips` matches `Philips Norelco`.
 
 **Evaluation** (`rag/eval_retrieval.py`) runs 44 queries in `data/eval/retrieval_queries.jsonl`: 14 known-item queries (Hit@1, Hit@5, MRR), 24 category and constraint queries (Precision@5, constraint compliance), and 6 out-of-catalog queries that should return nothing. It compares dense, sparse, and hybrid modes and sweeps the similarity threshold. A result is relevant when a term names its own product type or exactly names a level of its category path; an earlier subset match also credited accessories (a keyboard-and-mouse combo for "mice", a diffuser attachment for "hair dryers") via shared parents such as `Keyboards, Mice & Accessories`. The stricter check lowered hybrid Precision@5 from 0.90 to 0.89 on the original 42 queries; with two added earbud queries (wireless, wired), both at 1.00, it is 0.90.
+
+Results at the default similarity threshold (0.40), from `data/eval/retrieval_report.md`:
+
+| Mode | Hit@1 | Hit@5 | MRR | Precision@5 | Constraint compliance | Negatives rejected |
+| --- | --- | --- | --- | --- | --- | --- |
+| dense | 0.64 | 1.00 | 0.81 | 0.86 | 1.00 | 4/6 |
+| sparse | 0.86 | 0.93 | 0.89 | 0.87 | 1.00 | 4/6 |
+| **hybrid (used by the agent)** | 0.71 | 0.93 | 0.82 | 0.90 | 1.00 | 4/6 |
+
+Hybrid has the best Precision@5; keyword-only (sparse) search ranks the exact known item first more often (Hit@1). The threshold and a few fixes were tuned on these same queries, so treat the numbers as optimistic.
 
 ### Catalog ↔ web reconciliation (`rag/reconcile.py`)
 
