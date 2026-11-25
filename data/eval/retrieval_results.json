@@ -7,7 +7,7 @@
         "hit@1": 0.6428571428571429,
         "hit@5": 1.0,
         "mrr": 0.8095238095238095,
-        "precision@5": 0.8454545454545456,
+        "precision@5": 0.8583333333333334,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.6666666666666666
       },
@@ -19,8 +19,8 @@
           "returned": 5,
           "top": [
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)"
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)"
           ],
           "rank": 2,
           "hit1": false,
@@ -35,7 +35,7 @@
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
             "Aveeno Active Naturals Ultra-Calming Foaming Cleanser, Fragr ($77.98, sim 0.5392)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)"
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)"
           ],
           "rank": 1,
           "hit1": true,
@@ -49,8 +49,8 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
-            "SexyHair Style Hard Up Hard Holding Gel | Extreme Hold | Non ($19.99, sim 0.6405)"
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
+            "SexyHair Style Hard Up Hard Holding Gel | Extreme Hold | Non ($19.99, sim 0.6406)"
           ],
           "rank": 2,
           "hit1": false,
@@ -63,7 +63,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -95,7 +95,7 @@
           "top": [
             "Nad's for Men Hair Removal Cream - Painless Hair Removal For ($5.98, sim 0.6851)",
             "Veet Hair Removal Cream for Men, 13.5 Ounce ($19.97, sim 0.63)",
-            "SoftSheen-Carson Magic Razorless Shaving Cream for Men, Hair ($14.98, sim 0.5829)"
+            "SoftSheen-Carson Magic Razorless Shaving Cream for Men, Hair ($14.98, sim 0.583)"
           ],
           "rank": 1,
           "hit1": true,
@@ -108,7 +108,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -123,7 +123,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Charge 3 - Waterproof Portable Bluetooth Speaker (Red) ($79.95, sim 0.7043)"
           ],
@@ -139,7 +139,7 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
             "SABRENT 7 Port USB 3.0 HUB + 2 Charging Ports with 12V/4A Po ($35.99, sim 0.6564)"
           ],
           "rank": 2,
@@ -154,8 +154,8 @@
           "returned": 5,
           "top": [
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
-            "BONTEC Tilt TV Wall Mount for Most 37-85 Inch LED LCD OLED F ($26.99, sim 0.6741)"
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
+            "BONTEC Tilt TV Wall Mount for Most 37-85 Inch LED LCD OLED F ($26.99, sim 0.6742)"
           ],
           "rank": 2,
           "hit1": false,
@@ -168,9 +168,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
-            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4605)",
-            "Crucial 8GB Single DDR4 2400 MT/S (PC4-19200) SR x8 SODIMM 2 ($17.89, sim 0.4362)"
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
+            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4606)",
+            "Crucial 8GB Single DDR4 2400 MT/S (PC4-19200) SR x8 SODIMM 2 ($17.89, sim 0.4363)"
           ],
           "rank": 1,
           "hit1": true,
@@ -200,7 +200,7 @@
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
             "Logitech Stereo Headset H110, Standard Packaging, Silver ($19.21, sim 0.5275)",
-            "Logitech Z313 2.1 Speaker System ($59.99, sim 0.515)"
+            "Logitech Z313 2.1 Speaker System ($59.99, sim 0.5149)"
           ],
           "rank": 1,
           "hit1": true,
@@ -215,7 +215,7 @@
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
             "Roku Streaming Stick (3600R) - HD Streaming Player with Quad ($34.95, sim 0.654)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)"
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)"
           ],
           "rank": 1,
           "hit1": true,
@@ -254,9 +254,9 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Oran ($33.99, sim 0.61)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Oran ($33.99, sim 0.6101)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -267,7 +267,7 @@
           "query": "quiet wireless computer mouse for the office",
           "returned": 5,
           "top": [
-            "LeadsaiL Wireless Mouse for Laptop, 2.4G Portable Slim Cordl ($9.99, sim 0.631)",
+            "LeadsaiL Wireless Mouse for Laptop, 2.4G Portable Slim Cordl ($9.99, sim 0.6311)",
             "VssoPlor Wireless Mouse, 2.4G Slim Portable Computer Mice wi ($13.99, sim 0.6291)",
             "cimetech Wireless Mouse, 2.4G Wireless Ergonomic Optical Mou ($9.99, sim 0.6214)"
           ],
@@ -293,9 +293,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "Seagate Backup Plus Portable 5TB External Hard Drive HDD \u2013 R ($279.99, sim 0.5937)",
-            "SanDisk 2TB Extreme Portable SSD - Up to 1050MB/s - USB-C, U ($119.99, sim 0.5919)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "Seagate Backup Plus Portable 5TB External Hard Drive HDD \u2013 R ($279.99, sim 0.5936)",
+            "SanDisk 2TB Extreme Portable SSD - Up to 1050MB/s - USB-C, U ($119.99, sim 0.5918)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -306,9 +306,9 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Donerton Smart Watch, Fitness Tracker for Android Phones, Fi ($29.99, sim 0.6612)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)"
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Donerton Smart Watch, Fitness Tracker for Android Phones, Fi ($29.99, sim 0.6611)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -319,9 +319,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)",
-            "Tenda AX3000 WiFi 6 Gaming Router, Dual Band Gigabit Interne ($76.49, sim 0.5226)",
-            "WiFi Extender, WiFi Booster 1200Mbps 2.4&5GHz Dual Band(1080 ($41.99, sim 0.5151)"
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)",
+            "Tenda AX3000 WiFi 6 Gaming Router, Dual Band Gigabit Interne ($76.49, sim 0.5184)",
+            "WiFi Extender, WiFi Booster 1200Mbps 2.4&5GHz Dual Band(1080 ($41.99, sim 0.5144)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -332,7 +332,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "HDMI Cable 8K / 4K \u2013 15ft \u2013 with A.I.S Shielding \u2013 Designed  ($10.99, sim 0.6948)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -346,7 +346,7 @@
           "returned": 5,
           "top": [
             "Head & Shoulders Smooth & Silky Shampoo, 675ml ($14.99, sim 0.609)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)"
           ],
           "precision": 1.0,
@@ -384,7 +384,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline Hyper Easy Liquid Pen No-Skip Waterproof Eyeliner ($7.98, sim 0.639)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)"
           ],
@@ -397,7 +397,7 @@
           "query": "hair dryer that reduces frizz",
           "returned": 5,
           "top": [
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)",
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
             "REVLON 1100 Watt 3 Heat 2 Speed Pro Collection One Step Ioni ($43.99, sim 0.5545)"
           ],
@@ -411,7 +411,7 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
             "Sun Bum Original SPF 30 Sunscreen Face Stick | Vegan and Haw ($9.91, sim 0.5408)"
           ],
           "precision": 1.0,
@@ -451,7 +451,7 @@
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
             "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Oran ($33.99, sim 0.5313)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -476,7 +476,7 @@
           "returned": 5,
           "top": [
             "Reusable Makeup Remover Pads | Eco Friendly & Zero Waste Cot ($6.99, sim 0.4949)",
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "ProCIV Reusable Makeup Remover Pads, 20 Packs Washable Organ ($8.99, sim 0.4519)"
           ],
           "precision": 0.4,
@@ -501,9 +501,9 @@
           "query": "headphones",
           "returned": 5,
           "top": [
-            "OneOdio A71 Hi-Res Studio Recording Headphones - Wired Over  ($32.99, sim 0.5418)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "OneOdio Over Ear Headphone, Wired Bass Headsets with 50mm Dr ($32.99, sim 0.5356)"
+            "OneOdio A71 Hi-Res Studio Recording Headphones - Wired Over  ($32.99, sim 0.5419)",
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "OneOdio Over Ear Headphone, Wired Bass Headsets with 50mm Dr ($32.99, sim 0.5357)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -541,8 +541,8 @@
           "returned": 5,
           "top": [
             "Keiby Citom Professional Stainless Steel Nail Clipper Travel ($16.99, sim 0.472)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)",
-            "Cuticle Trimmer with Cuticle Pusher - Easkep Cuticle Remover ($5.99, sim 0.4364)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)",
+            "Cuticle Trimmer with Cuticle Pusher - Easkep Cuticle Remover ($5.99, sim 0.4365)"
           ],
           "rejected": false
         },
@@ -561,6 +561,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "Wireless Earbuds, Bluetooth 5.3 Headphones in Ear with Noise ($21.99, sim 0.5787)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Apple EarPods Headphones with 3.5mm Plug. Microphone with Bu ($16.99, sim 0.5554)",
+            "Apple EarPods Headphones with Lightning Connector. Microphon ($16.99, sim 0.5537)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -571,7 +597,7 @@
         "hit@1": 0.8571428571428571,
         "hit@5": 0.9285714285714286,
         "mrr": 0.8928571428571429,
-        "precision@5": 0.8818181818181817,
+        "precision@5": 0.8666666666666667,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.6666666666666666
       },
@@ -582,8 +608,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Panasonic ARC5 Electric Razor for Men with Pop-Up Trimmer, W ($147.4, sim 0.6141)"
           ],
           "rank": 2,
@@ -612,7 +638,7 @@
           "query": "extra hold shining hair gel from SoftSheen Carson",
           "returned": 5,
           "top": [
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
             "SoftSheen-Carson Magic Razorless Shaving for Men, Magic Shav ($2.77, sim 0.4165)"
           ],
@@ -627,7 +653,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Mineral Fusion Nail Polish Remover, Acetone-Free & Non Dryin ($7.98, sim 0.6155)"
           ],
@@ -672,7 +698,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -687,7 +713,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)"
           ],
@@ -702,9 +728,9 @@
           "query": "powered 4-port USB 3.0 hub with a smart charging port",
           "returned": 5,
           "top": [
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 1,
           "hit1": true,
@@ -717,9 +743,9 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
-            "PERLESMITH UL Listed TV Mount for Most 32-82 inch TV, Univer ($32.99, sim 0.6241)",
-            "Pipishell UL Listed Tilt TV Wall Mount Bracket Low Profile f ($21.99, sim 0.6309)"
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
+            "PERLESMITH UL Listed TV Mount for Most 32-82 inch TV, Univer ($32.99, sim 0.6242)",
+            "Pipishell UL Listed Tilt TV Wall Mount Bracket Low Profile f ($21.99, sim 0.631)"
           ],
           "rank": 1,
           "hit1": true,
@@ -732,7 +758,7 @@
           "query": "KVR16LS11/4",
           "returned": 2,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)"
           ],
           "rank": 1,
@@ -777,7 +803,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Roku Express 4K+ | Streaming Player HD/4K/HDR with Roku Voic ($39.99, sim 0.6142)"
           ],
           "rank": 1,
@@ -817,7 +843,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "iFox Portable Bluetooth Shower Speaker, IPX7 Waterproof Outd ($27.99, sim 0.5673)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -830,11 +856,11 @@
           "query": "quiet wireless computer mouse for the office",
           "returned": 5,
           "top": [
-            "seenda Wireless Mouse, Rechargeable Light Up Mouse for Lapto ($14.99, sim 0.5585)",
-            "Logitech Pebble Wireless Mouse with Bluetooth or 2.4 GHz Rec ($23.4, sim 0.5441)",
+            "seenda Wireless Mouse, Rechargeable Light Up Mouse for Lapto ($14.99, sim 0.5586)",
+            "Logitech Pebble Wireless Mouse with Bluetooth or 2.4 GHz Rec ($23.4, sim 0.5442)",
             "Wireless Bluetooth Computer Mouse for MacBook Air Mac Pro La ($19.99, sim 0.614)"
           ],
-          "precision": 1.0,
+          "precision": 0.6,
           "compliance": true
         },
         {
@@ -856,9 +882,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "Seagate Expansion SSD 1TB External Solid State Drive \u2013 Up to ($129.99, sim 0.5139)",
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "UGREEN 2.5\" Hard Drive Enclosure USB 3.0 to SATA III for 2.5 ($11.99, sim 0.504)"
+            "Seagate Expansion SSD 1TB External Solid State Drive \u2013 Up to ($129.99, sim 0.5138)",
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "UGREEN 2.5\" Hard Drive Enclosure USB 3.0 to SATA III for 2.5 ($11.99, sim 0.5039)"
           ],
           "precision": 0.4,
           "compliance": true
@@ -869,9 +895,9 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)",
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)"
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -882,9 +908,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "BrosTrend WiFi Extender AC1200 WiFi Booster and Signal Ampli ($39.99, sim 0.4678)",
-            "TP-Link Deco Whole Home Mesh WiFi System (Deco S4) \u2013 Up to 2 ($54.99, sim 0.4542)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "BrosTrend WiFi Extender AC1200 WiFi Booster and Signal Ampli ($39.99, sim 0.467)",
+            "TP-Link Deco Whole Home Mesh WiFi System (Deco S4) \u2013 Up to 2 ($54.99, sim 0.4581)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -897,7 +923,7 @@
           "top": [
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Cable Matters 3-Pack High Speed HDMI Cable 15 ft with 4K @60 ($19.99, sim 0.6206)",
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)"
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -922,8 +948,8 @@
           "returned": 5,
           "top": [
             "Eucerin Daily Protection Face Lotion - Broad Spectrum SPF 30 ($9.91, sim 0.4479)",
-            "CETAPHIL Gentle Skin Cleanser 20 fl oz, Hydrating Face Wash  ($19.9, sim 0.4344)",
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)"
+            "CETAPHIL Gentle Skin Cleanser 20 fl oz, Hydrating Face Wash  ($19.9, sim 0.4345)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -964,7 +990,7 @@
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.18, sim 0.5283)",
             "Revlon Compact Hair Dryer | 1875W Lightweight Design, Perfec ($13.99, sim 0.5053)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -974,7 +1000,7 @@
           "returned": 5,
           "top": [
             "Coppertone SPORT Sunscreen Spray SPF 50, Water Resistant Spr ($9.25, sim 0.5141)",
-            "Banana Boat Sport Ultra SPF 50 Sunscreen Spray | Banana Boat ($13.48, sim 0.517)",
+            "Banana Boat Sport Ultra SPF 50 Sunscreen Spray | Banana Boat ($13.48, sim 0.5171)",
             "La Roche-Posay Anthelios Tinted Sunscreen SPF 50 | Ultra-Lig ($45.98, sim 0.5101)"
           ],
           "precision": 1.0,
@@ -1000,7 +1026,7 @@
           "returned": 5,
           "top": [
             "Andis 32400 Slimline Pro Cord/Cordless Beard Trimmer, Lithiu ($65.2, sim 0.5718)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "Wahl Groomsman Rechargeable Beard Trimming kit for Mustaches ($27.99, sim 0.5938)"
           ],
           "precision": 1.0,
@@ -1012,9 +1038,9 @@
           "query": "bluetooth speaker",
           "returned": 5,
           "top": [
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL Xtreme 2 Portable Waterproof Wireless Bluetooth Speaker  ($199.0, sim 0.4893)"
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)",
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL Xtreme 2 Portable Waterproof Wireless Bluetooth Speaker  ($199.0, sim 0.4894)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -1038,7 +1064,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 3,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "Face Roller by Revlon, Reusable Facial Skincare Tool & Refil ($26.76, sim 0.4396)",
             "Neutrogena Cleansing Fragrance Free Makeup Remover Face Wipe ($10.27, sim 0.4041)"
           ],
@@ -1124,6 +1150,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "Soundcore by Anker Life P3 Noise Cancelling Earbuds, Ultra L ($69.99, sim 0.5159)",
+            "Sony WF-1000XM3 Truly Wireless Noise Cancelling Headphones w ($99.0, sim 0.5479)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "LUDOS Ultra Earbuds Wired in Ear Headphones with Tangle-Free ($18.97, sim 0.4962)",
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -1145,8 +1197,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -1161,7 +1213,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -1176,7 +1228,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -1190,7 +1242,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -1207,7 +1259,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -1235,7 +1287,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -1250,7 +1302,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -1266,8 +1318,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -1280,7 +1332,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -1295,9 +1347,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)",
-            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4605)"
+            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4606)"
           ],
           "rank": 1,
           "hit1": true,
@@ -1326,7 +1378,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -1341,7 +1393,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -1381,7 +1433,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -1420,9 +1472,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -1433,8 +1485,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -1446,9 +1498,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -1459,7 +1511,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -1473,7 +1525,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -1485,7 +1537,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -1511,7 +1563,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -1525,10 +1577,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -1538,8 +1590,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -1564,7 +1616,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -1577,8 +1629,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -1602,7 +1654,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 5,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "Face Roller by Revlon, Reusable Facial Skincare Tool & Refil ($26.76, sim 0.4396)",
             "Neutrogena Cleansing Fragrance Free Makeup Remover Face Wipe ($10.27, sim 0.4041)"
           ],
@@ -1629,8 +1681,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -1669,7 +1721,7 @@
           "top": [
             "Nail Clippers Sets High Precisio Stainless Steel Nail Cutter ($14.99, sim 0.4271)",
             "Tweezerman Stainless Steel Nail Combo Set with Fingernail an ($9.93, sim 0.4364)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)"
           ],
           "rejected": false
         },
@@ -1688,6 +1740,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     }
@@ -1700,7 +1778,7 @@
         "hit@1": 0.7142857142857143,
         "hit@5": 0.9285714285714286,
         "mrr": 0.8214285714285714,
-        "precision@5": 0.9090909090909091,
+        "precision@5": 0.9083333333333333,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.0
       },
@@ -1711,8 +1789,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -1727,7 +1805,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -1742,7 +1820,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -1756,7 +1834,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -1773,7 +1851,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -1801,7 +1879,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -1816,7 +1894,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -1832,8 +1910,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -1846,7 +1924,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -1861,9 +1939,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)",
-            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3837)"
+            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3838)"
           ],
           "rank": 1,
           "hit1": true,
@@ -1892,7 +1970,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -1907,7 +1985,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -1947,7 +2025,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -1986,9 +2064,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -1999,8 +2077,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -2012,9 +2090,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -2025,7 +2103,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -2039,7 +2117,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -2051,7 +2129,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -2077,7 +2155,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -2091,10 +2169,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -2104,8 +2182,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -2130,7 +2208,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -2143,8 +2221,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -2168,7 +2246,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 5,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "SPF Lip Balm 4-Pack by Earth's Daughter - Lip Sunscreen, SPF ($8.95, sim 0.3974)",
             "Everyone Liquid Hand Soap, 12.75 Ounce (Pack of 3), Apricot  ($17.95, sim 0.3694)"
           ],
@@ -2195,8 +2273,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -2208,7 +2286,7 @@
           "returned": 5,
           "top": [
             "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 4.0, ($89.99, sim 0.393)",
-            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3741)",
+            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3742)",
             "SIN SHINE - Compressed Air 3.0- Multi-Use Electric Air Duste ($54.59, sim 0.288)"
           ],
           "rejected": false
@@ -2231,9 +2309,9 @@
           "query": "all-season car tires",
           "returned": 5,
           "top": [
-            "Wireless CarPlay Adapter, CarPlay Dongle for OEM Wired CarPl ($79.99, sim 0.2331)",
+            "Wireless CarPlay Adapter, CarPlay Dongle for OEM Wired CarPl ($79.99, sim 0.2332)",
             "ORSKEY Dash Cam 1080P Full HD Car DVR Dashboard Camera Video ($49.99, sim 0.2384)",
-            "Votex - The Original 6 3/4 Inch - Car Wash Proof Short EPDM  ($29.99, sim 0.2466)"
+            "Votex - The Original 6 3/4 Inch - Car Wash Proof Short EPDM  ($29.99, sim 0.2467)"
           ],
           "rejected": false
         },
@@ -2245,7 +2323,7 @@
           "top": [
             "Nail Clippers Sets High Precisio Stainless Steel Nail Cutter ($14.99, sim 0.4271)",
             "Tweezerman Stainless Steel Nail Combo Set with Fingernail an ($9.93, sim 0.4364)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)"
           ],
           "rejected": false
         },
@@ -2255,9 +2333,9 @@
           "query": "men's running shoes size 10",
           "returned": 5,
           "top": [
-            "Styla Hair 10 Pack Stretch Fashion Headbands Non-Slip Head W ($11.99, sim 0.2862)",
-            "Acqua Di Gio by Giorgio Armani for men ($55.99, sim 0.2575)",
-            "SHOKZ OpenRun (AfterShokz Aeropex) - Open-Ear Bluetooth Bone ($129.95, sim 0.2976)"
+            "Styla Hair 10 Pack Stretch Fashion Headbands Non-Slip Head W ($11.99, sim 0.2863)",
+            "Acqua Di Gio by Giorgio Armani for men ($55.99, sim 0.2573)",
+            "SHOKZ OpenRun (AfterShokz Aeropex) - Open-Ear Bluetooth Bone ($129.95, sim 0.2977)"
           ],
           "rejected": false
         },
@@ -2272,6 +2350,32 @@
             "Emergency Hand Crank Radio with 3 LED Flashlight, Esky AM/FM ($18.99, sim 0.1743)"
           ],
           "rejected": false
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -2282,7 +2386,7 @@
         "hit@1": 0.7142857142857143,
         "hit@5": 0.9285714285714286,
         "mrr": 0.8214285714285714,
-        "precision@5": 0.9090909090909091,
+        "precision@5": 0.9083333333333333,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.16666666666666666
       },
@@ -2293,8 +2397,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -2309,7 +2413,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -2324,7 +2428,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -2338,7 +2442,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -2355,7 +2459,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -2383,7 +2487,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -2398,7 +2502,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -2414,8 +2518,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -2428,7 +2532,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -2443,9 +2547,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)",
-            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3837)"
+            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3838)"
           ],
           "rank": 1,
           "hit1": true,
@@ -2474,7 +2578,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -2489,7 +2593,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -2529,7 +2633,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -2568,9 +2672,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -2581,8 +2685,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -2594,9 +2698,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -2607,7 +2711,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -2621,7 +2725,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -2633,7 +2737,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -2659,7 +2763,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -2673,10 +2777,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -2686,8 +2790,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -2712,7 +2816,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -2725,8 +2829,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -2750,7 +2854,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 5,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "SPF Lip Balm 4-Pack by Earth's Daughter - Lip Sunscreen, SPF ($8.95, sim 0.3974)",
             "Everyone Liquid Hand Soap, 12.75 Ounce (Pack of 3), Apricot  ($17.95, sim 0.3694)"
           ],
@@ -2777,8 +2881,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -2790,7 +2894,7 @@
           "returned": 5,
           "top": [
             "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 4.0, ($89.99, sim 0.393)",
-            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3741)",
+            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3742)",
             "SIN SHINE - Compressed Air 3.0- Multi-Use Electric Air Duste ($54.59, sim 0.288)"
           ],
           "rejected": false
@@ -2825,7 +2929,7 @@
           "top": [
             "Nail Clippers Sets High Precisio Stainless Steel Nail Cutter ($14.99, sim 0.4271)",
             "Tweezerman Stainless Steel Nail Combo Set with Fingernail an ($9.93, sim 0.4364)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)"
           ],
           "rejected": false
         },
@@ -2835,9 +2939,9 @@
           "query": "men's running shoes size 10",
           "returned": 5,
           "top": [
-            "Styla Hair 10 Pack Stretch Fashion Headbands Non-Slip Head W ($11.99, sim 0.2862)",
-            "Acqua Di Gio by Giorgio Armani for men ($55.99, sim 0.2575)",
-            "SHOKZ OpenRun (AfterShokz Aeropex) - Open-Ear Bluetooth Bone ($129.95, sim 0.2976)"
+            "Styla Hair 10 Pack Stretch Fashion Headbands Non-Slip Head W ($11.99, sim 0.2863)",
+            "Acqua Di Gio by Giorgio Armani for men ($55.99, sim 0.2573)",
+            "SHOKZ OpenRun (AfterShokz Aeropex) - Open-Ear Bluetooth Bone ($129.95, sim 0.2977)"
           ],
           "rejected": false
         },
@@ -2848,6 +2952,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -2858,7 +2988,7 @@
         "hit@1": 0.7142857142857143,
         "hit@5": 0.9285714285714286,
         "mrr": 0.8214285714285714,
-        "precision@5": 0.9090909090909091,
+        "precision@5": 0.9083333333333333,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.3333333333333333
       },
@@ -2869,8 +2999,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -2885,7 +3015,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -2900,7 +3030,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -2914,7 +3044,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -2931,7 +3061,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -2959,7 +3089,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -2974,7 +3104,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -2990,8 +3120,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -3004,7 +3134,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -3019,9 +3149,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)",
-            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3837)"
+            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3838)"
           ],
           "rank": 1,
           "hit1": true,
@@ -3050,7 +3180,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -3065,7 +3195,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -3105,7 +3235,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -3144,9 +3274,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -3157,8 +3287,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -3170,9 +3300,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -3183,7 +3313,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -3197,7 +3327,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -3209,7 +3339,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -3235,7 +3365,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -3249,10 +3379,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -3262,8 +3392,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -3288,7 +3418,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -3301,8 +3431,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -3326,7 +3456,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 5,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "SPF Lip Balm 4-Pack by Earth's Daughter - Lip Sunscreen, SPF ($8.95, sim 0.3974)",
             "Everyone Liquid Hand Soap, 12.75 Ounce (Pack of 3), Apricot  ($17.95, sim 0.3694)"
           ],
@@ -3353,8 +3483,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -3366,7 +3496,7 @@
           "returned": 5,
           "top": [
             "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 4.0, ($89.99, sim 0.393)",
-            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3741)",
+            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3742)",
             "WAHL Groomsman Battery Operated Beard Trimming kit for Musta ($17.99, sim 0.3584)"
           ],
           "rejected": false
@@ -3398,7 +3528,7 @@
           "top": [
             "Nail Clippers Sets High Precisio Stainless Steel Nail Cutter ($14.99, sim 0.4271)",
             "Tweezerman Stainless Steel Nail Combo Set with Fingernail an ($9.93, sim 0.4364)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)"
           ],
           "rejected": false
         },
@@ -3408,8 +3538,8 @@
           "query": "men's running shoes size 10",
           "returned": 2,
           "top": [
-            "Gillette Sensor Excel Razor Blades for Men Pack of 10 Blades ($16.49, sim 0.3008)",
-            "Joomra Pillow Slippers for Women and Men Non Slip Quick Dryi ($23.99, sim 0.334)"
+            "Gillette Sensor Excel Razor Blades for Men Pack of 10 Blades ($16.49, sim 0.3013)",
+            "Joomra Pillow Slippers for Women and Men Non Slip Quick Dryi ($23.99, sim 0.3345)"
           ],
           "rejected": false
         },
@@ -3420,6 +3550,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -3430,7 +3586,7 @@
         "hit@1": 0.7142857142857143,
         "hit@5": 0.9285714285714286,
         "mrr": 0.8214285714285714,
-        "precision@5": 0.9090909090909091,
+        "precision@5": 0.9083333333333333,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.5
       },
@@ -3441,8 +3597,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -3457,7 +3613,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -3472,7 +3628,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -3486,7 +3642,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -3503,7 +3659,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -3531,7 +3687,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -3546,7 +3702,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -3562,8 +3718,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -3576,7 +3732,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -3591,9 +3747,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)",
-            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3837)"
+            "Kingston 8 GB microSDHC Class 4 Flash Memory Card SDC4/8GB,B ($9.99, sim 0.3838)"
           ],
           "rank": 1,
           "hit1": true,
@@ -3622,7 +3778,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -3637,7 +3793,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -3677,7 +3833,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -3716,9 +3872,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -3729,8 +3885,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -3742,9 +3898,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -3755,7 +3911,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -3769,7 +3925,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -3781,7 +3937,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -3807,7 +3963,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -3821,10 +3977,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -3834,8 +3990,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -3860,7 +4016,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -3873,8 +4029,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -3898,7 +4054,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 5,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "SPF Lip Balm 4-Pack by Earth's Daughter - Lip Sunscreen, SPF ($8.95, sim 0.3974)",
             "Everyone Liquid Hand Soap, 12.75 Ounce (Pack of 3), Apricot  ($17.95, sim 0.3694)"
           ],
@@ -3925,8 +4081,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -3938,7 +4094,7 @@
           "returned": 3,
           "top": [
             "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 4.0, ($89.99, sim 0.393)",
-            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3741)",
+            "MANSCAPED\u00ae Electric Groin Hair Trimmer, The Lawn Mower\u2122 3.0, ($69.99, sim 0.3742)",
             "WAHL Groomsman Battery Operated Beard Trimming kit for Musta ($17.99, sim 0.3584)"
           ],
           "rejected": false
@@ -3969,7 +4125,7 @@
           "top": [
             "Nail Clippers Sets High Precisio Stainless Steel Nail Cutter ($14.99, sim 0.4271)",
             "Tweezerman Stainless Steel Nail Combo Set with Fingernail an ($9.93, sim 0.4364)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)"
           ],
           "rejected": false
         },
@@ -3988,6 +4144,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -4009,8 +4191,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -4025,7 +4207,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -4040,7 +4222,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -4054,7 +4236,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -4071,7 +4253,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -4099,7 +4281,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -4114,7 +4296,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -4130,8 +4312,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -4144,7 +4326,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -4159,9 +4341,9 @@
           "query": "KVR16LS11/4",
           "returned": 5,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
             "Verbatim 1239475 43500 4.7GB 16x DVD+R Matt Silver - 25 Pack ($21.66, sim 0.4151)",
-            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4605)"
+            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4606)"
           ],
           "rank": 1,
           "hit1": true,
@@ -4190,7 +4372,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -4205,7 +4387,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -4245,7 +4427,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -4284,9 +4466,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -4297,8 +4479,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -4310,9 +4492,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -4323,7 +4505,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -4337,7 +4519,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -4349,7 +4531,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -4375,7 +4557,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -4389,10 +4571,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -4402,8 +4584,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -4428,7 +4610,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -4441,8 +4623,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -4466,7 +4648,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 5,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "Face Roller by Revlon, Reusable Facial Skincare Tool & Refil ($26.76, sim 0.4396)",
             "Neutrogena Cleansing Fragrance Free Makeup Remover Face Wipe ($10.27, sim 0.4041)"
           ],
@@ -4493,8 +4675,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -4533,7 +4715,7 @@
           "top": [
             "Nail Clippers Sets High Precisio Stainless Steel Nail Cutter ($14.99, sim 0.4271)",
             "Tweezerman Stainless Steel Nail Combo Set with Fingernail an ($9.93, sim 0.4364)",
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)"
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)"
           ],
           "rejected": false
         },
@@ -4552,6 +4734,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     },
@@ -4562,7 +4770,7 @@
         "hit@1": 0.7142857142857143,
         "hit@5": 0.9285714285714286,
         "mrr": 0.8214285714285714,
-        "precision@5": 0.8818181818181817,
+        "precision@5": 0.8833333333333333,
         "constraint_compliance": 1.0,
         "negatives_rejected": 0.8333333333333334
       },
@@ -4573,8 +4781,8 @@
           "query": "rechargeable Philips electric shaver for wet and dry shaving with a pop-up trimmer",
           "returned": 5,
           "top": [
-            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.649)",
-            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6598)",
+            "Philips Norelco S1560/81 Shaver 2100 Rechargeable Wet Electr ($129.9, sim 0.6491)",
+            "Philips Norelco Shaver 3800, Rechargeable Wet & Dry Shaver w ($79.99, sim 0.6599)",
             "Philips Norelco Shaver 2300 Rechargeable Electric Shaver wit ($44.96, sim 0.6664)"
           ],
           "rank": 2,
@@ -4589,7 +4797,7 @@
           "returned": 5,
           "top": [
             "Eau Thermale Avene Thermal Spring Water, Soothing Calming Fa ($37.0, sim 0.69)",
-            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.539)",
+            "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5391)",
             "Mario Badescu Facial Spray with Aloe, Herbs and Rose Water f ($7.0, sim 0.4978)"
           ],
           "rank": 1,
@@ -4604,7 +4812,7 @@
           "returned": 5,
           "top": [
             "SoftSheen-Carson Let's Jam! Shining and Conditioning Gel by  ($8.0, sim 0.6929)",
-            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6911)",
+            "SoftSheen-Carson Let's Jam! Shining and Conditioning Hair Ge ($6.63, sim 0.6912)",
             "Cantu Extra Hold Edge Stay Gel for Natural Hair with Shea Bu ($17.12, sim 0.5624)"
           ],
           "rank": 2,
@@ -4618,7 +4826,7 @@
           "query": "pure acetone remover for gel nail polish",
           "returned": 5,
           "top": [
-            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7219)",
+            "Pronto 100% Acetone Gel Nail Polish Remover - Gel Polish Rem ($12.99, sim 0.7218)",
             "Eternal Gel Polish Remover for Nails - 100% Acetone Gel Nail ($9.75, sim 0.6868)",
             "Super Nail Pure Acetone, AS SHOWN 16 Fl Oz ($13.38, sim 0.6819)"
           ],
@@ -4635,7 +4843,7 @@
           "top": [
             "Bold Uniq Purple Hair Mask - For Blonde, Platinum, Bleached, ($29.99, sim 0.6152)",
             "Matrix Brass Off Blue Shampoo | Color Depositing | Refreshes ($40.0, sim 0.6222)",
-            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6123)"
+            "REDKEN Blondage Color Depositing Purple Shampoo For Blonde H ($7.0, sim 0.6124)"
           ],
           "rank": null,
           "hit1": false,
@@ -4663,7 +4871,7 @@
           "query": "grapefruit body wash with salicylic acid for body acne",
           "returned": 5,
           "top": [
-            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6723)",
+            "Amazon Basics Clarifying Pink Grapefruit Body Wash, 2% Salic ($17.63, sim 0.6722)",
             "Neutrogena Oil-Free Salicylic Acid Pink Grapefruit Pore Clea ($9.54, sim 0.6084)",
             "Neutrogena Oil Free Acne Facial Moisturizer with.5% Salicyli ($9.12, sim 0.5595)"
           ],
@@ -4678,7 +4886,7 @@
           "query": "JBL Charge 4 waterproof speaker",
           "returned": 5,
           "top": [
-            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.785)",
+            "JBL Charge 4 - Waterproof Portable Bluetooth Speaker - Squad ($99.95, sim 0.7851)",
             "JBL CHARGE 5 - Portable Bluetooth Speaker with IP67 Waterpro ($149.95, sim 0.7201)",
             "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and  ($79.95, sim 0.6826)"
           ],
@@ -4694,8 +4902,8 @@
           "returned": 5,
           "top": [
             "Powered USB Hub 3.0, Atolla 7-Port USB Data Hub Splitter wit ($26.99, sim 0.6796)",
-            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6627)",
-            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6356)"
+            "Powered USB Hub, atolla 4-Port USB 3.0 Hub with 4 USB 3.0 Da ($19.99, sim 0.6628)",
+            "USB 3.0 Hub Splitter - USB Extender 4 Port USB Ultra Slim Da ($11.99, sim 0.6357)"
           ],
           "rank": 2,
           "hit1": false,
@@ -4708,7 +4916,7 @@
           "query": "low profile tilting TV wall mount for 23 to 60 inch screens",
           "returned": 5,
           "top": [
-            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.6759)",
+            "PERLESMITH Tilting TV Wall Mount Bracket Low Profile for Mos ($21.99, sim 0.676)",
             "BONTEC Low Profile Tilt TV Wall Mount for 23-60 inch LCD LED ($18.99, sim 0.6842)",
             "Tilting TV Wall Mount Low Profile for Most 26-55\" Flat Scree ($21.99, sim 0.6713)"
           ],
@@ -4723,8 +4931,8 @@
           "query": "KVR16LS11/4",
           "returned": 2,
           "top": [
-            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5314)",
-            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4605)"
+            "Kingston Technology KVR16LS11/4 4GB 1600MHz DDR3L PC3-12800  ($20.98, sim 0.5315)",
+            "Corsair Vengeance LPX 128GB (4x32GB) DDR4 3200(PC4-28800) C1 ($279.99, sim 0.4606)"
           ],
           "rank": 1,
           "hit1": true,
@@ -4753,7 +4961,7 @@
           "returned": 5,
           "top": [
             "Logitech G Wireless Gaming Headset G930 with 7.1 Surround So ($211.86, sim 0.833)",
-            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.515)",
+            "Logitech H390 Wired Headset for PC/Laptop, Stereo Headphones ($21.88, sim 0.5149)",
             "Turtle Beach Recon 70 Multiplatform Gaming Headset for Xbox  ($39.49, sim 0.4843)"
           ],
           "rank": 1,
@@ -4768,7 +4976,7 @@
           "returned": 5,
           "top": [
             "Roku Streambar & Wireless Bass | 4K HDR Streaming Player & P ($259.98, sim 0.7425)",
-            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.6269)",
+            "Roku Streaming Stick+ | HD/4K/HDR Streaming Device with Long ($54.95, sim 0.627)",
             "Polk Audio Signa S3 Ultra-Slim TV Sound Bar and Wireless Sub ($299.0, sim 0.6266)"
           ],
           "rank": 1,
@@ -4808,7 +5016,7 @@
           "query": "portable bluetooth speaker for the beach",
           "returned": 5,
           "top": [
-            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6292)",
+            "Altec Lansing Mini H2O - Waterproof Bluetooth Speaker, IP67  ($25.35, sim 0.6293)",
             "Kunodi Outdoor Waterproof Bluetooth Speaker, Wireless Portab ($27.99, sim 0.6183)",
             "EBODA Shower Bluetooth Waterproof Speaker, IPX7 Floating Por ($26.99, sim 0.5966)"
           ],
@@ -4847,9 +5055,9 @@
           "query": "fast external SSD for backing up photos",
           "returned": 5,
           "top": [
-            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5626)",
-            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5379)",
-            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5692)"
+            "SanDisk 1TB Extreme Portable External SSD - Up to 550MB/s -  ($106.88, sim 0.5625)",
+            "SAMSUNG T7 Portable SSD 500GB - Up to 1050MB/s - USB 3.2 Ext ($69.99, sim 0.5378)",
+            "Crucial X8 2TB Portable SSD - Up to 1050MB/s - PC and Mac -  ($114.99, sim 0.5691)"
           ],
           "precision": 0.8,
           "compliance": true
@@ -4860,8 +5068,8 @@
           "query": "smartwatch for fitness tracking",
           "returned": 5,
           "top": [
-            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.675)",
-            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6593)",
+            "Smart Watch for Men Women, 2022 Fitness Tracker 1.69\" Touch  ($32.99, sim 0.6749)",
+            "Fitpolo Smart Watch for Android and iOS Phones IP68 Swimming ($39.99, sim 0.6594)",
             "Motast Smart Watch 2022 Watches for Women, Fitness Tracker 1 ($39.99, sim 0.6551)"
           ],
           "precision": 1.0,
@@ -4873,9 +5081,9 @@
           "query": "wifi router for a large house",
           "returned": 5,
           "top": [
-            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5066)",
-            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4993)",
-            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5285)"
+            "WiFi Extender Signal Booster for Home, Wireless Internet Rep ($45.99, sim 0.5045)",
+            "Tenda Mesh WiFi System (MW6) - Up to 4000 Sq.Ft. Coverage, 2 ($77.99, sim 0.4989)",
+            "Google WiFi system, 3-Pack - Router Replacement for Whole Ho ($156.01, sim 0.5269)"
           ],
           "precision": 0.2,
           "compliance": true
@@ -4886,7 +5094,7 @@
           "query": "HDMI cable for a 4K TV",
           "returned": 5,
           "top": [
-            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7073)",
+            "4K HDR HDMI Cable 10 Feet, 18Gbps 4K 120Hz, 4K 60Hz(4:4:4 HD ($12.99, sim 0.7074)",
             "PowerBear 4K HDMI Cable 0.5 ft | High Speed, Braided Nylon & ($7.99, sim 0.6758)",
             "Fosmon 4K HDMI Cable 10 FT, Gold-Plated Ultra High Speed [10 ($5.99, sim 0.6785)"
           ],
@@ -4900,7 +5108,7 @@
           "returned": 5,
           "top": [
             "Degrease Shampoo for Oily Hair Care - Clarifying Shampoo for ($21.95, sim 0.5736)",
-            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5787)",
+            "Sage and Rosemary Shampoo Sulfate Free - Ultra Clarifying Sh ($23.95, sim 0.5788)",
             "Selsun Blue Medicated Anti-dandruff Shampoo with Menthol, 11 ($7.48, sim 0.5174)"
           ],
           "precision": 1.0,
@@ -4912,7 +5120,7 @@
           "query": "moisturizer for dry sensitive skin",
           "returned": 5,
           "top": [
-            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5395)",
+            "CeraVe Moisturizing Cream | Body and Face Moisturizer for Dr ($17.78, sim 0.5394)",
             "Vanicream Daily Facial Moisturizer With Ceramides and Hyalur ($13.99, sim 0.6229)",
             "Aveeno Daily Moisturizing Dry Body Oil Mist with Oat and Joj ($10.45, sim 0.5456)"
           ],
@@ -4938,7 +5146,7 @@
           "query": "waterproof eyeliner that does not smudge",
           "returned": 5,
           "top": [
-            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6448)",
+            "Maybelline Eyestudio Master Precise All Day Waterproof Liqui ($6.37, sim 0.6449)",
             "Maybelline New York Unstoppable Waterproof Mechanical Brown  ($6.48, sim 0.6291)",
             "Pencil Eyeliner by Revlon, ColorStay Eye Makeup with Built-i ($5.27, sim 0.6149)"
           ],
@@ -4952,10 +5160,10 @@
           "returned": 5,
           "top": [
             "Revlon 1875W Compact Folding Handle Hair Dryer | Great for T ($15.19, sim 0.5599)",
-            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5532)",
-            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5804)"
+            "Revlon Infrared Hair Dryer | 1875 Watts of Maximum Shine, So ($26.44, sim 0.5533)",
+            "Diffuser Hair Dryer, 2200 Watt Professional Ionic Salon Blow ($89.97, sim 0.5805)"
           ],
-          "precision": 1.0,
+          "precision": 0.8,
           "compliance": true
         },
         {
@@ -4965,8 +5173,8 @@
           "returned": 5,
           "top": [
             "2 LOT X Neutrogena Ultrasheer Dry-touch Sunblock SPF 50+ - ( ($14.0, sim 0.5713)",
-            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5464)",
-            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5405)"
+            "Hawaiian Tropic Weightless Hydration Lotion Sunscreen for Fa ($8.24, sim 0.5465)",
+            "Australian Gold Botanical SPF 50 Tinted Sunscreen for Face,  ($16.0, sim 0.5406)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -4991,7 +5199,7 @@
           "returned": 5,
           "top": [
             "Ceenwes Beard Trimmer for Men, IPX7 Waterproof Electric Hair ($22.09, sim 0.6362)",
-            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6104)",
+            "Panasonic Multi-Groomer Men\u2019s Trimmer for Beard, Hair and Bo ($75.99, sim 0.6103)",
             "PHILIPS GoStyler, Trim and Shape Multi-Groom Ultra Precise B ($28.0, sim 0.6212)"
           ],
           "precision": 0.6,
@@ -5004,8 +5212,8 @@
           "returned": 5,
           "top": [
             "JBL GO2 Portable Bluetooth Speaker with Rechargeable Battery ($34.99, sim 0.5899)",
-            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5298)",
-            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5135)"
+            "JBL GO2 - Waterproof Ultra Portable Bluetooth Speaker - Red ($22.88, sim 0.5299)",
+            "JBL FLIP 5, Waterproof Portable Bluetooth Speaker, Gray ($89.95, sim 0.5136)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -5029,7 +5237,7 @@
           "query": "skincare in recyclable or refillable packaging",
           "returned": 3,
           "top": [
-            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4562)",
+            "simplehuman Moisturizing Liquid Hand Soap Refill Pouch, 34 F ($9.0, sim 0.4561)",
             "Reusable Makeup Remover Pads | Eco Friendly & Zero Waste Cot ($6.99, sim 0.4949)",
             "ProCIV Reusable Makeup Remover Pads, 20 Packs Washable Organ ($8.99, sim 0.4519)"
           ],
@@ -5056,8 +5264,8 @@
           "returned": 5,
           "top": [
             "Artix CL750 Wired Headphones with Mic & Volume Control \u2014 Noi ($26.99, sim 0.5089)",
-            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5387)",
-            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4991)"
+            "Behringer HPX2000 Headphones High-Definition DJ Headphones B ($25.0, sim 0.5389)",
+            "Sony MDR-E9LPB Headphone ($12.25, sim 0.4992)"
           ],
           "precision": 1.0,
           "compliance": true
@@ -5092,7 +5300,7 @@
           "query": "stainless steel kitchen knife set",
           "returned": 2,
           "top": [
-            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4626)",
+            "Yougai Manicure Set Nail Clippers Pedicure Kit -18 Pieces St ($9.88, sim 0.4627)",
             "Keiby Citom Professional Stainless Steel Nail Clipper Travel ($16.99, sim 0.472)"
           ],
           "rejected": false
@@ -5112,6 +5320,32 @@
           "returned": 0,
           "top": [],
           "rejected": true
+        },
+        {
+          "id": "con-06",
+          "type": "category",
+          "query": "wireless earbuds with noise cancelling",
+          "returned": 5,
+          "top": [
+            "Soundcore by Anker Life A2 NC Multi-Mode Noise Cancelling Wi ($54.99, sim 0.5753)",
+            "JBL Tune 230NC TWS True Wireless In-Ear Noise Cancelling Hea ($99.95, sim 0.5792)",
+            "TOZO NC2 Hybrid Active Noise Cancelling Wireless Earbuds, in ($33.98, sim 0.6279)"
+          ],
+          "precision": 1.0,
+          "compliance": true
+        },
+        {
+          "id": "con-07",
+          "type": "category",
+          "query": "wired earbuds with a microphone",
+          "returned": 5,
+          "top": [
+            "LUDOS Clamor Wired Earbuds in Ear, Noise Isolating Headphone ($19.97, sim 0.566)",
+            "Symphonized Wired Earbuds with Microphone - Noise Isolating  ($29.99, sim 0.5058)",
+            "Panasonic ErgoFit Wired Earbuds, In-Ear Headphones with Micr ($13.99, sim 0.5225)"
+          ],
+          "precision": 1.0,
+          "compliance": true
         }
       ]
     }

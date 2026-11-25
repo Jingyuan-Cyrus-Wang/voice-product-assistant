@@ -40,3 +40,5 @@
 {"id": "neg-04", "type": "negative", "query": "stainless steel kitchen knife set"}
 {"id": "neg-05", "type": "negative", "query": "men's running shoes size 10"}
 {"id": "neg-06", "type": "negative", "query": "what's the weather tomorrow"}
+{"id": "con-06", "type": "category", "query": "wireless earbuds with noise cancelling", "constraints": {"category": "headphones", "product_type": "earbud headphones", "connectivity": "wireless", "budget_usd": 100}, "relevant_terms": ["earbud headphones"]}
+{"id": "con-07", "type": "category", "query": "wired earbuds with a microphone", "constraints": {"category": "headphones", "product_type": "earbud headphones", "connectivity": "wired"}, "relevant_terms": ["earbud headphones"]}

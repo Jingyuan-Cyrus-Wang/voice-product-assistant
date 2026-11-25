@@ -20,7 +20,7 @@ On Windows PowerShell, use `py -3.11 -m venv .venv` and `.\.venv\Scripts\Activat
 
 ### Optional LLM routing
 
-Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Set `AGENT_LLM_MODEL` to a Chat Completions model that supports structured outputs, such as `gpt-5.4-mini`. Use `AGENT_LLM_BASE_URL` for an OpenAI-compatible text endpoint. The router uses the model to classify intent and extract constraints. A blank `AGENT_LLM_MODEL` enables the offline rules-based router for the catalog's main Electronics and Beauty & Personal Care categories (for example headphones, speakers, smartwatches, mice, moisturizers, serums, shampoos, sunscreens, and shavers), household cleaning products, a set of common brand names, and USD budgets. The offline router accepts numeric amounts and spelled-out whole-dollar limits up to ninety-nine, such as “under fifteen dollars.” [OpenAI model reference](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
+Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Set `AGENT_LLM_MODEL` to a Chat Completions model that supports structured outputs, such as `gpt-5.4-mini`. Use `AGENT_LLM_BASE_URL` for an OpenAI-compatible text endpoint. The router uses the model to classify intent and extract constraints. A blank `AGENT_LLM_MODEL` enables the offline rules-based router for the catalog's main Electronics and Beauty & Personal Care categories (for example headphones, speakers, smartwatches, mice, moisturizers, serums, shampoos, sunscreens, and shavers), household cleaning products, a set of common brand names, headphone types (earbuds, over-ear, on-ear), wireless or wired connectivity, and USD budgets. With either router, headphone types are normalized to the catalog's labels (`earbud headphones`, `over-ear headphones`, `on-ear headphones`), so a model answer such as "wireless earbuds" still matches. The offline router accepts numeric amounts and spelled-out whole-dollar limits up to ninety-nine, such as “under fifteen dollars.” [OpenAI model reference](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
 
 ## Run the audio demo
 
@@ -54,7 +54,7 @@ Choose either `run_audio(path)` or `run_agent(transcribe_audio(path))` for a sin
 | --- | --- |
 | `user_query` | Typed query or completed transcript |
 | `intent` | `product_search` or `other` |
-| `constraints` | Maximum `budget_usd`, `brand`, `category`, optional `product_type`, and the `eco_friendly` flag |
+| `constraints` | Maximum `budget_usd`, `brand`, `category`, optional `product_type`, optional `connectivity` (`wireless` or `wired`), and the `eco_friendly` flag |
 | `plan` | Ordered `tools` list and `reason`. The existing `tool` field is populated for single-tool requests and is null otherwise |
 | `products` | Cited products that satisfy the constraints |
 | `answer` | Recommendation text with citation markers such as `[P1]` |
@@ -64,7 +64,7 @@ Choose either `run_audio(path)` or `run_agent(transcribe_audio(path))` for a sin
 
 ### Connect the team's search tools
 
-The LangGraph `StateGraph` runs Router → Planner → Tool Execution → Reconciler → Answerer → Critic. The planner defaults to `rag.search`, selects `web.search` for public or current information, and calls both when the request explicitly asks to use both sources. The tool node runs catalog search first and retains each source's price for comparison. When both tools ran, the reconciler matches catalog products to web listings (see [Catalog ↔ web reconciliation](#catalog--web-reconciliation-ragreconcilepy)), and the answer shows a matched pair on one line with both prices and citations. The critic checks the constraints, treating a requested category as matched at any level of a product's `category_path`, drops catalog products whose matched live price exceeds the budget, and verifies that each recommendation has a source. For a request that asks for an eco-friendly option, the answer can cite a specific attribute such as a reported refill option. [LangGraph Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api)
+The LangGraph `StateGraph` runs Router → Planner → Tool Execution → Reconciler → Answerer → Critic. The planner defaults to `rag.search`, selects `web.search` for public or current information, and calls both when the request explicitly asks to use both sources. The tool node runs catalog search first and retains each source's price for comparison. When both tools ran, the reconciler matches catalog products to web listings (see [Catalog ↔ web reconciliation](#catalog--web-reconciliation-ragreconcilepy)), and the answer shows a matched pair on one line with both prices and citations. The critic checks the constraints, treating a requested category as matched at any level of a product's `category_path` and a requested `product_type` only against the product's own type, plus wireless or wired evidence in the title and features, drops catalog products whose matched live price exceeds the budget, and verifies that each recommendation has a source. For a request that asks for an eco-friendly option, the answer can cite a specific attribute such as a reported refill option. [LangGraph Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api)
 
 Wrap the team's MCP calls in synchronous Python functions of type `(query: str, constraints: Constraints) -> list[Product]`. The types live in `mock_tools.py`. Supply a stable `id`, `title`, `category`, USD `price_usd`, and `is_mock`. The graph also accepts the legacy `name` field and returns it alongside `title`. Set `is_mock=False` for real data and add `brand`, numeric `rating`, and `ingredients` as available. Cite a `source_url`, a stable `source` reference, or a `document_id`. The graph uses the first available source in that order.
 
@@ -94,10 +94,10 @@ python -m rag.eval_retrieval    # writes data/eval/retrieval_report.md
 **Indexing** (`rag/index.py`) embeds title + features + review snippets with `text-embedding-3-small` and stores vectors in Chroma with brand, price, price per unit, rating, category, and eco flags as metadata.
 
 **Retrieval** (`rag/retriever.py`) is hybrid:
-1. Dense vector search in Chroma with budget, brand, and eco filters applied in the store.
+1. Dense vector search in Chroma with budget, brand, connectivity, and eco filters applied to the candidates.
 2. BM25 keyword search over title, brand, category path, and features with the same filters, which catches exact model numbers.
 3. Reciprocal rank fusion of both lists.
-4. Category scope matched against every level of the Amazon category path, so `headphones` finds `Electronics > … > Over-Ear Headphones`.
+4. Category scope matched against every level of the Amazon category path, so `headphones` finds `Electronics > … > Over-Ear Headphones`. `product_type` is matched only against the product's own type (the path's leaf), because ancestors name sibling types: every headphone sits under `Headphones, Earbuds & Accessories`, which would otherwise make over-ear headphones match `earbud headphones`. `connectivity` requires `wireless`/`Bluetooth` or `wired`/`3.5mm` evidence in the title or features; listings that offer both pass either.
 5. Products below `RAG_MIN_SIMILARITY` (default 0.40) and near-duplicate listings are dropped, so off-topic requests return nothing instead of weak matches.
 
 ```python
@@ -109,7 +109,7 @@ graph = build_graph({"rag.search": rag_search})
 
 Each result includes `similarity`, `retrieval` (mode and fused score), `category_path`, `price_per_unit`, and `review_snippets` alongside the standard product fields. Brand filters accept sub-brands, so `philips` matches `Philips Norelco`.
 
-**Evaluation** (`rag/eval_retrieval.py`) runs 42 queries in `data/eval/retrieval_queries.jsonl`: 14 known-item queries (Hit@1, Hit@5, MRR), 22 category and constraint queries (Precision@5, constraint compliance), and 6 out-of-catalog queries that should return nothing. It compares dense, sparse, and hybrid modes and sweeps the similarity threshold.
+**Evaluation** (`rag/eval_retrieval.py`) runs 44 queries in `data/eval/retrieval_queries.jsonl`: 14 known-item queries (Hit@1, Hit@5, MRR), 24 category and constraint queries (Precision@5, constraint compliance), and 6 out-of-catalog queries that should return nothing. It compares dense, sparse, and hybrid modes and sweeps the similarity threshold. A result is relevant when a term names its own product type or exactly names a level of its category path; an earlier subset match also credited accessories (a keyboard-and-mouse combo for "mice", a diffuser attachment for "hair dryers") via shared parents such as `Keyboards, Mice & Accessories`. The stricter check lowered hybrid Precision@5 from 0.90 to 0.89 on the original 42 queries; with two added earbud queries (wireless, wired), both at 1.00, it is 0.90.
 
 ### Catalog ↔ web reconciliation (`rag/reconcile.py`)
 

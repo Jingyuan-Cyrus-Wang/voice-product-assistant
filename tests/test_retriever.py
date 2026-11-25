@@ -99,6 +99,24 @@ class RetrieverTests(unittest.TestCase):
         self.assertEqual({p["id"] for p in results}, {"E1", "E2", "E4"})
         self.assertTrue(all(p["category"] == "electronics" for p in results))
 
+    def test_product_type_ignores_shared_parent_label(self):
+        # Every headphone path includes "Headphones, Earbuds & Accessories"; none here are earbuds.
+        self.assertEqual(self.ids("headphones", product_type="earbud headphones"), [])
+        self.assertEqual(set(self.ids("headphones", product_type="over-ear headphones")), {"E1", "E2"})
+
+    def test_pathless_product_type_match_is_recorded_for_the_critic(self):
+        from mock_tools import matches
+
+        constraints = Constraints(category="speakers", product_type="bluetooth speaker")
+        results = self.retriever.search("bluetooth speaker", constraints)
+        pathless = next(p for p in results if p["id"] == "E5")
+        self.assertEqual(pathless["category_path"], ["speakers", "bluetooth speaker"])
+        self.assertTrue(matches(pathless, constraints))
+
+    def test_connectivity_filter(self):
+        self.assertEqual(self.ids("headphones", category="headphones", connectivity="wireless"), ["E1"])
+        self.assertEqual(self.ids("headphones", category="headphones", connectivity="wired"), ["E4"])
+
     def test_broad_category_and_eco_filter(self):
         ids = self.ids("moisturizer", category="beauty & personal care", eco_friendly=True)
         self.assertEqual(len(ids), 1)  # B1 and B3 are size variants, so only one is kept.

@@ -25,7 +25,7 @@ from typing import Literal
 
 from dotenv import load_dotenv
 
-from mock_tools import Constraints, Product, brand_matches, label_matches
+from mock_tools import Constraints, Product, brand_matches, connectivity_matches, label_matches, product_type_matches
 from rag.index import DEFAULT_INDEX, DEFAULT_PRODUCTS, Embedder, load_products, open_collection, openai_embedder
 from rag.preprocess import EXCLUDED_PRODUCT_TYPES
 
@@ -173,14 +173,16 @@ class CatalogRetriever:
         path = list(record.get("category_path") or [])
         labels = [record["category"], *path, record.get("product_type") or ""]
         product = {field: record.get(field) for field in _RESULT_FIELDS}
-        for field in ("category", "product_type"):
-            if not (term := getattr(constraints, field)):
-                continue
-            if label_matches(term, labels):
-                continue
+        if (term := constraints.category) and not label_matches(term, labels):
             if path or not label_matches(term, [record["title"]]):
                 return None
             path.append(term)  # Pathless listing matched on its title.
+        # Product type is checked against the product's own type (see product_type_matches).
+        if constraints.product_type:
+            if not product_type_matches(constraints.product_type, record):
+                return None
+            if not record.get("category_path") and not record.get("product_type"):
+                path.append(constraints.product_type)  # Matched on the title; keep the critic in agreement.
         product["category_path"] = path
         return product  # type: ignore[return-value]
 
@@ -197,10 +199,12 @@ def _where(constraints: Constraints) -> dict | None:
 
 
 def _passes_filters(record: dict, constraints: Constraints) -> bool:
-    """Budget, brand (including sub-brands), and eco filters for both retrieval lists."""
+    """Budget, brand (including sub-brands), connectivity, and eco filters for both retrieval lists."""
     if constraints.budget_usd is not None and record["price_usd"] > constraints.budget_usd:
         return False
     if constraints.brand and not brand_matches(constraints.brand, record.get("brand")):
+        return False
+    if constraints.connectivity and not connectivity_matches(constraints.connectivity, record):
         return False
     return not constraints.eco_friendly or bool(record.get("eco_evidence"))
 

@@ -103,6 +103,17 @@ _CLEANER_TYPES = {
     "dish soap": r"dish soap",
     "disinfectant wipes": r"disinfectant wipes",
 }
+# Sub-types named the way the Amazon catalog names them, so they match its product_type labels.
+_PRODUCT_TYPES = {
+    "earbud headphones": r"ear ?buds?|earphones?|in[- ]ear(?: headphones?)?",
+    "over-ear headphones": r"over[- ](?:the[- ])?ear(?: headphones?)?",
+    "on-ear headphones": r"on[- ]ear(?: headphones?)?",
+}
+_PRODUCT_TYPE_CATEGORY = {name: "headphones" for name in _PRODUCT_TYPES}
+_CONNECTIVITY = {
+    "wireless": r"wireless|bluetooth",
+    "wired": r"wired",
+}
 _BUDGET_LIMIT = r"\b(?:under|below|up to|at most|no more than|budget(?: of)?|less than)"
 _BUDGET_PATTERN = rf"(?:{_BUDGET_LIMIT}\s*(?:usd|\$)?\s*|\busd\s+|\$\s*)(\d+(?:,\d{{3}})*(?:\.\d{{1,2}})?)"
 _ONES = "zero one two three four five six seven eight nine".split()
@@ -125,16 +136,22 @@ def _budget_usd(text: str) -> float | None:
     return None
 
 
+def _find(patterns: dict[str, str], text: str) -> str | None:
+    text = text.casefold()
+    return next((name for name, pattern in patterns.items() if re.search(rf"\b(?:{pattern})\b", text)), None)
+
+
+def _connectivity(text: str) -> str | None:
+    # "wireless" and "wired" together ("wireless or wired") is no constraint.
+    found = {name for name, pattern in _CONNECTIVITY.items() if re.search(rf"\b(?:{pattern})\b", text.casefold())}
+    return found.pop() if len(found) == 1 else None
+
+
 def _offline_route(query: str) -> Route:
     text = query.casefold()
-    product_type = next(
-        (name for name, pattern in _CLEANER_TYPES.items() if re.search(rf"\b(?:{pattern})\b", text)),
-        None,
-    )
-    category = "cleaning products" if product_type else next(
-        (name for name, pattern in _CATEGORY_PATTERNS.items() if re.search(rf"\b(?:{pattern})\b", text)),
-        None,
-    )
+    cleaner_type = _find(_CLEANER_TYPES, text)
+    product_type = cleaner_type or _find(_PRODUCT_TYPES, text)
+    category = "cleaning products" if cleaner_type else _find(_CATEGORY_PATTERNS, text)
     brand = re.search(rf"\b(?:{_BRAND_PATTERN})\b", text)
     foreign_currency = re.search(r"[€£¥]|\b(?:eur|gbp|cad|aud|jpy|euros?)\b", text)
     shopping = bool(category or brand or re.search(
@@ -168,6 +185,7 @@ def _offline_route(query: str) -> Route:
             brand=brand[0] if brand else None,
             category=category,
             product_type=product_type,
+            connectivity=_connectivity(text),
             eco_friendly=bool(re.search(r"\b(?:eco[ -]?friendly|environmentally friendly)\b", text)),
         ),
         needs_live_web=bool(live and not private and not excludes_web),
@@ -198,7 +216,10 @@ def _route_query(query: str) -> Route:
                         "sunscreens, or skin care; map earbuds and headsets to headphones "
                         "and notebooks to laptops. Use the category cleaning products for household "
                         "cleaners. Use product_type for a specific type only, such as stainless-steel "
-                        "cleaner, glass cleaner, dish soap, or disinfectant wipes; otherwise leave it null. "
+                        "cleaner, glass cleaner, dish soap, or disinfectant wipes, or for headphones earbud headphones "
+                        "(earbuds, in-ear), over-ear headphones, or on-ear headphones; otherwise leave it null. "
+                        "Set connectivity to wireless or wired only when the query says so (Bluetooth counts "
+                        "as wireless). "
                         "Set eco_friendly only if the query asks for it. Set needs_both_sources only "
                         "when the user explicitly wants a private catalog and the public web, "
                         "for example to compare their prices. Otherwise set needs_live_web for "
@@ -217,11 +238,31 @@ def _route_query(query: str) -> Route:
     return route
 
 
+def _normalize_constraints(query: str, constraints: Constraints) -> Constraints:
+    """Map the router's product type and connectivity onto the catalog's own labels.
+
+    A model may say "wireless earbuds" or "earbuds"; the catalog labels that type
+    "earbud headphones", so a free-form type would match nothing. Known headphone
+    types are canonicalized from the router's output or the query itself, and
+    connectivity stated in the query is kept even if the model dropped it.
+    """
+    updates = {}
+    known = _find(_PRODUCT_TYPES, constraints.product_type or "") or _find(_PRODUCT_TYPES, query)
+    headphone_route = constraints.category in (None, "headphones", "electronics")
+    if known and headphone_route and constraints.product_type not in _CLEANER_TYPES:
+        updates["product_type"] = known
+        updates["category"] = _PRODUCT_TYPE_CATEGORY[known]
+    if constraints.connectivity is None and (connectivity := _connectivity(query)):
+        updates["connectivity"] = connectivity
+    return constraints.model_copy(update=updates)
+
+
 def _router(state: AgentState) -> AgentState:
     route = _route_query(state["user_query"])
+    constraints = _normalize_constraints(state["user_query"], route.constraints)
     return {
         "intent": route.intent,
-        "constraints": route.constraints.model_dump(),
+        "constraints": constraints.model_dump(),
         "needs_live_web": route.needs_live_web,
         "needs_both_sources": route.needs_both_sources,
         "needs_clarification": route.needs_clarification,

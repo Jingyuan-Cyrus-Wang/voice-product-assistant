@@ -16,9 +16,8 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from mock_tools import Constraints, brand_matches
+from mock_tools import Constraints, _label_words, brand_matches, connectivity_matches, product_type_matches
 from rag.index import DEFAULT_INDEX, DEFAULT_PRODUCTS, openai_embedder
-from mock_tools import label_matches
 from rag.retriever import CatalogRetriever, _dedupe_key
 
 DEFAULT_QUERIES = Path("data/eval/retrieval_queries.jsonl")
@@ -38,11 +37,21 @@ def cached(embed):
     return wrapper
 
 
+def _term_matches(term: str, product: dict) -> bool:
+    """A term names the product's own type, or exactly names one of its path labels.
+
+    Subset matching against ancestors is too loose for an eval: every Amazon headphone
+    sits under "Headphones, Earbuds & Accessories", which contains the words of
+    "earbud headphones", so over-ear headphones would count as relevant earbuds.
+    """
+    if product_type_matches(term, product):
+        return True
+    wanted = _label_words(term)
+    return any(wanted == _label_words(label) for label in product.get("category_path") or [])
+
+
 def is_relevant(product: dict, terms: list[str]) -> bool:
-    labels = [*(product.get("category_path") or []), product.get("product_type") or ""]
-    if not product.get("category_path"):
-        labels.append(product["title"])
-    return any(label_matches(term, labels) for term in terms)
+    return any(_term_matches(term, product) for term in terms)
 
 
 def complies(product: dict, c: Constraints) -> bool:
@@ -50,6 +59,8 @@ def complies(product: dict, c: Constraints) -> bool:
         (c.budget_usd is None or product["price_usd"] <= c.budget_usd)
         and (not c.brand or brand_matches(c.brand, product.get("brand")))
         and (not c.eco_friendly or bool(product.get("eco_evidence")))
+        and (not c.product_type or product_type_matches(c.product_type, product))
+        and (not c.connectivity or connectivity_matches(c.connectivity, product))
     )
 
 

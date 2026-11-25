@@ -239,6 +239,56 @@ class AgentTests(unittest.TestCase):
                 self.assertEqual(result["constraints"]["brand"], brand)
                 self.assertEqual(result["plan"]["tools"], ["rag.search"])
 
+    def test_router_extracts_headphone_type_and_connectivity(self):
+        result = run_agent("I need wireless earbuds with noise canceling for under $100.")
+        constraints = result["constraints"]
+        self.assertEqual(constraints["category"], "headphones")
+        self.assertEqual(constraints["product_type"], "earbud headphones")
+        self.assertEqual(constraints["connectivity"], "wireless")
+        self.assertEqual(constraints["budget_usd"], 100)
+        self.assertIsNone(run_agent("Wired or wireless over-ear headphones")["constraints"]["connectivity"])
+        self.assertEqual(run_agent("Sony over-ear headphones")["constraints"]["product_type"], "over-ear headphones")
+
+    def test_free_form_model_product_type_is_canonicalized(self):
+        from agent import _normalize_constraints
+        from mock_tools import Constraints
+
+        normalized = _normalize_constraints(
+            "bluetooth earbuds please",
+            Constraints(category="electronics", product_type="wireless earbuds"),
+        )
+        self.assertEqual(normalized.product_type, "earbud headphones")
+        self.assertEqual(normalized.category, "headphones")
+        self.assertEqual(normalized.connectivity, "wireless")
+        cleaner = _normalize_constraints("glass cleaner for in-ear monitors", Constraints(
+            category="cleaning products", product_type="glass cleaner"))
+        self.assertEqual(cleaner.product_type, "glass cleaner")
+
+    def test_critic_drops_wrong_headphone_type_and_wired_products(self):
+        # Every Amazon headphone path contains "Headphones, Earbuds & Accessories".
+        parent = ["Electronics", "Headphones, Earbuds & Accessories", "Headphones & Earbuds"]
+
+        def catalog(query, constraints):
+            return [
+                {"id": "B07X6KGF9R", "title": "Sony MDRZX110NC Noise Cancelling Headphones", "brand": "Sony",
+                 "category": "electronics", "category_path": [*parent, "Over-Ear Headphones"],
+                 "product_type": "over-ear headphones", "features": ["Connectivity Technology: Wired"],
+                 "price_usd": 17.66, "source_url": "https://www.amazon.com/dp/B07X6KGF9R", "is_mock": False},
+                {"id": "WIRED-BUDS", "title": "Amazon Basics In-Ear Wired Earbuds, No Wireless Technology",
+                 "brand": "Amazon Basics", "category": "electronics",
+                 "category_path": [*parent, "Earbud Headphones"], "product_type": "earbud headphones",
+                 "price_usd": 9.0, "source_url": "https://www.amazon.com/dp/WIRED", "is_mock": False},
+                {"id": "B07RGZ5NKS", "title": "TOZO T10 Bluetooth 5.3 Wireless Earbuds", "brand": "TOZO",
+                 "category": "electronics", "category_path": [*parent, "Earbud Headphones"],
+                 "product_type": "earbud headphones",
+                 "price_usd": 25.99, "source_url": "https://www.amazon.com/dp/B07RGZ5NKS", "is_mock": False},
+            ]
+
+        result = build_graph({"rag.search": catalog}).invoke(
+            {"user_query": "I need wireless earbuds with noise canceling for under $100."})
+        self.assertEqual([p["id"] for p in result["products"]], ["B07RGZ5NKS"])
+        self.assertEqual(result["execution_steps"][-1], "critic: corrected")
+
     def test_backend_selection(self):
         from agent import default_search_tools
 
