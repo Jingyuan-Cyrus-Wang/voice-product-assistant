@@ -19,8 +19,9 @@ from dotenv import load_dotenv
 Embedder = Callable[[list[str]], list[list[float]]]
 
 COLLECTION = "products"
-DEFAULT_PRODUCTS = Path("data/processed/products.jsonl")
-DEFAULT_INDEX = Path("data/index")
+_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_PRODUCTS = _ROOT / "data/processed/products.jsonl"
+DEFAULT_INDEX = _ROOT / "data/index"
 DEFAULT_MODEL = "text-embedding-3-small"
 MAX_EMBED_CHARS = 8000  # Keeps each input well under the model's token limit.
 

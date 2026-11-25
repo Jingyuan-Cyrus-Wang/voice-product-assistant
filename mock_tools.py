@@ -1,5 +1,6 @@
 """Fictional search fixtures and the adapter contract for future MCP tools."""
 
+import re
 from collections.abc import Callable
 from copy import deepcopy
 from typing import Literal, NotRequired, TypedDict
@@ -32,11 +33,41 @@ class Product(TypedDict):
     source_url: NotRequired[str | None]
     source: NotRequired[str | None]
     product_type: NotRequired[str | None]
+    category_path: NotRequired[list[str] | None]  # Broad to narrow, e.g. Electronics > Headphones.
     eco_evidence: NotRequired[str | None]
     search_tool: NotRequired[SearchToolName]
 
 
 SearchTool = Callable[[str, Constraints], list[Product]]
+
+
+def _label_words(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", text.casefold())
+    return {w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words}
+
+
+def label_matches(term: str, labels: list[str]) -> bool:
+    """True when every word of `term` appears in one label, ignoring plural endings.
+
+    "headphones" matches the label "Over-Ear Headphones", and "skin care" matches "Skin Care".
+    """
+    wanted = _label_words(term)
+    return bool(wanted) and any(wanted <= _label_words(label) for label in labels if label)
+
+
+def _norm_brand(brand: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", brand.casefold())
+
+
+def brand_matches(requested: str, brand: str | None) -> bool:
+    """Exact brand or sub-brand: "philips" matches "Philips Norelco"."""
+    wanted, actual = _norm_brand(requested), _norm_brand(brand or "")
+    return bool(wanted and actual) and (wanted == actual or wanted in actual or actual in wanted)
+
+
+def _category_labels(product: Product) -> list[str]:
+    path = product.get("category_path") or []
+    return [product["category"], product.get("product_type") or "", *path]
 
 
 def matches(product: Product, constraints: Constraints) -> bool:
@@ -45,17 +76,14 @@ def matches(product: Product, constraints: Constraints) -> bool:
         return False
     if constraints.budget_usd is not None and price > constraints.budget_usd:
         return False
-    if constraints.brand and (product.get("brand") or "").casefold() != constraints.brand.casefold():
+    if constraints.brand and not brand_matches(constraints.brand, product.get("brand")):
         return False
-    if constraints.product_type and (
-        (product.get("product_type") or "").casefold() != constraints.product_type.casefold()
-    ):
+    labels = _category_labels(product)
+    if constraints.product_type and not label_matches(constraints.product_type, labels):
         return False
     if constraints.eco_friendly and not (product.get("eco_evidence") or "").strip():
         return False
-    return not constraints.category or (
-        product["category"].casefold() == constraints.category.casefold()
-    )
+    return not constraints.category or label_matches(constraints.category, labels)
 
 
 def _fixture(tool: str, sku: str, name: str, brand: str, category: str, price: float) -> Product:

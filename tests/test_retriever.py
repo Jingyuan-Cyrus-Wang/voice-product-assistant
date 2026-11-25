@@ -90,14 +90,14 @@ class RetrieverTests(unittest.TestCase):
     def test_budget_filter(self):
         self.assertNotIn("E2", self.ids("noise cancelling headphones", budget_usd=100))
 
-    def test_brand_filter_is_case_insensitive(self):
+    def test_brand_filter_is_case_insensitive_and_accepts_sub_brands(self):
         self.assertEqual(self.ids("headphones", brand="bose"), ["E2"])
+        self.assertEqual(self.ids("speaker", brand="tribit audio"), ["E5"])
 
     def test_narrow_category_matches_path_and_is_reported(self):
         results = self.retriever.search("audio", Constraints(category="headphones"))
         self.assertEqual({p["id"] for p in results}, {"E1", "E2", "E4"})
-        self.assertTrue(all(p["category"] == "headphones" and p["top_category"] == "electronics"
-                            for p in results))
+        self.assertTrue(all(p["category"] == "electronics" for p in results))
 
     def test_broad_category_and_eco_filter(self):
         ids = self.ids("moisturizer", category="beauty & personal care", eco_friendly=True)
@@ -119,7 +119,9 @@ class RetrieverTests(unittest.TestCase):
         self.assertEqual(self.ids("MDR-ZX110AP")[0], "E4")
 
     def test_title_fallback_when_category_path_is_missing(self):
-        self.assertIn("E5", self.ids("bluetooth speaker", category="speakers"))
+        results = self.retriever.search("bluetooth speaker", Constraints(category="speakers"))
+        pathless = next(p for p in results if p["id"] == "E5")
+        self.assertEqual(pathless["category_path"], ["speakers"])
 
     def test_service_listings_are_excluded(self):
         self.assertNotIn("W1", self.ids("headphones protection plan"))

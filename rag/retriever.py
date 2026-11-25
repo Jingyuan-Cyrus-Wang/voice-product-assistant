@@ -25,7 +25,7 @@ from typing import Literal
 
 from dotenv import load_dotenv
 
-from mock_tools import Constraints, Product
+from mock_tools import Constraints, Product, brand_matches, label_matches
 from rag.index import DEFAULT_INDEX, DEFAULT_PRODUCTS, Embedder, load_products, open_collection, openai_embedder
 from rag.preprocess import EXCLUDED_PRODUCT_TYPES
 
@@ -50,12 +50,6 @@ def _tokens(text: str) -> list[str]:
 
 def _singular(word: str) -> str:
     return word[:-1] if len(word) > 3 and word.endswith("s") and not word.endswith("ss") else word
-
-
-def _term_matches(term: str, labels: list[str]) -> bool:
-    """True when every word of `term` appears in one label, ignoring plural endings."""
-    wanted = set(_tokens(term))
-    return bool(wanted) and any(wanted <= set(_tokens(label)) for label in labels)
 
 
 def _cosine(a: list[float], b: list[float]) -> float:
@@ -117,7 +111,9 @@ class CatalogRetriever:
         query_vector = self.embed([query])[0]
         rankings = []
         if mode in ("hybrid", "dense"):
-            rankings.append(self._dense(query_vector, constraints, candidates))
+            # Brand is filtered after retrieval (sub-brands match), so widen the dense pool.
+            pool = candidates * 4 if constraints.brand else candidates
+            rankings.append(self._dense(query_vector, constraints, pool))
         if mode in ("hybrid", "sparse"):
             rankings.append(self._sparse(query, constraints, candidates))
         fused = Counter()
@@ -151,7 +147,8 @@ class CatalogRetriever:
             n_results=min(candidates, self.collection.count()),
             where=_where(constraints),
         )
-        return [pid for pid in result["ids"][0] if pid in self.products]
+        return [pid for pid in result["ids"][0]
+                if pid in self.products and _passes_filters(self.products[pid], constraints)]
 
     def _sparse(self, query: str, constraints: Constraints, candidates: int) -> list[str]:
         scores = self.bm25.scores(query)
@@ -169,22 +166,22 @@ class CatalogRetriever:
         """Apply category and product-type scope against the full Amazon category path.
 
         The router may ask for a broad category ("electronics") or a narrow one
-        ("headphones"). A product matches when the term appears at any level of its path,
-        or in its title when the dataset gives no path. The returned `category` and
-        `product_type` are the requested labels, so the critic's exact-match check accepts
-        them, and `top_category` keeps the dataset category.
+        ("headphones"); a product matches when the term appears at any level of its path.
+        Products without a path in the dataset get the matched term appended to their
+        path, so the critic's check (`mock_tools.matches`) accepts them too.
         """
-        path = record.get("category_path") or []
+        path = list(record.get("category_path") or [])
         labels = [record["category"], *path, record.get("product_type") or ""]
-        if not path:
-            labels.append(record["title"])
         product = {field: record.get(field) for field in _RESULT_FIELDS}
-        product["top_category"] = record["category"]
         for field in ("category", "product_type"):
-            if term := getattr(constraints, field):
-                if not _term_matches(term, labels):
-                    return None
-                product[field] = term
+            if not (term := getattr(constraints, field)):
+                continue
+            if label_matches(term, labels):
+                continue
+            if path or not label_matches(term, [record["title"]]):
+                return None
+            path.append(term)  # Pathless listing matched on its title.
+        product["category_path"] = path
         return product  # type: ignore[return-value]
 
 
@@ -192,8 +189,6 @@ def _where(constraints: Constraints) -> dict | None:
     clauses = []
     if constraints.budget_usd is not None:
         clauses.append({"price_usd": {"$lte": constraints.budget_usd}})
-    if constraints.brand:
-        clauses.append({"brand_lc": constraints.brand.casefold()})
     if constraints.eco_friendly:
         clauses.append({"has_eco_evidence": True})
     if len(clauses) > 1:
@@ -202,10 +197,10 @@ def _where(constraints: Constraints) -> dict | None:
 
 
 def _passes_filters(record: dict, constraints: Constraints) -> bool:
-    """The same budget, brand, and eco filters as `_where`, for keyword candidates."""
+    """Budget, brand (including sub-brands), and eco filters for both retrieval lists."""
     if constraints.budget_usd is not None and record["price_usd"] > constraints.budget_usd:
         return False
-    if constraints.brand and (record.get("brand") or "").casefold() != constraints.brand.casefold():
+    if constraints.brand and not brand_matches(constraints.brand, record.get("brand")):
         return False
     return not constraints.eco_friendly or bool(record.get("eco_evidence"))
 

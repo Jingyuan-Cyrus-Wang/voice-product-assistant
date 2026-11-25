@@ -1,8 +1,9 @@
-"""Five-node product recommendation workflow built with LangGraph."""
+"""Six-node product recommendation workflow built with LangGraph."""
 
 import os
 import re
 from collections.abc import Mapping
+from pathlib import Path
 from typing import Literal, TypedDict
 
 from dotenv import load_dotenv
@@ -11,6 +12,7 @@ from openai import OpenAI
 from pydantic import BaseModel
 
 from mock_tools import MOCK_TOOLS, Constraints, Product, SearchTool, SearchToolName, matches
+from rag.reconcile import reconcile_graph_products, summarize
 
 
 class Route(BaseModel):
@@ -46,6 +48,7 @@ class AgentResult(AgentInput):
     products: list[Product]
     answer: str
     citations: list[Citation]
+    comparisons: list[dict]
     execution_steps: list[str]
 
 
@@ -60,8 +63,40 @@ _CATEGORY_PATTERNS = {
     "headphones": r"headphones?|earbuds?|headsets?",
     "laptops": r"laptops?|notebooks?",
     "speakers": r"speakers?",
+    # Electronics catalog
+    "smartwatches": r"smart ?watch(?:es)?",
+    "mice": r"(?:computer |wireless |gaming )?mouse|mice",
+    "keyboards": r"keyboards?",
+    "routers": r"(?:wi-?fi )?routers?",
+    "hdmi cables": r"hdmi cables?",
+    "micro sd cards": r"micro ?sd(?: cards?)?",
+    "external solid state drives": r"external ssds?|portable ssds?",
+    "chargers": r"chargers?|charging blocks?",
+    "power banks": r"power banks?|portable chargers?",
+    "streaming media players": r"streaming (?:sticks?|devices?|players?)|fire tv stick|roku",
+    # Beauty & Personal Care catalog
+    "body washes": r"body ?wash(?:es)?|shower gels?",
+    "moisturizers": r"(?:face |facial )?moisturi[sz](?:ers?|ing creams?)|face creams?",
+    "lotions": r"(?:body )?lotions?",
+    "serums": r"(?:face |facial )?serums?",
+    "sunscreens": r"sunscreens?|sunblock|sun cream",
+    "shampoos": r"shampoos?",
+    "conditioners": r"conditioners?",
+    "hair dryers": r"(?:hair|blow) ?dryers?",
+    "shavers": r"(?:electric )?shavers?|electric razors?",
+    "trimmers": r"(?:beard |hair |nose )?trimmers?",
+    "lipstick": r"lipsticks?",
+    "eyeliner": r"eyeliners?",
+    "mascara": r"mascaras?",
+    "foundation": r"(?:makeup |liquid )?foundations?",
+    "nail polish": r"nail polish(?:es)?",
+    "skin care": r"skin ?care(?: products?)?",
 }
-_BRAND_PATTERN = r"demo paper pine|demo aural|demo lumen|demo spruce|sony|bose|apple|dell|lenovo|jbl|anker|hp"
+_BRAND_PATTERN = (
+    r"demo paper pine|demo aural|demo lumen|demo spruce|sony|bose|apple|dell|lenovo|jbl|anker|hp|"
+    r"samsung|logitech|sandisk|tozo|soundcore|amazon basics|philips(?: norelco)?|remington|"
+    r"cerave|neutrogena|olaplex|olay|dove|maybelline|l'or[eé]al|revlon|la roche-posay|cetaphil"
+)
 _CLEANER_TYPES = {
     "stainless-steel cleaner": r"stainless[ -]steel (?:clean(?:er|ing products?)s?|sprays?|wipes?)|cleaners? for stainless[ -]steel",
     "glass cleaner": r"glass (?:cleaners?|sprays?)|cleaners? for glass",
@@ -158,7 +193,9 @@ def _route_query(query: str) -> Route:
                     "content": (
                         "Classify e-commerce queries. Extract only explicit constraints. "
                         "budget_usd is the maximum price in US dollars; leave it null when absent. "
-                        "Use lowercase plural category names; map earbuds and headsets to headphones "
+                        "Use lowercase plural category names, as specific as the query allows, such as "
+                        "headphones, speakers, smartwatches, mice, moisturizers, serums, shampoos, "
+                        "sunscreens, or skin care; map earbuds and headsets to headphones "
                         "and notebooks to laptops. Use the category cleaning products for household "
                         "cleaners. Use product_type for a specific type only, such as stainless-steel "
                         "cleaner, glass cleaner, dish soap, or disinfectant wipes; otherwise leave it null. "
@@ -215,11 +252,19 @@ def _planner(state: AgentState) -> AgentState:
     return {"plan": plan, "execution_steps": [*state["execution_steps"], "planner"]}
 
 
-def _recommendations(products: list[Product], multiple_sources: bool) -> tuple[str, list[Citation]]:
+def _price_text(product: Product) -> str:
+    text = f"${product['price_usd']:,.2f} USD"
+    return f"{text} (catalog price, 2023 data)" if product.get("price_source") else text
+
+
+def _recommendations(
+    products: list[Product], multiple_sources: bool, comparisons: list[dict] | None = None,
+) -> tuple[str, list[Citation]]:
     citations: list[Citation] = []
-    lines: list[str] = []
+    citation_ids: dict[tuple[str, str], str] = {}
     for index, product in enumerate(products, start=1):
         citation_id = f"P{index}"
+        citation_ids[(product["search_tool"], product["id"])] = citation_id
         citations.append({
             "id": citation_id,
             "product_id": product["id"],
@@ -227,19 +272,41 @@ def _recommendations(products: list[Product], multiple_sources: bool) -> tuple[s
             "is_mock": product["is_mock"],
             "tool": product["search_tool"],
         })
+    # Catalog products matched to a web listing are shown on one line with both prices.
+    pairs = {
+        row["catalog_id"]: row for row in comparisons or []
+        if row["catalog_id"] and row["web_id"]
+        and ("rag.search", row["catalog_id"]) in citation_ids and ("web.search", row["web_id"]) in citation_ids
+    }
+    paired_web = {row["web_id"] for row in pairs.values()}
+    lines: list[str] = []
+    for product in products:
+        tool, citation_id = product["search_tool"], citation_ids[(product["search_tool"], product["id"])]
+        if tool == "web.search" and product["id"] in paired_web:
+            continue
         label = "Mock product: " if product["is_mock"] else ""
-        origin = f" ({product['search_tool']})" if multiple_sources else ""
-        line = f"- {label}{product['title']}{origin} — ${product['price_usd']:,.2f} USD"
-        if evidence := (product.get("eco_evidence") or "").strip():
-            line += f". Source note: {evidence}"
-        lines.append(f"{line} [{citation_id}]")
+        evidence = (product.get("eco_evidence") or "").strip()
+        note = f". Source note: {evidence}" if evidence else ""
+        if tool == "rag.search" and (row := pairs.get(product["id"])):
+            web_citation = citation_ids[("web.search", row["web_id"])]
+            line = (f"- {label}{product['title']} — catalog {_price_text(product)}{note} [{citation_id}]; "
+                    f"live ${row['price_live_usd']:,.2f} USD [{web_citation}]")
+            if "price_gap" in row["flags"]:
+                gap = abs(row["price_difference_pct"])
+                line += f". The live price differs from the catalog price by {gap:.0%}"
+        else:
+            origin = f" ({tool})" if multiple_sources else ""
+            line = f"- {label}{product['title']}{origin} — {_price_text(product)}{note} [{citation_id}]"
+        lines.append(line)
     if any(product["is_mock"] for product in products):
         lines.insert(0, "Mock search results contain fictional products and sample prices.")
     return "\n".join(lines), citations
 
 
 def _answerer(state: AgentState) -> AgentState:
-    answer, citations = _recommendations(state["products"], len(state["plan"]["tools"]) > 1)
+    answer, citations = _recommendations(
+        state["products"], len(state["plan"]["tools"]) > 1, state.get("comparisons"),
+    )
     if not answer:
         if state["intent"] == "other":
             answer = "I can help you find a product. What are you shopping for?"
@@ -256,9 +323,15 @@ def _answerer(state: AgentState) -> AgentState:
 
 def _critic(state: AgentState) -> AgentState:
     constraints = Constraints.model_validate(state["constraints"])
+    # A catalog price inside the budget does not count when the matched live price is over it.
+    over_budget_live = {
+        row["catalog_id"] for row in state.get("comparisons") or []
+        if "over_budget_at_live_price" in row["flags"]
+    }
     verified = [
         product for product in state["products"]
         if product["id"].strip() and product["title"] and product["source"] and matches(product, constraints)
+        and not (product["search_tool"] == "rag.search" and product["id"] in over_budget_live)
     ]
     # Compare against the evidence-only answer to catch missing citations or added claims.
     expected = _answerer({**state, "products": verified})
@@ -299,26 +372,66 @@ def build_graph(search_tools: Mapping[SearchToolName, SearchTool] | None = None)
             "execution_steps": [*state["execution_steps"], *(steps or ["tool_execution: skipped"])],
         }
 
+    def reconciler(state: AgentState) -> AgentState:
+        """Match catalog products to web listings when both sources ran."""
+        if set(state["plan"]["tools"]) != {"rag.search", "web.search"}:
+            return {"comparisons": []}
+        budget = Constraints.model_validate(state["constraints"]).budget_usd
+        rows = [summarize(row) for row in reconcile_graph_products(state["products"], budget)]
+        matched = sum(bool(row["catalog_id"] and row["web_id"]) for row in rows)
+        flagged = sum(bool({"price_gap", "over_budget_at_live_price"} & set(row["flags"])) for row in rows)
+        step = f"reconciler: {matched} matched, {flagged} price conflicts"
+        return {"comparisons": rows, "execution_steps": [*state["execution_steps"], step]}
+
     graph = StateGraph(AgentState, input_schema=AgentInput, output_schema=AgentResult)
     graph.add_node("router", _router)
     graph.add_node("planner", _planner)
     graph.add_node("tool_execution", tool_execution)
+    graph.add_node("reconciler", reconciler)
     graph.add_node("answerer", _answerer)
     graph.add_node("critic", _critic)
     graph.add_edge(START, "router")
     graph.add_edge("router", "planner")
     graph.add_edge("planner", "tool_execution")
-    graph.add_edge("tool_execution", "answerer")
+    graph.add_edge("tool_execution", "reconciler")
+    graph.add_edge("reconciler", "answerer")
     graph.add_edge("answerer", "critic")
     graph.add_edge("critic", END)
     return graph.compile()
 
 
-_GRAPH = build_graph()
+def default_search_tools() -> dict[SearchToolName, SearchTool]:
+    """Pick search adapters from RAG_BACKEND: auto (default), catalog, or mock.
+
+    auto uses the private catalog when its index has been built and OPENAI_API_KEY is set,
+    and the fictional mock catalog otherwise. web.search stays on its mock until the MCP
+    web tool is connected.
+    """
+    load_dotenv()
+    backend = os.getenv("RAG_BACKEND", "auto").strip().casefold() or "auto"
+    if backend not in {"auto", "catalog", "mock"}:
+        raise ValueError("RAG_BACKEND must be auto, catalog, or mock.")
+    if backend == "mock":
+        return {}
+    from rag.index import DEFAULT_INDEX
+
+    index = Path(os.getenv("RAG_INDEX_DIR") or DEFAULT_INDEX)
+    if backend == "catalog" or (index.is_dir() and os.getenv("OPENAI_API_KEY")):
+        from rag.retriever import rag_search
+
+        return {"rag.search": rag_search}
+    return {}
+
+
+_GRAPHS: dict[tuple[str, ...], object] = {}
 
 
 def run_agent(query: str) -> dict:
     """Run a shopping query and return the public result fields."""
     if not query.strip():
         raise ValueError("Enter a non-empty shopping query.")
-    return _GRAPH.invoke({"user_query": query.strip()})
+    tools = default_search_tools()
+    key = tuple(sorted(tools))
+    if key not in _GRAPHS:
+        _GRAPHS[key] = build_graph(tools)
+    return _GRAPHS[key].invoke({"user_query": query.strip()})

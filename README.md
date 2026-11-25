@@ -16,11 +16,11 @@ python demo.py 'Recommend an eco-friendly stainless-steel cleaner under $15.'
 python demo.py 'Compare our catalog and online prices for an eco-friendly stainless-steel cleaner under $15.'
 ```
 
-On Windows PowerShell, use `py -3.11 -m venv .venv` and `.\.venv\Scripts\Activate.ps1`. Each command prints JSON. The headphones query uses `rag.search`, and the laptop query uses `web.search`. The third query returns one catalog cleaner priced at a fictional $12 and cites its refill information. The comparison uses both tools and adds a fictional $14 cleaner from the web results. Check `plan.tools`, `answer`, and `citations` to see which sources were used.
+On Windows PowerShell, use `py -3.11 -m venv .venv` and `.\.venv\Scripts\Activate.ps1`. Each command prints JSON. These examples describe the fictional mock catalog, which is used until the private catalog is built (see [Private product catalog](#private-product-catalog-ragsearch)); set `RAG_BACKEND=mock` to keep using it afterwards. The headphones query uses `rag.search`, and the laptop query uses `web.search`. The third query returns one catalog cleaner priced at a fictional $12 and cites its refill information. The comparison uses both tools and adds a fictional $14 cleaner from the web results. Check `plan.tools`, `answer`, and `citations` to see which sources were used.
 
 ### Optional LLM routing
 
-Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Set `AGENT_LLM_MODEL` to a Chat Completions model that supports structured outputs, such as `gpt-5.4-mini`. Use `AGENT_LLM_BASE_URL` for an OpenAI-compatible text endpoint. The router uses the model to classify intent and extract constraints. A blank `AGENT_LLM_MODEL` enables the offline rules-based router for headphones, laptops, speakers, household cleaning products, a small set of brand names, and USD budgets. The offline router accepts numeric amounts and spelled-out whole-dollar limits up to ninety-nine, such as “under fifteen dollars.” [OpenAI model reference](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
+Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Set `AGENT_LLM_MODEL` to a Chat Completions model that supports structured outputs, such as `gpt-5.4-mini`. Use `AGENT_LLM_BASE_URL` for an OpenAI-compatible text endpoint. The router uses the model to classify intent and extract constraints. A blank `AGENT_LLM_MODEL` enables the offline rules-based router for the catalog's main Electronics and Beauty & Personal Care categories (for example headphones, speakers, smartwatches, mice, moisturizers, serums, shampoos, sunscreens, and shavers), household cleaning products, a set of common brand names, and USD budgets. The offline router accepts numeric amounts and spelled-out whole-dollar limits up to ninety-nine, such as “under fifteen dollars.” [OpenAI model reference](https://developers.openai.com/api/docs/models/gpt-5.4-mini)
 
 ## Run the audio demo
 
@@ -48,7 +48,7 @@ result = run_agent("Find Demo Aural headphones under $100")
 voice_result = run_audio("query.wav")
 ```
 
-Choose either `run_audio(path)` or `run_agent(transcribe_audio(path))` for a single recording. The returned dictionary has eight fields.
+Choose either `run_audio(path)` or `run_agent(transcribe_audio(path))` for a single recording. The returned dictionary has nine fields.
 
 | Field | Meaning |
 | --- | --- |
@@ -59,11 +59,12 @@ Choose either `run_audio(path)` or `run_agent(transcribe_audio(path))` for a sin
 | `products` | Cited products that satisfy the constraints |
 | `answer` | Recommendation text with citation markers such as `[P1]` |
 | `citations` | Marker IDs linked to product IDs, source references, and originating tools |
+| `comparisons` | Catalog ↔ web matches with both prices and conflict flags when both tools ran; empty otherwise |
 | `execution_steps` | Ordered node trace with the selected tool and critic result |
 
 ### Connect the team's search tools
 
-The LangGraph `StateGraph` runs Router → Planner → Tool Execution → Answerer → Critic. The planner defaults to `rag.search`, selects `web.search` for public or current information, and calls both when the request explicitly asks to use both sources. The tool node runs catalog search first and retains each source's price for comparison. The critic checks the constraints and verifies that each recommendation has a source. For a request that asks for an eco-friendly option, the answer can cite a specific attribute such as a reported refill option. [LangGraph Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api)
+The LangGraph `StateGraph` runs Router → Planner → Tool Execution → Reconciler → Answerer → Critic. The planner defaults to `rag.search`, selects `web.search` for public or current information, and calls both when the request explicitly asks to use both sources. The tool node runs catalog search first and retains each source's price for comparison. When both tools ran, the reconciler matches catalog products to web listings (see [Catalog ↔ web reconciliation](#catalog--web-reconciliation-ragreconcilepy)), and the answer shows a matched pair on one line with both prices and citations. The critic checks the constraints, treating a requested category as matched at any level of a product's `category_path`, drops catalog products whose matched live price exceeds the budget, and verifies that each recommendation has a source. For a request that asks for an eco-friendly option, the answer can cite a specific attribute such as a reported refill option. [LangGraph Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api)
 
 Wrap the team's MCP calls in synchronous Python functions of type `(query: str, constraints: Constraints) -> list[Product]`. The types live in `mock_tools.py`. Supply a stable `id`, `title`, `category`, USD `price_usd`, and `is_mock`. The graph also accepts the legacy `name` field and returns it alongside `title`. Set `is_mock=False` for real data and add `brand`, numeric `rating`, and `ingredients` as available. Cite a `source_url`, a stable `source` reference, or a `document_id`. The graph uses the first available source in that order.
 
@@ -76,7 +77,7 @@ graph = build_graph({"rag.search": catalog_adapter, "web.search": web_adapter})
 result = graph.invoke({"user_query": "Find speakers under $100"})
 ```
 
-You can supply one adapter at a time. Any omitted tool uses its built-in mock. The UI can display the resulting `answer` and `citations`, and pass `answer` to the team's TTS function.
+You can supply one adapter at a time. Any omitted tool uses its built-in mock. `run_agent` and `demo.py` pick adapters from `RAG_BACKEND`: `auto` (default) uses the private catalog for `rag.search` when `data/index/` exists and `OPENAI_API_KEY` is set, `catalog` always uses it, and `mock` always uses the fictional catalog. `web.search` stays on its mock until the MCP web tool is connected. The UI can display the resulting `answer` and `citations`, and pass `answer` to the team's TTS function.
 
 ## Private product catalog (`rag.search`)
 
@@ -106,7 +107,7 @@ from rag.retriever import rag_search
 graph = build_graph({"rag.search": rag_search})
 ```
 
-Each result includes `similarity`, `retrieval` (mode and fused score), `top_category`, `category_path`, `price_per_unit`, and `review_snippets` alongside the standard product fields. When the router requests a narrower category than the dataset category, the result's `category` is set to the requested label so that the critic's exact-match check accepts it.
+Each result includes `similarity`, `retrieval` (mode and fused score), `category_path`, `price_per_unit`, and `review_snippets` alongside the standard product fields. Brand filters accept sub-brands, so `philips` matches `Philips Norelco`.
 
 **Evaluation** (`rag/eval_retrieval.py`) runs 42 queries in `data/eval/retrieval_queries.jsonl`: 14 known-item queries (Hit@1, Hit@5, MRR), 22 category and constraint queries (Precision@5, constraint compliance), and 6 out-of-catalog queries that should return nothing. It compares dense, sparse, and hybrid modes and sweeps the similarity threshold.
 
@@ -124,13 +125,7 @@ Listings are never merged when brands differ (sub-brands such as Philips / Phili
 
 Each row carries both prices with their sources (`price.catalog_usd` from the 2023 snapshot, `price.live_usd` from the web URL), the difference, and `effective_price_usd`, which prefers the live price. Flags: `price_gap` (difference above 25%), `over_budget_at_live_price` (catalog price fits the budget, live price does not), `catalog_price_only`, `web_only`, and `fuzzy_match` (brand + title only).
 
-To use it in the graph, call it after tool execution on the combined product list:
-
-```python
-from rag.reconcile import reconcile_graph_products
-
-comparisons = reconcile_graph_products(state["products"], constraints.budget_usd)
-```
+The graph's reconciler node runs it whenever both tools ran and returns compact rows (`rag.reconcile.summarize`) in the `comparisons` output field.
 
 `python -m rag.eval_reconcile` scores matching on 8 scenarios with 30 web listings in `data/eval/reconcile_scenarios.json`. Catalog products are real; the web listings are synthetic until the MCP web tool returns real results. The first run scored 28/30. Removing `4k` from the variant words fixed a missed SanDisk match, because "4K" in a long title is usually a spec rather than a model variant, so the current 29/30 reflects one round of tuning on this set. The remaining error matches "Echo Pop" to "Echo Dot (2nd Gen)", because the product-name words "Pop" and "Dot" are not compared.
 

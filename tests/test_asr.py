@@ -19,6 +19,7 @@ class AudioTests(unittest.TestCase):
             "OPENAI_API_KEY": "test-key",
             "ASR_MODEL": "gpt-transcribe",
             "AGENT_LLM_MODEL": "",
+            "RAG_BACKEND": "mock",
         })
         env.start()
         self.addCleanup(env.stop)

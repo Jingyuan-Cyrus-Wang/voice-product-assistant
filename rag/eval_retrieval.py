@@ -16,9 +16,10 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-from mock_tools import Constraints
+from mock_tools import Constraints, brand_matches
 from rag.index import DEFAULT_INDEX, DEFAULT_PRODUCTS, openai_embedder
-from rag.retriever import CatalogRetriever, _dedupe_key, _term_matches
+from mock_tools import label_matches
+from rag.retriever import CatalogRetriever, _dedupe_key
 
 DEFAULT_QUERIES = Path("data/eval/retrieval_queries.jsonl")
 MODES = ("dense", "sparse", "hybrid")
@@ -41,13 +42,13 @@ def is_relevant(product: dict, terms: list[str]) -> bool:
     labels = [*(product.get("category_path") or []), product.get("product_type") or ""]
     if not product.get("category_path"):
         labels.append(product["title"])
-    return any(_term_matches(term, labels) for term in terms)
+    return any(label_matches(term, labels) for term in terms)
 
 
 def complies(product: dict, c: Constraints) -> bool:
     return (
         (c.budget_usd is None or product["price_usd"] <= c.budget_usd)
-        and (not c.brand or (product.get("brand") or "").casefold() == c.brand.casefold())
+        and (not c.brand or brand_matches(c.brand, product.get("brand")))
         and (not c.eco_friendly or bool(product.get("eco_evidence")))
     )
 

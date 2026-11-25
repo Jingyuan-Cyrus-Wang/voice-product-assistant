@@ -113,9 +113,11 @@ def brands_compatible(catalog: Product, web: Product) -> bool:
     return a in _norm_brand(_title(web)) or b in _norm_brand(_title(catalog))
 
 
-def _title_overlap(a: str, b: str) -> float:
-    left = {w for w in _words(a) if w not in _TITLE_STOPWORDS}
-    right = {w for w in _words(b) if w not in _TITLE_STOPWORDS}
+def _title_overlap(a: str, b: str, brands: set[str] = frozenset()) -> float:
+    """Share of the shorter title's words found in the other, ignoring brand words."""
+    ignored = _TITLE_STOPWORDS | brands
+    left = {w for w in _words(a) if w not in ignored}
+    right = {w for w in _words(b) if w not in ignored}
     return len(left & right) / min(len(left), len(right)) if left and right else 0.0
 
 
@@ -136,7 +138,8 @@ def match_score(catalog: Product, web: Product) -> tuple[str, float] | None:
         if not catalog_ids & web_ids:
             return None
         return None if _conflicting_variants(catalog_title, web_title) else ("model_number", 0.9)
-    overlap = _title_overlap(catalog_title, web_title)
+    brand_words = set(_words(f"{catalog.get('brand') or ''} {web.get('brand') or ''}"))
+    overlap = _title_overlap(catalog_title, web_title, brand_words)
     has_brands = catalog.get("brand") and web.get("brand")
     if has_brands and overlap >= MIN_TITLE_OVERLAP and not _conflicting_variants(catalog_title, web_title):
         return "brand_title", round(0.5 + 0.3 * overlap, 2)
@@ -201,6 +204,22 @@ def reconcile(catalog: list[Product], web: list[Product], budget_usd: float | No
             results.append(_comparison(product, None, None, 0.0, budget_usd))
     results.extend(_comparison(None, w, None, 0.0, budget_usd) for j, w in enumerate(web) if j not in used_web)
     return results
+
+
+def summarize(comparison: Comparison) -> dict:
+    """A compact, JSON-friendly comparison row that references products by ID."""
+    catalog, web = comparison["catalog"], comparison["web"]
+    return {
+        "title": (catalog or web).get("title") or (catalog or web).get("name"),
+        "catalog_id": catalog["id"] if catalog else None,
+        "web_id": web["id"] if web else None,
+        "match_method": comparison["match_method"],
+        "match_confidence": comparison["match_confidence"],
+        **{f"price_{k}": v for k, v in comparison["price"].items()},
+        "effective_price_usd": comparison["effective_price_usd"],
+        "within_budget": comparison["within_budget"],
+        "flags": comparison["flags"],
+    }
 
 
 def reconcile_graph_products(products: list[Product], budget_usd: float | None = None) -> list[Comparison]:

@@ -11,7 +11,7 @@ from agent import build_graph, run_agent
 
 class AgentTests(unittest.TestCase):
     def setUp(self):
-        env = patch.dict(os.environ, {"AGENT_LLM_MODEL": ""})
+        env = patch.dict(os.environ, {"AGENT_LLM_MODEL": "", "RAG_BACKEND": "mock"})
         env.start()
         self.addCleanup(env.stop)
 
@@ -19,8 +19,9 @@ class AgentTests(unittest.TestCase):
         result = run_agent("Recommend Demo Aural headphones under $100.")
         self.assertEqual(set(result), {
             "user_query", "intent", "constraints", "plan", "products",
-            "answer", "citations", "execution_steps",
+            "answer", "citations", "comparisons", "execution_steps",
         })
+        self.assertEqual(result["comparisons"], [])
         self.assertEqual(result["intent"], "product_search")
         self.assertEqual(result["constraints"]["budget_usd"], 100)
         self.assertEqual(result["plan"]["tool"], "rag.search")
@@ -49,9 +50,12 @@ class AgentTests(unittest.TestCase):
         self.assertEqual([c["tool"] for c in result["citations"]], ["rag.search", "web.search"])
         self.assertIn("(rag.search)", result["answer"])
         self.assertIn("(web.search)", result["answer"])
-        self.assertEqual(result["execution_steps"][2:4], [
+        self.assertEqual(result["execution_steps"][2:5], [
             "tool_execution: rag.search (mock)", "tool_execution: web.search (mock)",
+            "reconciler: 0 matched, 0 price conflicts",
         ])
+        # Different models from the same brand stay separate rows.
+        self.assertEqual([row["flags"] for row in result["comparisons"]], [["catalog_price_only"], ["web_only"]])
 
         for query in (
             "Find current headphone prices in our catalog.",
@@ -166,6 +170,86 @@ class AgentTests(unittest.TestCase):
         ])
         self.assertNotIn("Mock product", result["answer"])
         self.assertEqual(result["execution_steps"][-1], "critic: corrected")
+
+    def test_reconciler_merges_matched_products_and_flags_price_gaps(self):
+        def catalog(query, constraints):
+            return [{"id": "B07TRQ9JSH", "title": "JBL Charge 4 Waterproof Portable Bluetooth Speaker",
+                     "brand": "JBL", "category": "electronics",
+                     "category_path": ["Electronics", "Portable Bluetooth Speakers"], "price_usd": 99.95,
+                     "price_source": "Amazon Reviews 2023 metadata snapshot",
+                     "source_url": "https://www.amazon.com/dp/B07TRQ9JSH", "is_mock": False}]
+
+        def web(query, constraints):
+            return [{"id": "web-1", "title": "JBL Charge 4 Portable Speaker", "brand": "JBL",
+                     "category": "speakers", "price_usd": 69.99,
+                     "source_url": "https://retailer.example/charge-4", "is_mock": False}]
+
+        graph = build_graph({"rag.search": catalog, "web.search": web})
+        result = graph.invoke({"user_query": "Compare our catalog and online prices for speakers under $150."})
+        [row] = result["comparisons"]
+        self.assertEqual((row["catalog_id"], row["web_id"], row["match_method"]),
+                         ("B07TRQ9JSH", "web-1", "model_number"))
+        self.assertEqual(row["effective_price_usd"], 69.99)
+        self.assertIn("price_gap", row["flags"])
+        self.assertIn("reconciler: 1 matched, 1 price conflicts", result["execution_steps"])
+        self.assertEqual(result["answer"].count("\n"), 0)  # One line for the matched pair.
+        self.assertIn("catalog $99.95 USD (catalog price, 2023 data) [P1]; live $69.99 USD [P2]", result["answer"])
+        self.assertIn("differs from the catalog price by 30%", result["answer"])
+        self.assertEqual(result["execution_steps"][-1], "critic: passed")
+
+    def test_critic_drops_catalog_product_over_budget_at_live_price(self):
+        def catalog(query, constraints):
+            return [{"id": "B099V8GPR4", "title": "JBL Flip 4 Bluetooth Speaker", "brand": "JBL",
+                     "category": "speakers", "price_usd": 82.95, "source": "catalog:B099V8GPR4", "is_mock": False}]
+
+        def web(query, constraints):
+            return [{"id": "web-2", "title": "JBL Flip 4 Speaker", "brand": "JBL", "category": "speakers",
+                     "price_usd": 109.0, "source_url": "https://retailer.example/flip-4", "is_mock": False}]
+
+        graph = build_graph({"rag.search": catalog, "web.search": web})
+        result = graph.invoke({"user_query": "Compare our catalog and online prices for speakers under $100."})
+        self.assertEqual(result["products"], [])
+        self.assertIn("over_budget_at_live_price", result["comparisons"][0]["flags"])
+        self.assertEqual(result["execution_steps"][-1], "critic: corrected")
+
+    def test_critic_accepts_narrow_category_in_category_path(self):
+        def catalog(query, constraints):
+            return [{"id": "B00PKTU83U", "title": "Sony MDR-ZX110AP Headphones", "brand": "Sony",
+                     "category": "electronics",
+                     "category_path": ["Electronics", "Headphones, Earbuds & Accessories", "On-Ear Headphones"],
+                     "price_usd": 18.25, "source_url": "https://www.amazon.com/dp/B00PKTU83U", "is_mock": False}]
+
+        result = build_graph({"rag.search": catalog}).invoke({"user_query": "Recommend headphones under $50"})
+        self.assertEqual([p["id"] for p in result["products"]], ["B00PKTU83U"])
+        self.assertEqual(result["execution_steps"][-1], "critic: passed")
+
+    def test_offline_router_knows_catalog_categories_and_brands(self):
+        cases = {
+            "Recommend a face moisturizer under $20": ("moisturizers", None),
+            "Find a CeraVe serum": ("serums", "cerave"),
+            "I need a sunscreen for the beach": ("sunscreens", None),
+            "Recommend a Philips Norelco electric shaver": ("shavers", "philips norelco"),
+            "Find a smartwatch under $200": ("smartwatches", None),
+            "Recommend a wireless mouse": ("mice", None),
+        }
+        for query, (category, brand) in cases.items():
+            with self.subTest(query=query):
+                result = run_agent(query)
+                self.assertEqual(result["constraints"]["category"], category)
+                self.assertEqual(result["constraints"]["brand"], brand)
+                self.assertEqual(result["plan"]["tools"], ["rag.search"])
+
+    def test_backend_selection(self):
+        from agent import default_search_tools
+
+        with patch.dict(os.environ, {"RAG_BACKEND": "mock"}):
+            self.assertEqual(default_search_tools(), {})
+        with patch.dict(os.environ, {"RAG_BACKEND": "auto", "RAG_INDEX_DIR": "/nonexistent/index"}):
+            self.assertEqual(default_search_tools(), {})
+        with patch.dict(os.environ, {"RAG_BACKEND": "catalog"}):
+            self.assertEqual(list(default_search_tools()), ["rag.search"])
+        with patch.dict(os.environ, {"RAG_BACKEND": "elsewhere"}), self.assertRaises(ValueError):
+            default_search_tools()
 
     def test_blank_query(self):
         with self.assertRaises(ValueError):
