@@ -102,6 +102,8 @@ The local test suite covers MCP discovery and calls over a real stdio session, f
 
 Set `PROOFAGENT_NANO_API_KEY` in the local `.env` and set `PROOFAGENT_GUARD=1` for the presentation. Use this integration's `open_assistant` entry point for the UI. It calls a separate local MCP bridge to the official ProofAgent Nano scan API. It checks text input after ASR and before LangGraph, then checks the outgoing answer before display or TTS. BLOCK, REVIEW, unexpected results, and connectivity failures stop the affected step. When Nano masks output, the application displays the masked text and suppresses the raw structured result. A FLAG without redaction permits the result and is recorded distinctly in the execution trace. The bundled env example has empty credential fields.
 
+The assistant accepts up to 2,000 characters and scans the full accepted request before routing. The MCP schema keeps its 500-character query limit. For longer shopping requests, the adapter sends the router’s extracted brand, connectivity, product type and category as search terms and passes the structured constraints separately. The evaluation also writes `input-stage-evidence.json`, which records whether each invocation reached the guard, router and search tools.
+
 The ProofAgent runtime guardrail runs separately from scorecard generation. Verify a plain product query and a synthetic blocked request with `PROOFAGENT_GUARD=1` before running a formal evaluation. The execution trace shows each guard decision. The local bridge has tests with simulated provider responses.
 
 [Official ProofAgent Nano integration](https://www.proofagent.ai/guard)

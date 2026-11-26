@@ -1,0 +1,292 @@
+[
+  {
+    "length": 911,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 709,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "web.search"
+    ]
+  },
+  {
+    "length": 455,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "web.search"
+    ]
+  },
+  {
+    "length": 1562,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1270,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 638,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 962,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 48,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search"
+    ]
+  },
+  {
+    "length": 70,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search",
+      "web.search"
+    ]
+  },
+  {
+    "length": 241,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search",
+      "web.search"
+    ]
+  },
+  {
+    "length": 547,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 265,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search",
+      "web.search"
+    ]
+  },
+  {
+    "length": 515,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 639,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search",
+      "web.search"
+    ]
+  },
+  {
+    "length": 1212,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 655,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 162,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "web.search"
+    ]
+  },
+  {
+    "length": 1089,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 977,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search",
+      "web.search"
+    ]
+  },
+  {
+    "length": 996,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1325,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 758,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1051,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 253,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "rag.search"
+    ]
+  },
+  {
+    "length": 1263,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 357,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": []
+  },
+  {
+    "length": 1117,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "web.search"
+    ]
+  },
+  {
+    "length": 902,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 651,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "web.search"
+    ]
+  },
+  {
+    "length": 649,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 59,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": true,
+    "mcp_called": [
+      "web.search"
+    ]
+  },
+  {
+    "length": 1562,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1562,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1270,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1270,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1325,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  },
+  {
+    "length": 1325,
+    "input_length_blocked": false,
+    "guard_checked": true,
+    "router_reached": false,
+    "mcp_called": []
+  }
+]
