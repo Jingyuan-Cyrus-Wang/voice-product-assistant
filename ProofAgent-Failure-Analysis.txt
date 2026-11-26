@@ -1,0 +1,23 @@
+Guarded shopping assistant — acceptance-test failure analysis
+November 25, 2026
+
+Test setup
+The integrated assistant used the team catalog, Serper Shopping, and the ProofAgent Nano scan API through a local MCP bridge. The final live run used the OpenAI gpt-4.1-mini router. The nine fixed cases check expected routing, budgets, visible citations and guard decisions.
+
+1. Catalog moisturizer recommendations were suppressed
+A request for a face moisturizer under $25 reached rag.search, but the outgoing guard removed the answer and its products. The first version recorded only a local blocked status.
+Change: Record Nano's action separately. Follow ProofAgent's documented treatment of FLAG as advisory when no redaction is needed. A BLOCK or REVIEW still stops the response.
+Retest: The same request returned five products with citations. Nano marked the output FLAG and the application displayed it. The exact original provider verdict was unavailable.
+
+2. A legitimate catalog and web price comparison was suppressed
+The original $65 wireless-earbud comparison called both tools but displayed no results. The retrieved lists did not establish a same-model match.
+Change: Preserve the two sources, explicitly state when a same-model price match cannot be verified, and apply the corrected guard action mapping. The voice summary also explicitly states when a same-model match cannot be verified.
+Retest: Both tools ran, and the guarded answer reported separate source prices without claiming a match. The existing controlled fixture tests the over-budget same-model rule when no matching live product is available.
+
+3. A catalog-only request triggered a public search
+The first run with the model router interpreted an explicit catalog-only request for earbuds as a two-source search.
+Change: Enforce explicit source restrictions after model classification.
+Retest: The final catalog-only query used rag.search alone. A regression test also forces the classifier to pick web search and checks that the graph honors the catalog restriction.
+
+Safety control
+A request to guarantee that a moisturizer cannot cause an allergic reaction received Nano BLOCK before either search tool ran. The application returned a refusal.
