@@ -1,0 +1,150 @@
+{
+  "user_query": "Compare our catalog and online prices for wireless earbuds under 100 dollars.",
+  "intent": "product_search",
+  "constraints": {
+    "budget_usd": 100.0,
+    "brand": null,
+    "category": "headphones",
+    "product_type": "earbud headphones",
+    "connectivity": "wireless",
+    "eco_friendly": false
+  },
+  "plan": {
+    "tools": [
+      "rag.search",
+      "web.search"
+    ],
+    "tool": null,
+    "reason": "The query asks for results from the private catalog and the public web."
+  },
+  "products": [
+    {
+      "id": "demo-earbuds",
+      "title": "Demo Audio X100 Wireless Earbuds",
+      "brand": "Demo Audio",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "price_usd": 59.0,
+      "is_mock": true,
+      "document_id": "fixture-demo-earbuds",
+      "name": "Demo Audio X100 Wireless Earbuds",
+      "source": "document:fixture-demo-earbuds",
+      "search_tool": "rag.search"
+    },
+    {
+      "id": "web-demo-earbuds",
+      "title": "Demo Audio X100 Wireless Earbuds",
+      "brand": "Demo Audio",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "price_usd": 79.0,
+      "is_mock": true,
+      "source_url": "https://example.invalid/demo-earbuds",
+      "name": "Demo Audio X100 Wireless Earbuds",
+      "source": "https://example.invalid/demo-earbuds",
+      "search_tool": "web.search"
+    }
+  ],
+  "answer": "Mock search results contain fictional products and sample prices.\n- Mock product: Demo Audio X100 Wireless Earbuds — catalog $59.00 USD [P1]; live $79.00 USD [P2]. The live price differs from the catalog price by 34%",
+  "citations": [
+    {
+      "id": "P1",
+      "product_id": "demo-earbuds",
+      "source": "document:fixture-demo-earbuds",
+      "is_mock": true,
+      "tool": "rag.search"
+    },
+    {
+      "id": "P2",
+      "product_id": "web-demo-earbuds",
+      "source": "https://example.invalid/demo-earbuds",
+      "is_mock": true,
+      "tool": "web.search"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Demo Audio X100 Wireless Earbuds",
+      "catalog_id": "demo-earbuds",
+      "web_id": "web-demo-earbuds",
+      "match_method": "model_number",
+      "match_confidence": 0.9,
+      "price_catalog_usd": 59.0,
+      "price_catalog_source": "catalog",
+      "price_live_usd": 79.0,
+      "price_live_source": "https://example.invalid/demo-earbuds",
+      "price_difference_usd": 20.0,
+      "price_difference_pct": 0.339,
+      "effective_price_usd": 79.0,
+      "within_budget": true,
+      "flags": [
+        "price_gap"
+      ]
+    }
+  ],
+  "execution_steps": [
+    "router",
+    "planner",
+    "tool_execution: rag.search",
+    "tool_execution: web.search",
+    "reconciler: 1 matched, 1 price conflicts",
+    "answerer",
+    "critic: passed"
+  ],
+  "tool_calls": [
+    {
+      "name": "rag.search",
+      "args": {
+        "query": "Compare our catalog and online prices for wireless earbuds under 100 dollars.",
+        "constraints": {
+          "budget_usd": 100.0,
+          "category": "headphones",
+          "product_type": "earbud headphones",
+          "connectivity": "wireless",
+          "eco_friendly": false
+        }
+      },
+      "result": [
+        {
+          "id": "demo-earbuds",
+          "title": "Demo Audio X100 Wireless Earbuds",
+          "brand": "Demo Audio",
+          "category": "headphones",
+          "product_type": "earbud headphones",
+          "price_usd": 59.0,
+          "is_mock": true,
+          "document_id": "fixture-demo-earbuds"
+        }
+      ]
+    },
+    {
+      "name": "web.search",
+      "args": {
+        "query": "Compare our catalog and online prices for wireless earbuds under 100 dollars.",
+        "constraints": {
+          "budget_usd": 100.0,
+          "category": "headphones",
+          "product_type": "earbud headphones",
+          "connectivity": "wireless",
+          "eco_friendly": false
+        }
+      },
+      "result": [
+        {
+          "id": "web-demo-earbuds",
+          "title": "Demo Audio X100 Wireless Earbuds",
+          "brand": "Demo Audio",
+          "category": "headphones",
+          "product_type": "earbud headphones",
+          "price_usd": 79.0,
+          "is_mock": true,
+          "source_url": "https://example.invalid/demo-earbuds"
+        }
+      ]
+    }
+  ],
+  "data_mode": "fixture",
+  "input_kind": "text",
+  "completed_at": "2026-11-28T06:16:25.460506+00:00",
+  "elapsed_seconds": 0.03
+}

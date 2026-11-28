@@ -70,6 +70,10 @@ class RetrieverTests(unittest.TestCase):
 
     @classmethod
     def tearDownClass(cls):
+        # Release the native Chroma handles before deleting files on Windows.
+        # open_collection returns Collection objects and retains the shared native
+        # system. Stop this temporary system only; other test indexes stay intact.
+        cls.retriever.collection._client._system.stop()
         cls.folder.cleanup()
 
     def ids(self, query, mode="hybrid", **constraints):

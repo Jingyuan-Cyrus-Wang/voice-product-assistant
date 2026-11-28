@@ -5,3 +5,11 @@ __pycache__/
 data/processed/
 data/index/
 .DS_Store
+.betty-run/
+.ui-run/
+.streamlit/secrets.toml
+*.wav
+*.mp3
+catalog-data*.zip
+!docs/demo/comparison-input.wav
+!docs/demo/comparison-answer.mp3
