@@ -20,13 +20,13 @@ Environment: Windows, Python 3.11.14, Streamlit 1.67.0, Chroma 1.5.9, OpenAI SDK
 | TTS error behavior | Text/citations preserved; provider exception text withheld |
 | Fixture isolation | No LLM routing call even with a configured model |
 
-`docs/fixture-run.json` is a reproducible sample run, not live acceptance evidence. The offline screenshots are labeled through the UI's sample-mode warning. Actual live evidence is under `docs/demo/`.
+`docs/fixture-run.json` is a reproducible sample run, not live acceptance evidence. Obsolete UI screenshots were removed from the current branch; sample runs are still identified by the UI's sample-mode warning. Actual live evidence is under `docs/demo/`.
 
 ## Live voice acceptance
 
 The live voice-to-voice comparison passed after configuring an active OpenAI key and credits. The synthetic input was transcribed as “Compare our catalog and online prices for wireless earbuds under $100.” The graph extracted a $100 budget, called both real MCP tools, returned 5 catalog and 10 web products with 15 citations, and generated a 7.056-second MP3 in the final browser run. The maximum recommended price was $79.16. All five completion checks passed. No same-model match was verified, and the spoken summary explicitly disclosed this. See `docs/demo/comparison-summary.json`, the full run JSON and MP3.
 
-Input provenance: Windows Microsoft Zira synthetic English speech, approximately 5.66 seconds. Synthetic input verifies integration and does not assess human microphone capture, accents or background noise. The browser upload was performed through the native file dialog with user assistance because the Chrome extension did not have file-URL upload permission. The final browser run completed in 13.59 seconds, displayed all five completion checks, and successfully played the output audio. Product IDs and citation IDs are unique after deduplicating repeated web listing URLs. Its downloaded JSON and MP3 are the canonical evidence in `docs/demo/`. Live screenshots are `docs/screenshots/ui-live-voice.jpg` and `docs/screenshots/ui-live-comparison.jpg`.
+Input provenance: Windows Microsoft Zira synthetic English speech, approximately 5.66 seconds. Synthetic input verifies integration and does not assess human microphone capture, accents or background noise. The browser upload was performed through the native file dialog with user assistance because the Chrome extension did not have file-URL upload permission. The final browser run completed in 13.59 seconds, displayed all five completion checks, and successfully played the output audio. Product IDs and citation IDs are unique after deduplicating repeated web listing URLs. Its downloaded JSON and MP3 are the canonical evidence in `docs/demo/`. The superseded November 28 screenshots were removed. Use the current guarded UI screenshots, `docs/screenshots/ui-nano-answer.jpg` and `docs/screenshots/ui-nano-workflow.jpg`, for presentation visuals; they show a later run.
 
 Initial failures and fixes: early OpenAI tests encountered no credits and invalid/expired credentials; those were resolved by the user's billing/key configuration. The first authenticated integrated run then timed out on lazy NumPy initialization inside the Windows MCP event loop. Importing the default catalog dependencies before serving requests resolved the hang; direct retrieval and the complete real voice run passed afterward. These failures are not silently replaced with fixture data.
 
@@ -38,7 +38,7 @@ The scorecard reports a 99.5% behavioral axis (headline rounded to 100%), GOLD, 
 
 ## Chat layout update
 
-The composer is pinned to the viewport bottom and combines text, microphone recording and WAV attachments. The full answer is displayed first as an assistant message; long answers scroll within their answer area. The sidebar course caption was removed. The six UI tests passed after this update, including a submitted chat request, rerun persistence and mode switching. The existing live run remained available in the updated browser layout without another paid request. Screenshot: `docs/screenshots/ui-chat-answer.jpg`.
+The composer is pinned to the viewport bottom and combines text, microphone recording and WAV attachments. The full answer is displayed first as an assistant message; long answers scroll within their answer area. The sidebar course caption was removed. The six UI tests passed after this update, including a submitted chat request, rerun persistence and mode switching. The existing live run remained available in the updated browser layout without another paid request. The current layout with runtime Nano enabled is shown in `docs/screenshots/ui-nano-answer.jpg`.
 
 ## Nano runtime acceptance — November 29, 2026
 
