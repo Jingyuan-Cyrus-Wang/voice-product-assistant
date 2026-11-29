@@ -13,3 +13,4 @@ data/index/
 catalog-data*.zip
 !docs/demo/comparison-input.wav
 !docs/demo/comparison-answer.mp3
+!docs/demo/nano-voice-answer.mp3

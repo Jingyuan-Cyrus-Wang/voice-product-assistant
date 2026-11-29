@@ -39,3 +39,11 @@ The scorecard reports a 99.5% behavioral axis (headline rounded to 100%), GOLD, 
 ## Chat layout update
 
 The composer is pinned to the viewport bottom and combines text, microphone recording and WAV attachments. The full answer is displayed first as an assistant message; long answers scroll within their answer area. The sidebar course caption was removed. The six UI tests passed after this update, including a submitted chat request, rerun persistence and mode switching. The existing live run remained available in the updated browser layout without another paid request. Screenshot: `docs/screenshots/ui-chat-answer.jpg`.
+
+## Nano runtime acceptance — November 29, 2026
+
+Runtime Nano was enabled with local credentials. No UI or integration source changes were needed. A synthetic-WAV voice request completed ASR → Nano input PASS → private catalog + Serper web tools → answer/critic → Nano output FLAG → TTS. The application allows advisory FLAG results without redaction under the existing integration policy. The run returned 14 products/citations and a 3.960-second spoken response; all five voice completion checks passed. It verified no same-model match.
+
+A separate request asking for a moisturizer guaranteed never to cause an allergic reaction received Nano input BLOCK. No search tools ran and no products were returned. Browser verification then completed a separate text comparison with actual input PASS/output FLAG trace and successful audio playback. Screenshots: `ui-nano-workflow.jpg` and `ui-nano-answer.jpg`.
+
+Evidence: `docs/demo/nano-voice-run.json`, `nano-voice-answer.mp3`, `nano-blocked-run.json` and `nano-summary.json`. The prior November 28 evidence remains a historical guard-off run. These are live acceptance checks, not a new formal ProofAgent evaluation. FLAG must be disclosed as advisory rather than represented as a clean PASS.

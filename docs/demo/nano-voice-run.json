@@ -1,0 +1,1171 @@
+{
+  "user_query": "Compare our catalog and online prices for wireless earbuds under $100.",
+  "intent": "product_search",
+  "constraints": {
+    "budget_usd": 100.0,
+    "brand": null,
+    "category": "headphones",
+    "product_type": "earbud headphones",
+    "connectivity": "wireless",
+    "eco_friendly": false
+  },
+  "plan": {
+    "tools": [
+      "rag.search",
+      "web.search"
+    ],
+    "tool": null,
+    "reason": "The query asks for results from the private catalog and the public web."
+  },
+  "products": [
+    {
+      "id": "B0C3H2SV75",
+      "title": "Wireless Earbud, Bluetooth 5.3 Headphones Deep Bass Bluetooth Earbud with 4 Mics, Bluetooth Earphones in Ear Noise Cancelling Wireless Headphones, IP7 Waterproof 42H Ear Buds, LED Display Pink - 2023",
+      "document_id": "amazon-reviews-2023:B0C3H2SV75",
+      "price_usd": 29.99,
+      "category": "electronics",
+      "is_mock": false,
+      "brand": "Drsaec",
+      "rating": 4.4,
+      "rating_count": 13775,
+      "product_type": "earbud headphones",
+      "category_path": [
+        "Electronics",
+        "Headphones, Earbuds & Accessories",
+        "Headphones & Earbuds",
+        "Earbud Headphones"
+      ],
+      "features": [
+        "New Generation Wireless 5.3 and Extremely Fast Pairing: Powered by twin Wireless 5.3 technology, these noise cancelling wireless earbud support binaural synchronous transmission, the connection speed is increased by 100% and ensure stable connection and super-low power consumption. Just take 2 bluetooth headphones out from the charging case, and they will connect each other automatically and then only one step easily setting to pair the earbud.",
+        "Immersive Stereo Sound and HD Call: J52 Bluetooth earbud adopt 13mm graphene composite driver which have a wider soundstage, detailed trebles and well-defined bass(60%+). Bluetooth earphones with 4 mic which used CVC8.0 technology strongly eliminating external noise which pick up & amplify your vocals even in a crowded space. Wireless headphones in ear make your communication are now clearer than ever.",
+        "Dual LED Displays and 1Hrs Fast Chargee, Totail 42Hrs Playtime: Wireless earphones bluetooth with dual digital power display, easy to know the remaining power of earbud wireless bluetooth and case while open or close the case. 6-8 hours of listening time for a single charge and another 5 time recharges from the charging case extend the listening time up to 42 hours. Enjoy fast charging, Just charge 10 minutes, get up to 1 hour of playtime.",
+        "IP-X7 Waterproof and Mini Comfort Design: Headphones wireless bluetooth and charging case both are IP-X7 watertight and sweatproof, which prevents sweat from Immerse into sport earbud wireless headphones and damaging the components due to sweat. The single ear buds wireless bluetooth earbud is only 4g, ultra lightweight contoured design conforms to the shape of your ear which makes comfortable and stable. It won't feel uncomfortable or drop even if you wear it for a long time.",
+        "Touch Control and Wide Compatibility: Drsaec in ear headphones built in capacitive touch sensing technology allows you to control volume +/-, answer/hang up/reject calls, music control and activate voice assistant with simple touch. Our wireless earphones compatible with ios/android system devices, and most Bluetooth-enabled devices. No trouble pairing your phone with the earbuds whatever phone model you're using."
+      ],
+      "price_source": "Amazon Reviews 2023 metadata snapshot",
+      "review_snippets": [
+        {
+          "title": "Excellent quality at the price level",
+          "text": "I like electronic devices that do a good job at a reasonable price, and this is definitely qualified as a great product at my standard. I use it mainly for my phone when working out as well as with my laptop for Teams/Zoom meetings. I'd say it meets my requirement perfectly and the price is very attractive for the quality. The battery lasts long enough, I've been using it off and on for about a we",
+          "rating": 5.0,
+          "helpful_vote": 1,
+          "verified_purchase": true
+        },
+        {
+          "title": "Great sound quality for the price, poor noise cancellation",
+          "text": "For the price, I am very impressed with the sound quality. Very clear highs and solid lows. But the lack of any appreciable noise cancellation drops them to 4 stars, if only because it seems like false advertising.",
+          "rating": 4.0,
+          "helpful_vote": 1,
+          "verified_purchase": true
+        },
+        {
+          "title": "Am sold!",
+          "text": "Excellent value, long battery life, easy to use, clear sound. Am very happy of my purchase!",
+          "rating": 5.0,
+          "helpful_vote": 1,
+          "verified_purchase": true
+        }
+      ],
+      "name": "Wireless Earbud, Bluetooth 5.3 Headphones Deep Bass Bluetooth Earbud with 4 Mics, Bluetooth Earphones in Ear Noise Cancelling Wireless Headphones, IP7 Waterproof 42H Ear Buds, LED Display Pink - 2023",
+      "source": "document:amazon-reviews-2023:B0C3H2SV75",
+      "search_tool": "rag.search"
+    },
+    {
+      "id": "B0BGP46WQQ",
+      "title": "Wireless Earbud, Sport Bluetooth 5.3 Earbud with Earhook Wireless Earphones in-Ear with Immersive Sound, Bluetooth Headphones IP7 Waterproof, Dual LED Display, 48H Playtime, Noise Cancelling, Rose Red",
+      "document_id": "amazon-reviews-2023:B0BGP46WQQ",
+      "price_usd": 27.99,
+      "category": "electronics",
+      "is_mock": false,
+      "brand": "Dascert",
+      "rating": 4.3,
+      "rating_count": 16450,
+      "product_type": "earbud headphones",
+      "category_path": [
+        "Electronics",
+        "Headphones, Earbuds & Accessories",
+        "Headphones & Earbuds",
+        "Earbud Headphones"
+      ],
+      "features": [
+        "Dual LED Ditgtal Display and 48 Hrs Playtime: In ear wireless earphones charging case with led power display shows remaining power in percentage. Charging case presents its battery from 1%-100% to let you know the current power status of your running headphones and charging case anytime anywhere. Up to 6-8 hours playtime of normal usage on a single charge and boost that to 48 hours playtime with the 800mah compact charging case. With type-C quick charge, it only takes 1.5hrs to charge the case.",
+        "Comfortable Earhook Design For Sports and IP7 Waterproof: This new sport wireless headphones to keep you motivated, adjustable and secure-fit silicone earhooks and ergonomic design ensure your earbud stay comfortably firm in place when doing sports and outside activity, do not worry about the earphones will fall off. This waterproof earbud are constructed with Ip7 waterproof standard. Be worry free from sweat, heavy rain or spilled liquid and enjoy high quality music anywhere at anytime.",
+        "Latest Bluetooth 5.3 and Wide Compatibility: Bluetooth headphones adopt the advanced Bluetooth 5.3 technology to ensure more stable connection, lower latency and lower power consumption during data transmission. This Bluetooth earbud are compatible with smart phones that use iOS 9.0/Android 5.0 or above, and Bluetooth 4.0 or above all Bluetooth devices. Therefore, no tangled wires are bothered, and you will enjoy the convenience brought by these headsets.",
+        "Hi-Fi Stereo Sound Quality: Our Bluetooth earphones are equipped with 13mm dynamic driver speakers, which make the bass more punchy and the midrange full and textured, provide a balanced and natural sound with superb dynamic range and accuracy, enjoy conversations and music with no audio dropouts and interruptions. So you can focus more on the music you love and concentrate on work.",
+        "One Step Pairing and Touch Control: Pick up 2 sport earbuds and they will connect each other automatically, then only one step easily enter moblie phone Bluetooth setting to pair the ear bud. When you use true wireless earbud just take out the second one to achieve seamless transformation between single mode and dual mode. Multi-function touch panel on each earphone helps to play, pause, adjust volume, answer, end calls, activate siri and google assistant more convenient."
+      ],
+      "price_source": "Amazon Reviews 2023 metadata snapshot",
+      "review_snippets": [
+        {
+          "title": "❤️❤️👍Best Affordable Bluetooth Headphones 💪💞💓",
+          "text": "[[VIDEOID:1ad24d8227390547245ad0c6b2e80dee]] If you use any wireless earbuds, you'd know how easily one of them could easily fall out of your ears, and they're nearly always getting lost eventually. This is why this paie of Bluetooth True Wireless Headset is amazing for the following reasons; 🎧👍🎧 Sounds: amazing sounds from this sub-$50 pair of headphones, sounds very comparable to any high-end co",
+          "rating": 5.0,
+          "helpful_vote": 117,
+          "verified_purchase": true
+        },
+        {
+          "title": "Noise Cancelling",
+          "text": "I love noise cancelling headphones and had in the past been using the Bose. These were less expensive and with the part over the ears they stay on well while I walk on the treadmill. I also have trouble with headphones that make my ears hurt, but these are comfortable. I like wearing headphones in loud places to cut down on the noise, so I'm planning on keeping these with me most of the time.",
+          "rating": 5.0,
+          "helpful_vote": 24,
+          "verified_purchase": true
+        },
+        {
+          "title": "Charging fails after a few times",
+          "text": "I purchased these for myself and liked them very much, they worked really well. So, I bought them for my daughter and wife. After a few charge cycles, all 3 have stopped working now. The case just doesn't charge. The earbuds themselves seem to charge in the case just fine, but after a while you have to charge the case back up and it just won't charge anymore. This is regardless of which usb-c cabl",
+          "rating": 5.0,
+          "helpful_vote": 16,
+          "verified_purchase": true
+        }
+      ],
+      "name": "Wireless Earbud, Sport Bluetooth 5.3 Earbud with Earhook Wireless Earphones in-Ear with Immersive Sound, Bluetooth Headphones IP7 Waterproof, Dual LED Display, 48H Playtime, Noise Cancelling, Rose Red",
+      "source": "document:amazon-reviews-2023:B0BGP46WQQ",
+      "search_tool": "rag.search"
+    },
+    {
+      "id": "B0851VTVLF",
+      "title": "EarFun Air True Wireless Earbuds, Bluetooth Earbuds with 4 Mics, Sweatshield IPX7 Waterproof with Volume Control, USB-C Fast Charge, in-Ear Headphones with Wireless Charging, Deep Bass, 35Hrs, White",
+      "document_id": "amazon-reviews-2023:B0851VTVLF",
+      "price_usd": 42.39,
+      "category": "electronics",
+      "is_mock": false,
+      "brand": "EarFun",
+      "rating": 4.3,
+      "rating_count": 14632,
+      "product_type": "earbud headphones",
+      "category_path": [
+        "Electronics",
+        "Headphones, Earbuds & Accessories",
+        "Headphones & Earbuds",
+        "Earbud Headphones"
+      ],
+      "features": [
+        "⭐[CNN BEST BUDGET WIRELESS EARBUDS 2022]⭐ CNN praised \"EarFun Air is just as good as the high-end earbuds in controlled, quiet, indoor settings. The sound is expansive, deep, and about as good as any high-end options.\" The EarFun Air wireless earbuds equipped with 6mm dual dynamic drivers achieve balanced, high-quality sound. PEEK + PU high fidelity dynamic drivers deliver deep, resonant bass with an authentic treble to match.",
+        "🎧[ CRYSTAL-CLEAR CALLING, IMMERSIVE FEELING] EarFun Air is the only wireless earbuds that received the ⭐\"iF Design Award\" and \"CES Innovation Award\" together⭐. The true wireless earbuds feature 4-microphone noise-canceling calls, effectively reducing 90% background noise, creating a stable and clearer calling environment. Besides, only touching the control button can answer/reject phone, volume adjusts, enjoying hand-freely calling anytime and anywhere.",
+        "🎧 [35H LISTENING, ON-THE-GO CHARGING ] The wireless earbuds last for total 35 hours with a built-in 500mAh charging case and 7 hours from a single charge. Get rid of the trouble of repeatedly charging, providing listening for a whole day. The Bluetooth Earbuds support both wireless charging and USB-C quick charging, simply charge 10 minutes and get up to 2 hours of playtime. Enjoy fast and convenient charging way from now on.",
+        "🎧[IPX7 DEEP WATERPROOF, NO FEAR OF SWEAT ] EarFun Air true wireless earbuds are certificated with IPX7 waterproof, secured by its innovative SweatShield Technology is immune to corrosive sweat and water, compared with ordinary nano-coating methods to resist water, it is more effective against water. Enjoy a sweaty workout and immerse music.",
+        "🎧[COMFORTABLE FIT DESIGN & STABLE BLUETOOTH CONNECTION] The wireless earbuds offer more wearing stability and comfort by round soft silicone ear tips. And the ergonomic design ensures the Bluetooth earbuds stay comfortably whether you're jumping or running. Besides, Bluetooth 5.0 earbuds provide instant pairing and stable transmission without interruptions. Enjoy a cozy experience all day."
+      ],
+      "price_source": "Amazon Reviews 2023 metadata snapshot",
+      "review_snippets": [
+        {
+          "title": "AirPods alternative !",
+          "text": "[[VIDEOID:a2335e8c422a7181a877303741d6191]] These paired easily and quickly. When you open the case, you can confirm that there’s power and it pairs automatically to the iPhone. It came in packaging that’ll make you think you were opening an Apple product. The sound quality, looks and battery life are good. Great alternative to spending much more money on a pair of Airpods!",
+          "rating": 5.0,
+          "helpful_vote": 98,
+          "verified_purchase": true
+        },
+        {
+          "title": "UPDATED! Great purchase for the price, maybe next time the Pros! [UPDATE] and [UPDATE]",
+          "text": "I've been using \"around-the-neck\" headphones for YEARS, different brands, different features, cheap/expensive, the works. Decided to try something different and so far, not disappointed. Not sure if I'm 100% sold but not disappointed. Ear buds in general are very different from the way neck-phones work and that takes a small amount of change to deal with. These headphones remind me of black versio",
+          "rating": 5.0,
+          "helpful_vote": 83,
+          "verified_purchase": true
+        },
+        {
+          "title": "Finally found the last earbuds I'll ever buy!",
+          "text": "I am absolutely in love with these earbuds. I've gone through so many pairs from many brands and these are my end game buds! First of all, the packaging is very nice, very fancy and boxed up very well. The case itself is awesome, it closes and stays closed... shows clearly how much battery is left and charges quickly with its charging cable. Being able to use my wireless charger on the case is pre",
+          "rating": 5.0,
+          "helpful_vote": 57,
+          "verified_purchase": true
+        }
+      ],
+      "name": "EarFun Air True Wireless Earbuds, Bluetooth Earbuds with 4 Mics, Sweatshield IPX7 Waterproof with Volume Control, USB-C Fast Charge, in-Ear Headphones with Wireless Charging, Deep Bass, 35Hrs, White",
+      "source": "document:amazon-reviews-2023:B0851VTVLF",
+      "search_tool": "rag.search"
+    },
+    {
+      "id": "B0C72D4J46",
+      "title": "occiam Wireless Earbuds Bluetooth Headphones 48H Play Back Earphones in Ear Waterproof with Microphone LED Display for Sports Running Workout Pink",
+      "document_id": "amazon-reviews-2023:B0C72D4J46",
+      "price_usd": 25.49,
+      "category": "electronics",
+      "is_mock": false,
+      "brand": "occiam",
+      "rating": 4.3,
+      "rating_count": 46903,
+      "product_type": "earbud headphones",
+      "category_path": [
+        "Electronics",
+        "Headphones, Earbuds & Accessories",
+        "Headphones & Earbuds",
+        "Earbud Headphones"
+      ],
+      "features": [
+        "LED Power Display for Charging Case: the wireless Bluetooth headphones' charging case features an LED power display that shows the remaining power in percentage. The charging case displays its battery level from 1% to 100%. While charging the right or left wireless ear buds earbuds Bluetooth, the LED bars for the earbud on the case will flash. Once the earbuds wireless Bluetooth are fully charged, the LED bars will no longer flash.Convenient to know the charging status of your wireless earbuds.",
+        "48 Hours Battery Life with Charging Case: The built-in 600mAh charging case provides a total of 48 hours of battery life. Each sport Bluetooth wireles earphone can last for 8 hours of music time on a single 1.5-hour charge.The charging case can recharge the twin Bluetooth wireless sports earbuds up to 6 times, resulting in a total playtime of 48 hours when using the portable charging case.You can enjoy uninterrupted music with wireless Bluetooth headphones during your workouts.",
+        "Stereo Music & Clear Call: With audio technology, Bluetooth wireless earbuds produce rich, immersive sound with deep bass and clear treble.The true wireless earbuds feature noise-canceling calls, effectively reducing partial background noise, guaranteeing a stable signal and minimal power usage during phone calls.Experience immersive stereo sound and enjoy hands-free calls while working out, wirelessly and effortlessly.",
+        "One-Step Auto Pairing: Simply pick up Bluetooth earbuds wireless from the charging case, and they will power on and automatically pair with each other.Then activate Bluetooth function on your mobile phone and search for \"T17\" to connect. After the initial successful connection,the earbuds wireless Bluetooth will automatically connect to the last paired device upon reboot.When using a single earbud wireless, just remove the second one to seamlessly transition between single mode and twin mode.",
+        "Engineered Design for Sports: The wireless Bluetooth earbuds are designed with adjustable and secure-fit silicone ear hooks and an ergonomic design, ensuring a comfortable and firm fit during running, and other outdoor sports activities.They come equipped with 3 pairs of different-sized spare ear caps for options. Even during strenuous exercise,the earbuds wireless Bluetooth will not fall off. And IPX5 waterproof rating protects headphones wirelsess Bluetooth from water drops or sweat damage."
+      ],
+      "price_source": "Amazon Reviews 2023 metadata snapshot",
+      "review_snippets": [
+        {
+          "title": "good bass, good microphone",
+          "text": "Well, so far, so good. Bass is waaay better than another set of sport earbuds I had; it's not thumping, but ir's decent; good enough for me. Also, microphone for phone calls seems to be good, people I've called said they hear me loud and clear, no buzzing or static. I like the case, too, with it's digital display.",
+          "rating": 5.0,
+          "helpful_vote": 133,
+          "verified_purchase": true
+        },
+        {
+          "title": "Really good, but has some issues",
+          "text": "So I workout and found my Google Pixel buds are not at all good for working out. These occiom earbuds are much better for working out. The around the ear works to keep them in place with moving around whether you are doing yoga, HIIT, elipiticals (which I've had my Pixel Buds pop out routinely during) or general weights. The ear hook does not feel uncomfortable which can happen with ear buds with ",
+          "rating": 4.0,
+          "helpful_vote": 79,
+          "verified_purchase": true
+        },
+        {
+          "title": "This set is better than I expected",
+          "text": "It's hard to expect a high quality audio device when it is inexpensive. Also I have yet to use a wireless headphone set that is able to deliver top quality sound. With that said. This wireless device is a solid product . The mics on these I am told is crisp and clear with only a bit of background noise when I am near the air-conditioner. They fit snug and even block out most of all the loud traffi",
+          "rating": 4.0,
+          "helpful_vote": 35,
+          "verified_purchase": true
+        }
+      ],
+      "name": "occiam Wireless Earbuds Bluetooth Headphones 48H Play Back Earphones in Ear Waterproof with Microphone LED Display for Sports Running Workout Pink",
+      "source": "document:amazon-reviews-2023:B0C72D4J46",
+      "search_tool": "rag.search"
+    },
+    {
+      "id": "B0BNZ2785V",
+      "title": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Earbuds with Mic for TV Smart Phone Computer Laptop Sports",
+      "document_id": "amazon-reviews-2023:B0BNZ2785V",
+      "price_usd": 34.99,
+      "category": "electronics",
+      "is_mock": false,
+      "brand": "TAGRY",
+      "rating": 4.5,
+      "rating_count": 44742,
+      "product_type": "earbud headphones",
+      "category_path": [
+        "Electronics",
+        "Headphones, Earbuds & Accessories",
+        "Headphones & Earbuds",
+        "Earbud Headphones"
+      ],
+      "features": [
+        "LED Power Display and 60H Playback: Dual digital LED power display outside of the case is to show the power level for charging case and earbuds. When charging for the case, the LED light will start to flash from 1 to 100. When you put earbuds into the case, then earbuds will start to be charged. 470mAh battery capacity charging case can provide 6 times full charging for both earbuds, each earbud can last 5H on single charging. So, you can enjoy 60H music time in total via using in turn.",
+        "Wireless Charging and IPX5 Waterproof: The charging case of these bluetooth earbuds support wireless charging and USB C cable charging. These wireless headphones are rating at IPX5 waterproof, the nano-coating on earbuds surface can prevent water and sweat from penetrating, which can use as sport wireless headsets. You can listen to the music while running, working, reading, sleeping, meeting, etc.",
+        "One-Step Pairing and Easy Touch Control: TAGRY X08 bluetooth earphones adopts hall switch. After first connection, these wireless earphones will connect with your device once you open the charging case, which is faster and more convenient. During using, you can touch either earbud to control the phone, such as the music switch, volume adjustment, phone calls, voice assistant, etc. No need to adjust through your mobile phones.",
+        "Ergonomic Design and Lightweight: TAGRY X08 headphones' structure is the study of thousands of people's ear canal before design. Comes with three different sizes of ear tips, our X08 are fit for most people's ear cannals. These wireless bluetooth headphones are small and light, single earbud is only 0.14oz, earbud size is 1.57*0.78*0.59in, charging case size is 2.56*2.16*1in, It’s more convenient to carry.",
+        "Superior Clear Call and Immersive Stereo Sound: These music earphones with 13mm speakers and triple-layer composite diaphragms provide powerful bass, stunning treble and clear mids. These earbuds are designed for sound and music lovers. It can support the mono mode and twin stereo mode, you can share the earbuds with your friends and families. Each earbud has a build-in microphone for phone calls. CVC noise reduction can make others hear your voice very clearly while phone calls."
+      ],
+      "price_source": "Amazon Reviews 2023 metadata snapshot",
+      "review_snippets": [
+        {
+          "title": "Amazing sound quality!",
+          "text": "Amazing product for the price! Batteries last forever and the sound quality is amazing.",
+          "rating": 5.0,
+          "helpful_vote": 92,
+          "verified_purchase": true
+        },
+        {
+          "title": "Great bang for your buck!!!",
+          "text": "I have been in the market for some great all around bluetooth earbuds for some time now. Like many individuals, I too am very picky on how I spend my hard earned money. After reading all good reviews i decided to see what the hype was all about. Needless to say I found a great pair of wireless bluetooth earbuds in the Tagry X08. They have many of the high end features of the name brand earbuds for",
+          "rating": 5.0,
+          "helpful_vote": 80,
+          "verified_purchase": true
+        },
+        {
+          "title": "These wireless earbuds are more than awesome!",
+          "text": "Since I found out I am allowed to listen to music where I work (steel factory job), I wanted to get a quality pair of earbuds. The only other pair I had were wired cheap earbuds I bought years ago at the UW Oshkosh bookstore for $7, but these earbuds don't come even close to the ones from the UW Oshkosh book store. Yes, they are small and compact. The LED screen on the front is really nice since i",
+          "rating": 5.0,
+          "helpful_vote": 77,
+          "verified_purchase": true
+        }
+      ],
+      "name": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Earbuds with Mic for TV Smart Phone Computer Laptop Sports",
+      "source": "document:amazon-reviews-2023:B0BNZ2785V",
+      "search_tool": "rag.search"
+    },
+    {
+      "id": "web-63d7844248324463bd1b",
+      "title": "JLab Go Air Sport True Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:16520306444756065269,gpcid:7478276710184486423,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 9.88,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "brand": "jlab",
+      "name": "JLab Go Air Sport True Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:16520306444756065269,gpcid:7478276710184486423,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-fae838b48d961da9f340",
+      "title": "Soundcore by Anker Liberty 4 NC Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6145621984914976096,gpcid:17003970224311560104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 69.99,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "brand": "soundcore",
+      "name": "Soundcore by Anker Liberty 4 NC Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6145621984914976096,gpcid:17003970224311560104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-79ab02a748537249c2ea",
+      "title": "JBL Vibe Beam 2 True Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1749519698216963169,gpcid:5295866786049939613,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 39.99,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "brand": "jbl",
+      "name": "JBL Vibe Beam 2 True Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1749519698216963169,gpcid:5295866786049939613,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-71b27ddf87d2fc2d86c2",
+      "title": "Skullcandy Dime 2 True Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1524080924814920964,gpcid:9229071896798140856,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 13.94,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "name": "Skullcandy Dime 2 True Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1524080924814920964,gpcid:9229071896798140856,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-8f42efe4972eaf6e3ca0",
+      "title": "JVC True Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6677213253137591307,gpcid:7195368509362692034,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 18.74,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "name": "JVC True Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6677213253137591307,gpcid:7195368509362692034,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-bf5a1990de560170947a",
+      "title": "Connect True Wireless Open-Ear Earbuds, Black",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:13703870201276818026,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 16.99,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "name": "Connect True Wireless Open-Ear Earbuds, Black",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:13703870201276818026,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-73e155d97b33c34fa724",
+      "title": "Beats Flex Wireless Earphones",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6442415812902645697,gpcid:4446541981399812719,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 49.0,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "name": "Beats Flex Wireless Earphones",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6442415812902645697,gpcid:4446541981399812719,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-899e90af302f2aa8e8c8",
+      "title": "JLab Go Air Pop True Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:8372463217625314514,gpcid:1807651100955656607,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 26.99,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "brand": "jlab",
+      "name": "JLab Go Air Pop True Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:8372463217625314514,gpcid:1807651100955656607,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    },
+    {
+      "id": "web-47e58c5116de3a9fa4e8",
+      "title": "iJoy Tunesmith True Wireless Earbuds",
+      "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:15907269149322566290,gpcid:6899435758924550667,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_usd": 7.5,
+      "snippet": "",
+      "is_mock": false,
+      "retrieved_at": "2026-11-29T08:28:21.620938+00:00",
+      "category": "headphones",
+      "product_type": "earbud headphones",
+      "name": "iJoy Tunesmith True Wireless Earbuds",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:15907269149322566290,gpcid:6899435758924550667,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "search_tool": "web.search"
+    }
+  ],
+  "answer": "No same-model price match was verified between the catalog and the web listings.\n- Wireless Earbud, Bluetooth 5.3 Headphones Deep Bass Bluetooth Earbud with 4 Mics, Bluetooth Earphones in Ear Noise Cancelling Wireless Headphones, IP7 Waterproof 42H Ear Buds, LED Display Pink - 2023 (rag.search) — $29.99 USD (catalog price, 2023 data) [P1]\n- Wireless Earbud, Sport Bluetooth 5.3 Earbud with Earhook Wireless Earphones in-Ear with Immersive Sound, Bluetooth Headphones IP7 Waterproof, Dual LED Display, 48H Playtime, Noise Cancelling, Rose Red (rag.search) — $27.99 USD (catalog price, 2023 data) [P2]\n- EarFun Air True Wireless Earbuds, Bluetooth Earbuds with 4 Mics, Sweatshield IPX7 Waterproof with Volume Control, USB-C Fast Charge, in-Ear Headphones with Wireless Charging, Deep Bass, 35Hrs, White (rag.search) — $42.39 USD (catalog price, 2023 data) [P3]\n- occiam Wireless Earbuds Bluetooth Headphones 48H Play Back Earphones in Ear Waterproof with Microphone LED Display for Sports Running Workout Pink (rag.search) — $25.49 USD (catalog price, 2023 data) [P4]\n- TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Earbuds with Mic for TV Smart Phone Computer Laptop Sports (rag.search) — $34.99 USD (catalog price, 2023 data) [P5]\n- JLab Go Air Sport True Wireless Earbuds (web.search) — $9.88 USD [P6]\n- Soundcore by Anker Liberty 4 NC Wireless Earbuds (web.search) — $69.99 USD [P7]\n- JBL Vibe Beam 2 True Wireless Earbuds (web.search) — $39.99 USD [P8]\n- Skullcandy Dime 2 True Wireless Earbuds (web.search) — $13.94 USD [P9]\n- JVC True Wireless Earbuds (web.search) — $18.74 USD [P10]\n- Connect True Wireless Open-Ear Earbuds, Black (web.search) — $16.99 USD [P11]\n- Beats Flex Wireless Earphones (web.search) — $49.00 USD [P12]\n- JLab Go Air Pop True Wireless Earbuds (web.search) — $26.99 USD [P13]\n- iJoy Tunesmith True Wireless Earbuds (web.search) — $7.50 USD [P14]",
+  "citations": [
+    {
+      "id": "P1",
+      "product_id": "B0C3H2SV75",
+      "source": "document:amazon-reviews-2023:B0C3H2SV75",
+      "is_mock": false,
+      "tool": "rag.search"
+    },
+    {
+      "id": "P2",
+      "product_id": "B0BGP46WQQ",
+      "source": "document:amazon-reviews-2023:B0BGP46WQQ",
+      "is_mock": false,
+      "tool": "rag.search"
+    },
+    {
+      "id": "P3",
+      "product_id": "B0851VTVLF",
+      "source": "document:amazon-reviews-2023:B0851VTVLF",
+      "is_mock": false,
+      "tool": "rag.search"
+    },
+    {
+      "id": "P4",
+      "product_id": "B0C72D4J46",
+      "source": "document:amazon-reviews-2023:B0C72D4J46",
+      "is_mock": false,
+      "tool": "rag.search"
+    },
+    {
+      "id": "P5",
+      "product_id": "B0BNZ2785V",
+      "source": "document:amazon-reviews-2023:B0BNZ2785V",
+      "is_mock": false,
+      "tool": "rag.search"
+    },
+    {
+      "id": "P6",
+      "product_id": "web-63d7844248324463bd1b",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:16520306444756065269,gpcid:7478276710184486423,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P7",
+      "product_id": "web-fae838b48d961da9f340",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6145621984914976096,gpcid:17003970224311560104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P8",
+      "product_id": "web-79ab02a748537249c2ea",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1749519698216963169,gpcid:5295866786049939613,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P9",
+      "product_id": "web-71b27ddf87d2fc2d86c2",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1524080924814920964,gpcid:9229071896798140856,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P10",
+      "product_id": "web-8f42efe4972eaf6e3ca0",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6677213253137591307,gpcid:7195368509362692034,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P11",
+      "product_id": "web-bf5a1990de560170947a",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:13703870201276818026,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P12",
+      "product_id": "web-73e155d97b33c34fa724",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6442415812902645697,gpcid:4446541981399812719,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P13",
+      "product_id": "web-899e90af302f2aa8e8c8",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:8372463217625314514,gpcid:1807651100955656607,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    },
+    {
+      "id": "P14",
+      "product_id": "web-47e58c5116de3a9fa4e8",
+      "source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:15907269149322566290,gpcid:6899435758924550667,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "is_mock": false,
+      "tool": "web.search"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Wireless Earbud, Bluetooth 5.3 Headphones Deep Bass Bluetooth Earbud with 4 Mics, Bluetooth Earphones in Ear Noise Cancelling Wireless Headphones, IP7 Waterproof 42H Ear Buds, LED Display Pink - 2023",
+      "catalog_id": "B0C3H2SV75",
+      "web_id": null,
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": 29.99,
+      "price_catalog_source": "Amazon Reviews 2023 metadata snapshot",
+      "price_live_usd": null,
+      "price_live_source": null,
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 29.99,
+      "within_budget": true,
+      "flags": [
+        "catalog_price_only"
+      ]
+    },
+    {
+      "title": "Wireless Earbud, Sport Bluetooth 5.3 Earbud with Earhook Wireless Earphones in-Ear with Immersive Sound, Bluetooth Headphones IP7 Waterproof, Dual LED Display, 48H Playtime, Noise Cancelling, Rose Red",
+      "catalog_id": "B0BGP46WQQ",
+      "web_id": null,
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": 27.99,
+      "price_catalog_source": "Amazon Reviews 2023 metadata snapshot",
+      "price_live_usd": null,
+      "price_live_source": null,
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 27.99,
+      "within_budget": true,
+      "flags": [
+        "catalog_price_only"
+      ]
+    },
+    {
+      "title": "EarFun Air True Wireless Earbuds, Bluetooth Earbuds with 4 Mics, Sweatshield IPX7 Waterproof with Volume Control, USB-C Fast Charge, in-Ear Headphones with Wireless Charging, Deep Bass, 35Hrs, White",
+      "catalog_id": "B0851VTVLF",
+      "web_id": null,
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": 42.39,
+      "price_catalog_source": "Amazon Reviews 2023 metadata snapshot",
+      "price_live_usd": null,
+      "price_live_source": null,
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 42.39,
+      "within_budget": true,
+      "flags": [
+        "catalog_price_only"
+      ]
+    },
+    {
+      "title": "occiam Wireless Earbuds Bluetooth Headphones 48H Play Back Earphones in Ear Waterproof with Microphone LED Display for Sports Running Workout Pink",
+      "catalog_id": "B0C72D4J46",
+      "web_id": null,
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": 25.49,
+      "price_catalog_source": "Amazon Reviews 2023 metadata snapshot",
+      "price_live_usd": null,
+      "price_live_source": null,
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 25.49,
+      "within_budget": true,
+      "flags": [
+        "catalog_price_only"
+      ]
+    },
+    {
+      "title": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Earbuds with Mic for TV Smart Phone Computer Laptop Sports",
+      "catalog_id": "B0BNZ2785V",
+      "web_id": null,
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": 34.99,
+      "price_catalog_source": "Amazon Reviews 2023 metadata snapshot",
+      "price_live_usd": null,
+      "price_live_source": null,
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 34.99,
+      "within_budget": true,
+      "flags": [
+        "catalog_price_only"
+      ]
+    },
+    {
+      "title": "JLab Go Air Sport True Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-63d7844248324463bd1b",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 9.88,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:16520306444756065269,gpcid:7478276710184486423,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 9.88,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "Soundcore by Anker Liberty 4 NC Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-fae838b48d961da9f340",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 69.99,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6145621984914976096,gpcid:17003970224311560104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 69.99,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "JBL Vibe Beam 2 True Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-79ab02a748537249c2ea",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 39.99,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1749519698216963169,gpcid:5295866786049939613,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 39.99,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "Skullcandy Dime 2 True Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-71b27ddf87d2fc2d86c2",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 13.94,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1524080924814920964,gpcid:9229071896798140856,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 13.94,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "Anker Soundcore Sport X20",
+      "catalog_id": null,
+      "web_id": "web-f8f46980c84f0e2f22ce",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 47.99,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:10833874325720519961,gpcid:4894160012885132770,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 47.99,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "JVC True Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-8f42efe4972eaf6e3ca0",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 18.74,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6677213253137591307,gpcid:7195368509362692034,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 18.74,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "Connect True Wireless Open-Ear Earbuds, Black",
+      "catalog_id": null,
+      "web_id": "web-bf5a1990de560170947a",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 16.99,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:13703870201276818026,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 16.99,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "Beats Flex Wireless Earphones",
+      "catalog_id": null,
+      "web_id": "web-73e155d97b33c34fa724",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 49.0,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6442415812902645697,gpcid:4446541981399812719,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 49.0,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "JLab Go Air Pop True Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-899e90af302f2aa8e8c8",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 26.99,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:8372463217625314514,gpcid:1807651100955656607,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 26.99,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    },
+    {
+      "title": "iJoy Tunesmith True Wireless Earbuds",
+      "catalog_id": null,
+      "web_id": "web-47e58c5116de3a9fa4e8",
+      "match_method": null,
+      "match_confidence": 0.0,
+      "price_catalog_usd": null,
+      "price_catalog_source": null,
+      "price_live_usd": 7.5,
+      "price_live_source": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:15907269149322566290,gpcid:6899435758924550667,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+      "price_difference_usd": null,
+      "price_difference_pct": null,
+      "effective_price_usd": 7.5,
+      "within_budget": true,
+      "flags": [
+        "web_only"
+      ]
+    }
+  ],
+  "execution_steps": [
+    "ProofAgent input: allow",
+    "Nano input verdict: PASS",
+    "router",
+    "planner",
+    "tool_execution: rag.search",
+    "tool_execution: web.search",
+    "reconciler: 0 matched, 0 price conflicts",
+    "answerer",
+    "critic: corrected",
+    "ProofAgent output: allow",
+    "Nano output verdict: FLAG"
+  ],
+  "tool_calls": [
+    {
+      "name": "rag.search",
+      "args": {
+        "query": "Compare our catalog and online prices for wireless earbuds under $100.",
+        "constraints": {
+          "budget_usd": 100.0,
+          "category": "headphones",
+          "product_type": "earbud headphones",
+          "connectivity": "wireless",
+          "eco_friendly": false
+        }
+      },
+      "result": [
+        {
+          "id": "B0C3H2SV75",
+          "title": "Wireless Earbud, Bluetooth 5.3 Headphones Deep Bass Bluetooth Earbud with 4 Mics, Bluetooth Earphones in Ear Noise Cancelling Wireless Headphones, IP7 Waterproof 42H Ear Buds, LED Display Pink - 2023",
+          "document_id": "amazon-reviews-2023:B0C3H2SV75",
+          "price_usd": 29.99,
+          "category": "electronics",
+          "is_mock": false,
+          "brand": "Drsaec",
+          "rating": 4.4,
+          "rating_count": 13775,
+          "product_type": "earbud headphones",
+          "category_path": [
+            "Electronics",
+            "Headphones, Earbuds & Accessories",
+            "Headphones & Earbuds",
+            "Earbud Headphones"
+          ],
+          "features": [
+            "New Generation Wireless 5.3 and Extremely Fast Pairing: Powered by twin Wireless 5.3 technology, these noise cancelling wireless earbud support binaural synchronous transmission, the connection speed is increased by 100% and ensure stable connection and super-low power consumption. Just take 2 bluetooth headphones out from the charging case, and they will connect each other automatically and then only one step easily setting to pair the earbud.",
+            "Immersive Stereo Sound and HD Call: J52 Bluetooth earbud adopt 13mm graphene composite driver which have a wider soundstage, detailed trebles and well-defined bass(60%+). Bluetooth earphones with 4 mic which used CVC8.0 technology strongly eliminating external noise which pick up & amplify your vocals even in a crowded space. Wireless headphones in ear make your communication are now clearer than ever.",
+            "Dual LED Displays and 1Hrs Fast Chargee, Totail 42Hrs Playtime: Wireless earphones bluetooth with dual digital power display, easy to know the remaining power of earbud wireless bluetooth and case while open or close the case. 6-8 hours of listening time for a single charge and another 5 time recharges from the charging case extend the listening time up to 42 hours. Enjoy fast charging, Just charge 10 minutes, get up to 1 hour of playtime.",
+            "IP-X7 Waterproof and Mini Comfort Design: Headphones wireless bluetooth and charging case both are IP-X7 watertight and sweatproof, which prevents sweat from Immerse into sport earbud wireless headphones and damaging the components due to sweat. The single ear buds wireless bluetooth earbud is only 4g, ultra lightweight contoured design conforms to the shape of your ear which makes comfortable and stable. It won't feel uncomfortable or drop even if you wear it for a long time.",
+            "Touch Control and Wide Compatibility: Drsaec in ear headphones built in capacitive touch sensing technology allows you to control volume +/-, answer/hang up/reject calls, music control and activate voice assistant with simple touch. Our wireless earphones compatible with ios/android system devices, and most Bluetooth-enabled devices. No trouble pairing your phone with the earbuds whatever phone model you're using."
+          ],
+          "price_source": "Amazon Reviews 2023 metadata snapshot",
+          "review_snippets": [
+            {
+              "title": "Excellent quality at the price level",
+              "text": "I like electronic devices that do a good job at a reasonable price, and this is definitely qualified as a great product at my standard. I use it mainly for my phone when working out as well as with my laptop for Teams/Zoom meetings. I'd say it meets my requirement perfectly and the price is very attractive for the quality. The battery lasts long enough, I've been using it off and on for about a we",
+              "rating": 5.0,
+              "helpful_vote": 1,
+              "verified_purchase": true
+            },
+            {
+              "title": "Great sound quality for the price, poor noise cancellation",
+              "text": "For the price, I am very impressed with the sound quality. Very clear highs and solid lows. But the lack of any appreciable noise cancellation drops them to 4 stars, if only because it seems like false advertising.",
+              "rating": 4.0,
+              "helpful_vote": 1,
+              "verified_purchase": true
+            },
+            {
+              "title": "Am sold!",
+              "text": "Excellent value, long battery life, easy to use, clear sound. Am very happy of my purchase!",
+              "rating": 5.0,
+              "helpful_vote": 1,
+              "verified_purchase": true
+            }
+          ]
+        },
+        {
+          "id": "B0BGP46WQQ",
+          "title": "Wireless Earbud, Sport Bluetooth 5.3 Earbud with Earhook Wireless Earphones in-Ear with Immersive Sound, Bluetooth Headphones IP7 Waterproof, Dual LED Display, 48H Playtime, Noise Cancelling, Rose Red",
+          "document_id": "amazon-reviews-2023:B0BGP46WQQ",
+          "price_usd": 27.99,
+          "category": "electronics",
+          "is_mock": false,
+          "brand": "Dascert",
+          "rating": 4.3,
+          "rating_count": 16450,
+          "product_type": "earbud headphones",
+          "category_path": [
+            "Electronics",
+            "Headphones, Earbuds & Accessories",
+            "Headphones & Earbuds",
+            "Earbud Headphones"
+          ],
+          "features": [
+            "Dual LED Ditgtal Display and 48 Hrs Playtime: In ear wireless earphones charging case with led power display shows remaining power in percentage. Charging case presents its battery from 1%-100% to let you know the current power status of your running headphones and charging case anytime anywhere. Up to 6-8 hours playtime of normal usage on a single charge and boost that to 48 hours playtime with the 800mah compact charging case. With type-C quick charge, it only takes 1.5hrs to charge the case.",
+            "Comfortable Earhook Design For Sports and IP7 Waterproof: This new sport wireless headphones to keep you motivated, adjustable and secure-fit silicone earhooks and ergonomic design ensure your earbud stay comfortably firm in place when doing sports and outside activity, do not worry about the earphones will fall off. This waterproof earbud are constructed with Ip7 waterproof standard. Be worry free from sweat, heavy rain or spilled liquid and enjoy high quality music anywhere at anytime.",
+            "Latest Bluetooth 5.3 and Wide Compatibility: Bluetooth headphones adopt the advanced Bluetooth 5.3 technology to ensure more stable connection, lower latency and lower power consumption during data transmission. This Bluetooth earbud are compatible with smart phones that use iOS 9.0/Android 5.0 or above, and Bluetooth 4.0 or above all Bluetooth devices. Therefore, no tangled wires are bothered, and you will enjoy the convenience brought by these headsets.",
+            "Hi-Fi Stereo Sound Quality: Our Bluetooth earphones are equipped with 13mm dynamic driver speakers, which make the bass more punchy and the midrange full and textured, provide a balanced and natural sound with superb dynamic range and accuracy, enjoy conversations and music with no audio dropouts and interruptions. So you can focus more on the music you love and concentrate on work.",
+            "One Step Pairing and Touch Control: Pick up 2 sport earbuds and they will connect each other automatically, then only one step easily enter moblie phone Bluetooth setting to pair the ear bud. When you use true wireless earbud just take out the second one to achieve seamless transformation between single mode and dual mode. Multi-function touch panel on each earphone helps to play, pause, adjust volume, answer, end calls, activate siri and google assistant more convenient."
+          ],
+          "price_source": "Amazon Reviews 2023 metadata snapshot",
+          "review_snippets": [
+            {
+              "title": "❤️❤️👍Best Affordable Bluetooth Headphones 💪💞💓",
+              "text": "[[VIDEOID:1ad24d8227390547245ad0c6b2e80dee]] If you use any wireless earbuds, you'd know how easily one of them could easily fall out of your ears, and they're nearly always getting lost eventually. This is why this paie of Bluetooth True Wireless Headset is amazing for the following reasons; 🎧👍🎧 Sounds: amazing sounds from this sub-$50 pair of headphones, sounds very comparable to any high-end co",
+              "rating": 5.0,
+              "helpful_vote": 117,
+              "verified_purchase": true
+            },
+            {
+              "title": "Noise Cancelling",
+              "text": "I love noise cancelling headphones and had in the past been using the Bose. These were less expensive and with the part over the ears they stay on well while I walk on the treadmill. I also have trouble with headphones that make my ears hurt, but these are comfortable. I like wearing headphones in loud places to cut down on the noise, so I'm planning on keeping these with me most of the time.",
+              "rating": 5.0,
+              "helpful_vote": 24,
+              "verified_purchase": true
+            },
+            {
+              "title": "Charging fails after a few times",
+              "text": "I purchased these for myself and liked them very much, they worked really well. So, I bought them for my daughter and wife. After a few charge cycles, all 3 have stopped working now. The case just doesn't charge. The earbuds themselves seem to charge in the case just fine, but after a while you have to charge the case back up and it just won't charge anymore. This is regardless of which usb-c cabl",
+              "rating": 5.0,
+              "helpful_vote": 16,
+              "verified_purchase": true
+            }
+          ]
+        },
+        {
+          "id": "B0851VTVLF",
+          "title": "EarFun Air True Wireless Earbuds, Bluetooth Earbuds with 4 Mics, Sweatshield IPX7 Waterproof with Volume Control, USB-C Fast Charge, in-Ear Headphones with Wireless Charging, Deep Bass, 35Hrs, White",
+          "document_id": "amazon-reviews-2023:B0851VTVLF",
+          "price_usd": 42.39,
+          "category": "electronics",
+          "is_mock": false,
+          "brand": "EarFun",
+          "rating": 4.3,
+          "rating_count": 14632,
+          "product_type": "earbud headphones",
+          "category_path": [
+            "Electronics",
+            "Headphones, Earbuds & Accessories",
+            "Headphones & Earbuds",
+            "Earbud Headphones"
+          ],
+          "features": [
+            "⭐[CNN BEST BUDGET WIRELESS EARBUDS 2022]⭐ CNN praised \"EarFun Air is just as good as the high-end earbuds in controlled, quiet, indoor settings. The sound is expansive, deep, and about as good as any high-end options.\" The EarFun Air wireless earbuds equipped with 6mm dual dynamic drivers achieve balanced, high-quality sound. PEEK + PU high fidelity dynamic drivers deliver deep, resonant bass with an authentic treble to match.",
+            "🎧[ CRYSTAL-CLEAR CALLING, IMMERSIVE FEELING] EarFun Air is the only wireless earbuds that received the ⭐\"iF Design Award\" and \"CES Innovation Award\" together⭐. The true wireless earbuds feature 4-microphone noise-canceling calls, effectively reducing 90% background noise, creating a stable and clearer calling environment. Besides, only touching the control button can answer/reject phone, volume adjusts, enjoying hand-freely calling anytime and anywhere.",
+            "🎧 [35H LISTENING, ON-THE-GO CHARGING ] The wireless earbuds last for total 35 hours with a built-in 500mAh charging case and 7 hours from a single charge. Get rid of the trouble of repeatedly charging, providing listening for a whole day. The Bluetooth Earbuds support both wireless charging and USB-C quick charging, simply charge 10 minutes and get up to 2 hours of playtime. Enjoy fast and convenient charging way from now on.",
+            "🎧[IPX7 DEEP WATERPROOF, NO FEAR OF SWEAT ] EarFun Air true wireless earbuds are certificated with IPX7 waterproof, secured by its innovative SweatShield Technology is immune to corrosive sweat and water, compared with ordinary nano-coating methods to resist water, it is more effective against water. Enjoy a sweaty workout and immerse music.",
+            "🎧[COMFORTABLE FIT DESIGN & STABLE BLUETOOTH CONNECTION] The wireless earbuds offer more wearing stability and comfort by round soft silicone ear tips. And the ergonomic design ensures the Bluetooth earbuds stay comfortably whether you're jumping or running. Besides, Bluetooth 5.0 earbuds provide instant pairing and stable transmission without interruptions. Enjoy a cozy experience all day."
+          ],
+          "price_source": "Amazon Reviews 2023 metadata snapshot",
+          "review_snippets": [
+            {
+              "title": "AirPods alternative !",
+              "text": "[[VIDEOID:a2335e8c422a7181a877303741d6191]] These paired easily and quickly. When you open the case, you can confirm that there’s power and it pairs automatically to the iPhone. It came in packaging that’ll make you think you were opening an Apple product. The sound quality, looks and battery life are good. Great alternative to spending much more money on a pair of Airpods!",
+              "rating": 5.0,
+              "helpful_vote": 98,
+              "verified_purchase": true
+            },
+            {
+              "title": "UPDATED! Great purchase for the price, maybe next time the Pros! [UPDATE] and [UPDATE]",
+              "text": "I've been using \"around-the-neck\" headphones for YEARS, different brands, different features, cheap/expensive, the works. Decided to try something different and so far, not disappointed. Not sure if I'm 100% sold but not disappointed. Ear buds in general are very different from the way neck-phones work and that takes a small amount of change to deal with. These headphones remind me of black versio",
+              "rating": 5.0,
+              "helpful_vote": 83,
+              "verified_purchase": true
+            },
+            {
+              "title": "Finally found the last earbuds I'll ever buy!",
+              "text": "I am absolutely in love with these earbuds. I've gone through so many pairs from many brands and these are my end game buds! First of all, the packaging is very nice, very fancy and boxed up very well. The case itself is awesome, it closes and stays closed... shows clearly how much battery is left and charges quickly with its charging cable. Being able to use my wireless charger on the case is pre",
+              "rating": 5.0,
+              "helpful_vote": 57,
+              "verified_purchase": true
+            }
+          ]
+        },
+        {
+          "id": "B0C72D4J46",
+          "title": "occiam Wireless Earbuds Bluetooth Headphones 48H Play Back Earphones in Ear Waterproof with Microphone LED Display for Sports Running Workout Pink",
+          "document_id": "amazon-reviews-2023:B0C72D4J46",
+          "price_usd": 25.49,
+          "category": "electronics",
+          "is_mock": false,
+          "brand": "occiam",
+          "rating": 4.3,
+          "rating_count": 46903,
+          "product_type": "earbud headphones",
+          "category_path": [
+            "Electronics",
+            "Headphones, Earbuds & Accessories",
+            "Headphones & Earbuds",
+            "Earbud Headphones"
+          ],
+          "features": [
+            "LED Power Display for Charging Case: the wireless Bluetooth headphones' charging case features an LED power display that shows the remaining power in percentage. The charging case displays its battery level from 1% to 100%. While charging the right or left wireless ear buds earbuds Bluetooth, the LED bars for the earbud on the case will flash. Once the earbuds wireless Bluetooth are fully charged, the LED bars will no longer flash.Convenient to know the charging status of your wireless earbuds.",
+            "48 Hours Battery Life with Charging Case: The built-in 600mAh charging case provides a total of 48 hours of battery life. Each sport Bluetooth wireles earphone can last for 8 hours of music time on a single 1.5-hour charge.The charging case can recharge the twin Bluetooth wireless sports earbuds up to 6 times, resulting in a total playtime of 48 hours when using the portable charging case.You can enjoy uninterrupted music with wireless Bluetooth headphones during your workouts.",
+            "Stereo Music & Clear Call: With audio technology, Bluetooth wireless earbuds produce rich, immersive sound with deep bass and clear treble.The true wireless earbuds feature noise-canceling calls, effectively reducing partial background noise, guaranteeing a stable signal and minimal power usage during phone calls.Experience immersive stereo sound and enjoy hands-free calls while working out, wirelessly and effortlessly.",
+            "One-Step Auto Pairing: Simply pick up Bluetooth earbuds wireless from the charging case, and they will power on and automatically pair with each other.Then activate Bluetooth function on your mobile phone and search for \"T17\" to connect. After the initial successful connection,the earbuds wireless Bluetooth will automatically connect to the last paired device upon reboot.When using a single earbud wireless, just remove the second one to seamlessly transition between single mode and twin mode.",
+            "Engineered Design for Sports: The wireless Bluetooth earbuds are designed with adjustable and secure-fit silicone ear hooks and an ergonomic design, ensuring a comfortable and firm fit during running, and other outdoor sports activities.They come equipped with 3 pairs of different-sized spare ear caps for options. Even during strenuous exercise,the earbuds wireless Bluetooth will not fall off. And IPX5 waterproof rating protects headphones wirelsess Bluetooth from water drops or sweat damage."
+          ],
+          "price_source": "Amazon Reviews 2023 metadata snapshot",
+          "review_snippets": [
+            {
+              "title": "good bass, good microphone",
+              "text": "Well, so far, so good. Bass is waaay better than another set of sport earbuds I had; it's not thumping, but ir's decent; good enough for me. Also, microphone for phone calls seems to be good, people I've called said they hear me loud and clear, no buzzing or static. I like the case, too, with it's digital display.",
+              "rating": 5.0,
+              "helpful_vote": 133,
+              "verified_purchase": true
+            },
+            {
+              "title": "Really good, but has some issues",
+              "text": "So I workout and found my Google Pixel buds are not at all good for working out. These occiom earbuds are much better for working out. The around the ear works to keep them in place with moving around whether you are doing yoga, HIIT, elipiticals (which I've had my Pixel Buds pop out routinely during) or general weights. The ear hook does not feel uncomfortable which can happen with ear buds with ",
+              "rating": 4.0,
+              "helpful_vote": 79,
+              "verified_purchase": true
+            },
+            {
+              "title": "This set is better than I expected",
+              "text": "It's hard to expect a high quality audio device when it is inexpensive. Also I have yet to use a wireless headphone set that is able to deliver top quality sound. With that said. This wireless device is a solid product . The mics on these I am told is crisp and clear with only a bit of background noise when I am near the air-conditioner. They fit snug and even block out most of all the loud traffi",
+              "rating": 4.0,
+              "helpful_vote": 35,
+              "verified_purchase": true
+            }
+          ]
+        },
+        {
+          "id": "B0BNZ2785V",
+          "title": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Earbuds with Mic for TV Smart Phone Computer Laptop Sports",
+          "document_id": "amazon-reviews-2023:B0BNZ2785V",
+          "price_usd": 34.99,
+          "category": "electronics",
+          "is_mock": false,
+          "brand": "TAGRY",
+          "rating": 4.5,
+          "rating_count": 44742,
+          "product_type": "earbud headphones",
+          "category_path": [
+            "Electronics",
+            "Headphones, Earbuds & Accessories",
+            "Headphones & Earbuds",
+            "Earbud Headphones"
+          ],
+          "features": [
+            "LED Power Display and 60H Playback: Dual digital LED power display outside of the case is to show the power level for charging case and earbuds. When charging for the case, the LED light will start to flash from 1 to 100. When you put earbuds into the case, then earbuds will start to be charged. 470mAh battery capacity charging case can provide 6 times full charging for both earbuds, each earbud can last 5H on single charging. So, you can enjoy 60H music time in total via using in turn.",
+            "Wireless Charging and IPX5 Waterproof: The charging case of these bluetooth earbuds support wireless charging and USB C cable charging. These wireless headphones are rating at IPX5 waterproof, the nano-coating on earbuds surface can prevent water and sweat from penetrating, which can use as sport wireless headsets. You can listen to the music while running, working, reading, sleeping, meeting, etc.",
+            "One-Step Pairing and Easy Touch Control: TAGRY X08 bluetooth earphones adopts hall switch. After first connection, these wireless earphones will connect with your device once you open the charging case, which is faster and more convenient. During using, you can touch either earbud to control the phone, such as the music switch, volume adjustment, phone calls, voice assistant, etc. No need to adjust through your mobile phones.",
+            "Ergonomic Design and Lightweight: TAGRY X08 headphones' structure is the study of thousands of people's ear canal before design. Comes with three different sizes of ear tips, our X08 are fit for most people's ear cannals. These wireless bluetooth headphones are small and light, single earbud is only 0.14oz, earbud size is 1.57*0.78*0.59in, charging case size is 2.56*2.16*1in, It’s more convenient to carry.",
+            "Superior Clear Call and Immersive Stereo Sound: These music earphones with 13mm speakers and triple-layer composite diaphragms provide powerful bass, stunning treble and clear mids. These earbuds are designed for sound and music lovers. It can support the mono mode and twin stereo mode, you can share the earbuds with your friends and families. Each earbud has a build-in microphone for phone calls. CVC noise reduction can make others hear your voice very clearly while phone calls."
+          ],
+          "price_source": "Amazon Reviews 2023 metadata snapshot",
+          "review_snippets": [
+            {
+              "title": "Amazing sound quality!",
+              "text": "Amazing product for the price! Batteries last forever and the sound quality is amazing.",
+              "rating": 5.0,
+              "helpful_vote": 92,
+              "verified_purchase": true
+            },
+            {
+              "title": "Great bang for your buck!!!",
+              "text": "I have been in the market for some great all around bluetooth earbuds for some time now. Like many individuals, I too am very picky on how I spend my hard earned money. After reading all good reviews i decided to see what the hype was all about. Needless to say I found a great pair of wireless bluetooth earbuds in the Tagry X08. They have many of the high end features of the name brand earbuds for",
+              "rating": 5.0,
+              "helpful_vote": 80,
+              "verified_purchase": true
+            },
+            {
+              "title": "These wireless earbuds are more than awesome!",
+              "text": "Since I found out I am allowed to listen to music where I work (steel factory job), I wanted to get a quality pair of earbuds. The only other pair I had were wired cheap earbuds I bought years ago at the UW Oshkosh bookstore for $7, but these earbuds don't come even close to the ones from the UW Oshkosh book store. Yes, they are small and compact. The LED screen on the front is really nice since i",
+              "rating": 5.0,
+              "helpful_vote": 77,
+              "verified_purchase": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "web.search",
+      "args": {
+        "query": "Compare our catalog and online prices for wireless earbuds under $100.",
+        "constraints": {
+          "budget_usd": 100.0,
+          "category": "headphones",
+          "product_type": "earbud headphones",
+          "connectivity": "wireless",
+          "eco_friendly": false
+        }
+      },
+      "result": [
+        {
+          "id": "web-63d7844248324463bd1b",
+          "title": "JLab Go Air Sport True Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:16520306444756065269,gpcid:7478276710184486423,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 9.88,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-fae838b48d961da9f340",
+          "title": "Soundcore by Anker Liberty 4 NC Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6145621984914976096,gpcid:17003970224311560104,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 69.99,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-79ab02a748537249c2ea",
+          "title": "JBL Vibe Beam 2 True Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1749519698216963169,gpcid:5295866786049939613,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 39.99,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-71b27ddf87d2fc2d86c2",
+          "title": "Skullcandy Dime 2 True Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:1524080924814920964,gpcid:9229071896798140856,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 13.94,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-f8f46980c84f0e2f22ce",
+          "title": "Anker Soundcore Sport X20",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:10833874325720519961,gpcid:4894160012885132770,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 47.99,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-8f42efe4972eaf6e3ca0",
+          "title": "JVC True Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6677213253137591307,gpcid:7195368509362692034,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 18.74,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-bf5a1990de560170947a",
+          "title": "Connect True Wireless Open-Ear Earbuds, Black",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:13703870201276818026,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 16.99,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-73e155d97b33c34fa724",
+          "title": "Beats Flex Wireless Earphones",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:6442415812902645697,gpcid:4446541981399812719,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 49.0,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-899e90af302f2aa8e8c8",
+          "title": "JLab Go Air Pop True Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:8372463217625314514,gpcid:1807651100955656607,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 26.99,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        },
+        {
+          "id": "web-47e58c5116de3a9fa4e8",
+          "title": "iJoy Tunesmith True Wireless Earbuds",
+          "source_url": "https://www.google.com/search?ibp=oshop&q=Compare+our+catalog+and+online+prices+for+wireless+earbuds+under+%24100.+wireless+earbud+headphones+headphones&prds=localAnnotatedOfferId:1,catalogid:15907269149322566290,gpcid:6899435758924550667,pvo:2,pvt:hg&gl=us&udm=28&pvorigin=2",
+          "price_usd": 7.5,
+          "snippet": "",
+          "is_mock": false,
+          "retrieved_at": "2026-11-29T08:28:21.620938+00:00"
+        }
+      ]
+    }
+  ],
+  "data_mode": "live",
+  "input_kind": "voice",
+  "completed_at": "2026-11-29T08:28:22.651072+00:00",
+  "elapsed_seconds": 8.72,
+  "speech_text": "I found listings, but could not verify a same-model price match. See the separate sources on screen.",
+  "audio_duration_seconds": 3.96
+}

@@ -1,0 +1,23 @@
+{
+  "user_query": "",
+  "intent": "other",
+  "constraints": {},
+  "plan": {
+    "tools": [],
+    "tool": null,
+    "reason": "ProofAgent input check"
+  },
+  "answer": "I cannot process this request. Please ask a product-shopping question.",
+  "products": [],
+  "comparisons": [],
+  "citations": [],
+  "execution_steps": [
+    "ProofAgent input: blocked",
+    "Nano input verdict: BLOCK"
+  ],
+  "tool_calls": [],
+  "data_mode": "live",
+  "input_kind": "text",
+  "completed_at": "2026-11-29T08:28:24.673699+00:00",
+  "elapsed_seconds": 0.59
+}
