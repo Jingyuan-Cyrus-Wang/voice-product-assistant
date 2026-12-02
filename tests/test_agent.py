@@ -112,16 +112,22 @@ class AgentTests(unittest.TestCase):
                 }],
             })
 
-        client = OpenAI(api_key="test-key", http_client=httpx.Client(
-            transport=httpx.MockTransport(respond)
-        ))
-        with (
-            patch.dict(os.environ, {"AGENT_LLM_MODEL": "test-model"}),
-            patch("agent.OpenAI", return_value=client),
+        for query, tool in (
+            ("What can I get for sound outdoors today?", "web.search"),
+            ("Find speakers under $100 in our catalog.", "rag.search"),
         ):
-            result = run_agent("What can I get for sound outdoors today?")
-        self.assertEqual(result["plan"]["tool"], "web.search")
-        self.assertEqual(result["products"][0]["id"], "demo-203")
+            with self.subTest(query=query):
+                client = OpenAI(api_key="test-key", http_client=httpx.Client(
+                    transport=httpx.MockTransport(respond)
+                ))
+                with (
+                    patch.dict(os.environ, {"AGENT_LLM_MODEL": "test-model"}),
+                    patch("agent.OpenAI", return_value=client),
+                ):
+                    result = run_agent(query)
+                self.assertEqual(result["plan"]["tool"], tool)
+                if tool == "web.search":
+                    self.assertEqual(result["products"][0]["id"], "demo-203")
 
     def test_custom_tool_and_critic(self):
         def catalog(query, constraints):

@@ -1,5 +1,16 @@
 # Voice Product Assistant
 
+## Integrated Streamlit UI (Xiaoyan)
+
+The UI connects the team's catalog, real MCP web tool, ASR, TTS and optional ProofAgent runtime guard. It supports microphone recording, PCM WAV upload, typed requests, transcripts, execution logs, product comparisons, citations and evaluation evidence. Offline sample mode is explicitly labeled and requires no API calls for typed searches.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-ui.txt
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+See [UI setup and demo handoff](docs/UI_HANDOFF.md), [verification](docs/UI_VERIFICATION.md), and [prompt disclosure](prompts/README.md). Use `streamlit_app.py` for the integrated demo. The original `demo.py` instructions below describe its earlier mock-web entry point.
+
 A university course prototype for product recommendations from typed queries or recorded English speech. Both search tools return fictional products and sample prices. Mock answers and records are explicitly labeled.
 
 ## Set up and run the text demo

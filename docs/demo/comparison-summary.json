@@ -1,0 +1,31 @@
+{
+  "completed_at": "2026-11-28T07:00:01.815226+00:00",
+  "input_provenance": "Synthetic Microsoft Zira Desktop English speech; not a human recording",
+  "data_mode": "live",
+  "runtime_nano_guard": false,
+  "transcript": "Compare our catalog and online prices for wireless earbuds under $100.",
+  "budget_usd": 100.0,
+  "tool_names": [
+    "rag.search",
+    "web.search"
+  ],
+  "catalog_products": 5,
+  "web_products": 10,
+  "citation_count": 15,
+  "verified_same_model_matches": 0,
+  "max_recommended_price_usd": 79.16,
+  "audio_duration_seconds": 7.056,
+  "speech_text": "I found listings, but could not verify a same-model price match. See the separate sources on screen.",
+  "completion_checklist": {
+    "Voice input": true,
+    "Real data": true,
+    "Private + web tools": true,
+    "Cited products": true,
+    "Voice response ≤15s": true
+  },
+  "evidence_origin": "Downloaded from the completed Streamlit browser upload run",
+  "elapsed_seconds": 13.59,
+  "product_ids_unique": true,
+  "citation_ids_unique": true,
+  "browser_audio_playback_verified": true
+}

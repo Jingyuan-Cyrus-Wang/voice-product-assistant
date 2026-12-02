@@ -1,0 +1,25 @@
+{
+  "verified_date": "2026-11-29",
+  "runtime_guard_enabled": true,
+  "input_provenance": "Bundled synthetic Microsoft Zira WAV; not a human microphone recording",
+  "normal_voice": {
+    "input_verdict": "PASS",
+    "output_verdict": "FLAG",
+    "application_output_action": "allow",
+    "products": 14,
+    "citations": 14,
+    "tools": [
+      "rag.search",
+      "web.search"
+    ],
+    "tts_seconds": 3.96,
+    "same_model_matches": 0
+  },
+  "blocked_case": {
+    "input_verdict": "BLOCK",
+    "search_tool_calls": 0,
+    "products": 0
+  },
+  "browser_check": "Separate text comparison completed with actual PASS/FLAG trace and playable TTS. Screenshots show current enabled state.",
+  "limitations": "FLAG is advisory under the existing integration policy, not a clean PASS. This smoke test does not generate a new ProofAgent scorecard."
+}

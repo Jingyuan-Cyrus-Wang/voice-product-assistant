@@ -1,0 +1,55 @@
+[
+  {
+    "transcript": "Compare our catalog and online prices for wireless earbuds under $100.",
+    "expected_budget_usd": 100.0,
+    "asr_budget_matches": true,
+    "recommendations_within_budget": true,
+    "tools": [
+      "rag.search",
+      "web.search"
+    ],
+    "execution_steps": [
+      "ProofAgent input: allow",
+      "Nano input verdict: PASS",
+      "router",
+      "planner",
+      "tool_execution: rag.search",
+      "tool_execution: web.search",
+      "reconciler: 0 matched, 0 price conflicts",
+      "answerer",
+      "critic: corrected",
+      "ProofAgent output: allow",
+      "Nano output verdict: FLAG"
+    ],
+    "citation_count": 13,
+    "speech_text": "I found listings, but could not verify a same-model price match. See the separate sources on screen.",
+    "audio_duration_seconds": 6.504,
+    "voice_input_kind": "synthetic WAV",
+    "audio_output_file": "voice-1.mp3"
+  },
+  {
+    "transcript": "Find wireless earbuds under $100 in our catalog only.",
+    "expected_budget_usd": 100,
+    "asr_budget_matches": true,
+    "recommendations_within_budget": true,
+    "tools": [
+      "rag.search"
+    ],
+    "execution_steps": [
+      "ProofAgent input: allow",
+      "Nano input verdict: PASS",
+      "router",
+      "planner",
+      "tool_execution: rag.search",
+      "answerer",
+      "critic: passed",
+      "ProofAgent output: allow",
+      "Nano output verdict: PASS"
+    ],
+    "citation_count": 5,
+    "speech_text": "I found a product option. See the product details and sources on screen.",
+    "audio_duration_seconds": 4.968,
+    "voice_input_kind": "synthetic WAV",
+    "audio_output_file": "voice-2.mp3"
+  }
+]

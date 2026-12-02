@@ -1,0 +1,4 @@
+-r requirements.txt
+-r betty_integration/requirements.txt
+streamlit>=1.67,<2
+mutagen>=1.47,<2
