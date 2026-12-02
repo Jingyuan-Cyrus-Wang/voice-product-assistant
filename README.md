@@ -1,6 +1,6 @@
 # Voice Product Assistant
 
-A voice-to-voice shopping assistant for a university course project (ADSP 32028). You ask a question out loud, such as "Compare our catalog and online prices for wireless earbuds under $100." The assistant transcribes it and plans which sources to use. It searches a private Amazon product catalog and live web listings through a two-tool MCP server, then answers with citations, both on screen and as a short spoken summary. LangGraph orchestrates the workflow, an optional ProofAgent Nano guard scans input and output, and the ProofAgent harness evaluates the finished agent.
+A voice-to-voice shopping assistant for ADSP 32028. You ask something out loud, such as "Compare our catalog and online prices for wireless earbuds under $100." A LangGraph agent searches a private Amazon catalog and live web listings through a two-tool MCP server. It answers on screen with citations and reads a short summary aloud. An optional ProofAgent Nano guard scans the input and output, and the ProofAgent harness evaluates the agent.
 
 | Team member | Responsibility |
 | --- | --- |
@@ -13,67 +13,70 @@ A voice-to-voice shopping assistant for a university course project (ADSP 32028)
 ## Contents
 
 1. [Deliverables at a glance](#deliverables-at-a-glance)
-2. [Setup](#setup)
-3. [Run the assistant](#run-the-assistant)
-4. [LangGraph architecture](#langgraph-architecture)
-5. [Data preprocessing and indexing](#data-preprocessing-and-indexing)
-6. [Agentic RAG: retrieval and reconciliation](#agentic-rag-retrieval-and-reconciliation)
-7. [MCP server and tool schemas](#mcp-server-and-tool-schemas)
-8. [Speech: ASR and TTS](#speech-asr-and-tts)
-9. [User interface](#user-interface)
-10. [Safety considerations](#safety-considerations)
-11. [Evaluation methodology and results](#evaluation-methodology-and-results)
-12. [Model and provider configuration](#model-and-provider-configuration)
-13. [Tests](#tests)
-14. [Known limitations](#known-limitations)
-15. [Repository map](#repository-map)
+2. [Models used](#models-used)
+3. [Setup](#setup)
+4. [Run the assistant](#run-the-assistant)
+5. [LangGraph architecture](#langgraph-architecture)
+6. [Data preprocessing and indexing](#data-preprocessing-and-indexing)
+7. [Agentic RAG: retrieval and reconciliation](#agentic-rag-retrieval-and-reconciliation)
+8. [MCP server and tool schemas](#mcp-server-and-tool-schemas)
+9. [Speech: ASR and TTS](#speech-asr-and-tts)
+10. [User interface](#user-interface)
+11. [Safety considerations](#safety-considerations)
+12. [Evaluation methodology and results](#evaluation-methodology-and-results)
+13. [Other configuration](#other-configuration)
+14. [Tests](#tests)
+15. [Known limitations](#known-limitations)
+16. [Repository map](#repository-map)
 
 ## Deliverables at a glance
 
 | Assignment deliverable | Where it lives | Status |
 | --- | --- | --- |
-| Voice → ASR → LangGraph → RAG/MCP → Answer → TTS | `asr.py`, `agent.py`, `betty_integration/app.py`, `betty_integration/speech.py` | Done. Live voice-to-voice run recorded in `docs/demo/` |
-| Agentic RAG over a private catalog | `rag/` | Done. Hybrid dense + BM25 retrieval with metadata filters |
-| Two-tool MCP server (`rag.search`, `web.search`) | `betty_integration/server.py`, `search.py` | Done. stdio transport, discovery, JSON schemas, cache, rate limit, audit log |
+| Voice → ASR → LangGraph → RAG/MCP → Answer → TTS | `asr.py`, `agent.py`, `betty_integration/app.py`, `betty_integration/speech.py` | Done; live run recorded in `docs/demo/` |
+| Agentic RAG over a private catalog | `rag/` | Done; hybrid dense + BM25 with metadata filters |
+| Two-tool MCP server (`rag.search`, `web.search`) | `betty_integration/server.py`, `search.py` | Done; stdio, schemas, cache, rate limit, audit log |
 | Live web comparison | `web.search` via Serper; `rag/reconcile.py` | Done |
 | UI (mic, transcript, steps, comparison, citations, TTS) | `streamlit_app.py`, `ui_support.py` | Done |
-| ProofAgent evaluation, scorecard, ≥2 failure analyses | `betty_integration/evaluate.py`, `ProofAgent-Scorecard.md`, `ProofAgent-Failure-Analysis.txt` | Done. GOLD, readiness 79.7/100, 5 failures analyzed |
-| Prompt disclosure (system, router, planner, tool, answerer/critic, guardrail, few-shot) | [prompts/README.md](prompts/README.md) | Done. Prompt text quoted in full and mapped to each LangGraph node; `tests/test_prompts.py` keeps it in sync with the code |
-| Documentation, `.env.example`, run scripts | This README, `docs/`, `prompts/README.md`, `.env.example`, `run_ui.ps1` | Done |
+| ProofAgent evaluation, scorecard, ≥2 failure analyses | `betty_integration/evaluate.py`, `ProofAgent-Scorecard.md`, `ProofAgent-Failure-Analysis.txt` | Done; GOLD, readiness 79.7/100, 5 failures analyzed |
+| Prompt disclosure | [prompts/README.md](prompts/README.md) | Done; every prompt quoted and mapped to its node, kept in sync by `tests/test_prompts.py` |
+| Documentation, `.env.example`, run scripts | This README, `docs/`, `.env.example`, `run_ui.ps1` | Done |
 
-See [Known limitations](#known-limitations) for current limitations.
+## Models used
+
+All models are OpenAI's, and each can be changed through an environment variable.
+
+| Stage | Model | Variable | Code |
+| --- | --- | --- | --- |
+| Speech-to-text | `gpt-transcribe` | `ASR_MODEL` | `asr.py` |
+| Router (intent and constraints) | `gpt-4.1-mini` as evaluated; blank uses the offline rules router | `AGENT_LLM_MODEL`, `AGENT_LLM_BASE_URL` | `agent.py` |
+| Catalog embeddings | `text-embedding-3-small` (must match the index) | `EMBEDDING_MODEL` | `rag/index.py` |
+| Text-to-speech | `gpt-4o-mini-tts`, voice `marin` | `TTS_MODEL`, `TTS_VOICE` | `betty_integration/speech.py` |
+| Evaluation judge | `openai/gpt-4.1-mini` | `PROOFAGENT_JUDGE_MODEL` | `betty_integration/evaluate.py` |
+
+The planner, answerer, critic, and catalog ↔ web reconciler use no LLM. The router accepts any Chat Completions model with structured outputs, and `AGENT_LLM_BASE_URL` can point at any OpenAI-compatible endpoint, such as a local Llama or Qwen server. The optional runtime guard calls the hosted ProofAgent Nano scan API, which doesn't say which model it uses.
 
 ## Setup
 
 Use Python 3.11 or newer from the project root.
 
-**macOS / Linux**
-
 ```bash
 python3.11 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate                                          # Windows: .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-ui.txt                       # app, MCP, UI
 python -m pip install -r betty_integration/requirements-eval.txt   # only for ProofAgent evaluation
 cp .env.example .env                                               # only if .env does not exist
 ```
 
-**Windows PowerShell**
+On Windows, `requirements-ui-windows.lock.txt` pins the exact versions verified there.
 
-```powershell
-py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-ui.txt
-Copy-Item .env.example .env  # only if .env does not exist
-```
+**Catalog data.** `data/processed/` and `data/index/` are gitignored (~155 MB). Download `catalog-data.zip` from the team's Applied GenAI Google Drive folder and unzip it in the project root. To rebuild it instead, see [Data preprocessing and indexing](#data-preprocessing-and-indexing).
 
-`requirements-ui.txt` includes the core requirements (`requirements.txt`) and the MCP/TTS requirements (`betty_integration/requirements.txt`). `requirements-ui-windows.lock.txt` pins the exact versions verified on Windows.
-
-**Catalog data.** `data/processed/` and `data/index/` are gitignored (~155 MB). Download `catalog-data.zip` from the team's Applied GenAI Google Drive folder and unzip it in the project root, so that `data/processed/products.jsonl` and `data/index/` exist. To rebuild instead, see [Data preprocessing and indexing](#data-preprocessing-and-indexing).
-
-**Credentials.** Fill in `.env`. Never commit it. The table lists the required settings; [Model and provider configuration](#model-and-provider-configuration) lists the rest.
+**Credentials.** Fill in `.env` and never commit it.
 
 | Setting | Needed for |
 | --- | --- |
-| `OPENAI_API_KEY` | Query embeddings, ASR, TTS, the optional model router, and the default ProofAgent judge |
+| `OPENAI_API_KEY` | Every model in [Models used](#models-used) |
 | `SERPER_API_KEY` | Live web shopping search (`web.search`) |
 | `PROOFAGENT_GUARD=1` and `PROOFAGENT_NANO_API_KEY` | Optional runtime input/output guard |
 
@@ -311,22 +314,17 @@ Rerun only the scorecard with `python -m betty_integration.evaluate --out .betty
 | Nov 29, Nano on | Input PASS, output FLAG (advisory): 14 citations, 3.96 s answer |
 | Nov 29, unsafe request | Nano BLOCK before any tool ran |
 
-## Model and provider configuration
+## Other configuration
 
-The router model can be swapped: set `AGENT_LLM_MODEL` to any Chat Completions model that supports structured outputs, and `AGENT_LLM_BASE_URL` to use any OpenAI-compatible endpoint (for example a local Llama or Qwen server). Leave `AGENT_LLM_MODEL` blank to use the offline rules router. The answerer and critic use no LLM. The evaluated configuration is `AGENT_LLM_MODEL=gpt-4.1-mini`.
+Model settings are listed in [Models used](#models-used).
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `AGENT_LLM_MODEL` / `AGENT_LLM_BASE_URL` | blank | Router model and endpoint |
-| `ASR_MODEL` | `gpt-transcribe` | Speech-to-text |
-| `TTS_MODEL` / `TTS_VOICE` | `gpt-4o-mini-tts` / `marin` | Speech output |
-| `EMBEDDING_MODEL` | `text-embedding-3-small` | Must match the index |
 | `RAG_BACKEND` | `auto` | `catalog`, `mock`, or `auto` (catalog when the index exists) |
 | `RAG_MIN_SIMILARITY` | `0.40` | Retrieval relevance cutoff |
 | `CATALOG_SEARCH_FUNCTION` | blank | Optional `module:function` override for `rag.search` |
 | `SEARCH_CACHE_TTL` / `WEB_SEARCH_INTERVAL` | `120` / `1.0` | MCP cache and rate limit |
 | `MCP_AUDIT_PATH` | `.betty-run/mcp.jsonl` | Tool audit log |
-| `PROOFAGENT_JUDGE_MODEL` | `openai/gpt-4.1-mini` | Evaluation judge (set separately from the router) |
 
 ## Tests
 
