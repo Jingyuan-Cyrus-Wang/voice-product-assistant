@@ -25,7 +25,7 @@ A voice-to-voice shopping assistant for a university course project (ADSP 32028)
 11. [Evaluation methodology and results](#evaluation-methodology-and-results)
 12. [Model and provider configuration](#model-and-provider-configuration)
 13. [Tests](#tests)
-14. [Known limitations and deviations](#known-limitations-and-deviations)
+14. [Known limitations](#known-limitations)
 15. [Repository map](#repository-map)
 
 ## Deliverables at a glance
@@ -41,7 +41,7 @@ A voice-to-voice shopping assistant for a university course project (ADSP 32028)
 | Prompt disclosure (system, router, planner, tool, answerer/critic, guardrail, few-shot) | [prompts/README.md](prompts/README.md) | Done. Prompt text quoted in full and mapped to each LangGraph node; `tests/test_prompts.py` keeps it in sync with the code |
 | Documentation, `.env.example`, run scripts | This README, `docs/`, `prompts/README.md`, `.env.example`, `run_ui.ps1` | Done |
 
-See [Known limitations and deviations](#known-limitations-and-deviations) for current limitations.
+See [Known limitations](#known-limitations) for current limitations.
 
 ## Setup
 
@@ -337,7 +337,7 @@ python -m unittest betty_integration.test_integration -v   # MCP over real stdio
 
 Both suites use local substitutes for model and provider responses and need no credentials.
 
-## Known limitations and deviations
+## Known limitations
 
 - **Catalog coverage.** The real catalog covers Beauty & Personal Care and Electronics. Household cleaning products appear only in the mock catalog.
 - **Optimistic retrieval numbers.** Retrieval was tuned on its own 44-query test set, and the reconciliation benchmark uses synthetic web listings.
