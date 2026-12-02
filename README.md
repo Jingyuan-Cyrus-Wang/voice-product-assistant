@@ -144,7 +144,7 @@ Each run returns its plan, tool calls, products, citations, comparison rows, and
 
 ## Data preprocessing and indexing
 
-**Dataset.** [Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023): Beauty & Personal Care and Electronics. The course permitted using alternative datasets. Products are stored as `products.jsonl` with review snippets inline.
+**Dataset.** [Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023): Beauty & Personal Care and Electronics. Products are stored as `products.jsonl` with review snippets inline.
 
 ```bash
 python -m rag.preprocess        # ~30 min: streams the dataset, writes data/processed/products.jsonl
