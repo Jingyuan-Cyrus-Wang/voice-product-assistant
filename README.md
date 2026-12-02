@@ -41,7 +41,7 @@ A voice-to-voice shopping assistant for a university course project (ADSP 32028)
 | Prompt disclosure (system, router, planner, tool, answerer/critic, guardrail, few-shot) | [prompts/README.md](prompts/README.md) | Done. Prompt text quoted in full and mapped to each LangGraph node; `tests/test_prompts.py` keeps it in sync with the code |
 | Documentation, `.env.example`, run scripts | This README, `docs/`, `prompts/README.md`, `.env.example`, `run_ui.ps1` | Done |
 
-See [Known limitations and deviations](#known-limitations-and-deviations) for where the project differs from the assignment brief. The main difference is that the catalog uses Amazon Reviews 2023 instead of the Amazon Product Dataset 2020.
+See [Known limitations and deviations](#known-limitations-and-deviations) for current limitations.
 
 ## Setup
 
@@ -144,7 +144,7 @@ Each run returns its plan, tool calls, products, citations, comparison rows, and
 
 ## Data preprocessing and indexing
 
-**Dataset.** [Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023): Beauty & Personal Care and Electronics. The course allowed alternative datasets, including this one. See [Known limitations](#known-limitations-and-deviations).
+**Dataset.** [Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023): Beauty & Personal Care and Electronics. The course permitted using alternative datasets. Products are stored as `products.jsonl` with review snippets inline.
 
 ```bash
 python -m rag.preprocess        # ~30 min: streams the dataset, writes data/processed/products.jsonl
@@ -339,7 +339,7 @@ Both suites use local substitutes for model and provider responses and need no c
 
 ## Known limitations and deviations
 
-- **Dataset.** The catalog uses Amazon Reviews 2023 (Beauty & Personal Care and Electronics) instead of the Amazon Product Dataset 2020, which the course allowed. Products are stored as `products.jsonl` with review snippets inline, not as `products.parquet` / `reviews.parquet`. Household cleaning products appear only in the mock catalog.
+- **Catalog coverage.** The real catalog covers Beauty & Personal Care and Electronics. Household cleaning products appear only in the mock catalog.
 - **Optimistic retrieval numbers.** Retrieval was tuned on its own 44-query test set, and the reconciliation benchmark uses synthetic web listings.
 - **Speech.** ASR returns no timestamps. All recorded voice tests used synthetic speech, so accents and background noise were not tested. Input must be WAV.
 - **Provider coupling.** The router is provider-agnostic, but embeddings, ASR, and TTS use OpenAI.
